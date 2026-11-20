@@ -264,7 +264,6 @@ main.subject-page {
     color: var(--muted);
 }
 
-.important-section,
 .pdf-section {
     background: var(--panel);
     padding: 30px;
