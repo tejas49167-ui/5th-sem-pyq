@@ -237,12 +237,9 @@ main.subject-page {
 
 .back-btn {
     display: inline-block;
-    margin-bottom: 25px;
-    background: var(--button-bg);
     color: var(--header-text);
     padding: 11px 18px;
     border-radius: 8px;
-    text-decoration: none;
     font-size: 14px;
     transition: background 0.25s ease;
 }
