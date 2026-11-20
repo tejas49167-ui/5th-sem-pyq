@@ -265,10 +265,7 @@ main.subject-page {
 }
 
 .pdf-section {
-    background: var(--panel);
     padding: 30px;
-    border-radius: 15px;
-    border: 1px solid var(--border);
     transition: background 0.25s ease, border-color 0.25s ease;
 }
 
