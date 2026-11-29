@@ -103,8 +103,24 @@
                             <div class="answer">
                                 <p><strong>Guided transmission media</strong> provide a physical conduit from one device to another, directing electromagnetic or optical signals along a solid medium. The three primary guided media are <strong>twisted-pair cable</strong>, <strong>coaxial cable</strong>, and <strong>fiber-optic cable</strong>.</p>
                                 <p>Standard Ethernet LANs use Category 6 Unshielded Twisted-Pair (UTP) cables to link desktops to switches, while undersea Internet backbones rely on optical fiber cables.</p>
-                                <div class="diagram" style="text-align: center; margin: 14px 0;">
-                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Twistedpairdiss.jpg" onerror="this.src='https://placehold.co/550x240/ffffff/1e293b?text=Twisted+Pair+Cable+Structure'" alt="Dissected Twisted Pair Cable Showing Conductors and Shielding" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                <!-- Exam-drawable labeled schematic diagrams for all three guided transmission media -->
+                                <div class="diagram" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 16px 0;">
+                                    <figure style="margin: 0; background: #fff; color: #0f172a; padding: 10px; border-radius: 6px; text-align: center; flex: 1 1 240px; max-width: 300px; border: 1px solid #e2e8f0;">
+                                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/UTP-cable.svg" onerror="this.src='https://placehold.co/300x210/ffffff/1e293b?text=UTP+Twisted-Pair+Cable+Labeled'" alt="Labeled UTP Twisted-Pair Cable Schematic Diagram" style="max-width: 100%; max-height: 200px; height: auto;" />
+                                        <figcaption style="font-size: 0.85rem; margin-top: 6px; font-weight: 600;">(a) UTP Twisted-Pair Cable<br><span style="font-weight: 400; font-size: 0.78rem; color: #475569;">Labels: Outer Jacket, Twisted Pairs, Insulator, Copper Conductor</span></figcaption>
+                                    </figure>
+                                    <figure style="margin: 0; background: #fff; color: #0f172a; padding: 10px; border-radius: 6px; text-align: center; flex: 1 1 240px; max-width: 300px; border: 1px solid #e2e8f0;">
+                                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/STP-cable.svg" onerror="this.src='https://placehold.co/300x210/ffffff/1e293b?text=STP+Twisted-Pair+Cable+Labeled'" alt="Labeled STP Shielded Twisted-Pair Cable Schematic Diagram" style="max-width: 100%; max-height: 200px; height: auto;" />
+                                        <figcaption style="font-size: 0.85rem; margin-top: 6px; font-weight: 600;">(b) STP Shielded Twisted-Pair Cable<br><span style="font-weight: 400; font-size: 0.78rem; color: #475569;">Labels: Jacket, Metal Foil Shield per Pair, Insulation, Conductor</span></figcaption>
+                                    </figure>
+                                    <figure style="margin: 0; background: #fff; color: #0f172a; padding: 10px; border-radius: 6px; text-align: center; flex: 1 1 240px; max-width: 300px; border: 1px solid #e2e8f0;">
+                                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Coaxial_cable_cutaway.svg" onerror="this.src='https://placehold.co/300x210/ffffff/1e293b?text=Coaxial+Cable+Cutaway+Labeled'" alt="Labeled Coaxial Cable Cutaway Diagram" style="max-width: 100%; max-height: 200px; height: auto;" />
+                                        <figcaption style="font-size: 0.85rem; margin-top: 6px; font-weight: 600;">(c) Coaxial Cable (Cutaway)<br><span style="font-weight: 400; font-size: 0.78rem; color: #475569;">Labels: Plastic Jacket, Braided Shield, Dielectric Insulator, Copper Core</span></figcaption>
+                                    </figure>
+                                    <figure style="margin: 0; background: #fff; color: #0f172a; padding: 10px; border-radius: 6px; text-align: center; flex: 1 1 240px; max-width: 300px; border: 1px solid #e2e8f0;">
+                                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Optical_fiber_types.svg" onerror="this.src='https://placehold.co/300x210/ffffff/1e293b?text=Fiber-Optic+Cable+Types+Labeled'" alt="Labeled Fiber-Optic Cable Core Cladding Propagation Diagram" style="max-width: 100%; max-height: 200px; height: auto;" />
+                                        <figcaption style="font-size: 0.85rem; margin-top: 6px; font-weight: 600;">(d) Fiber-Optic Cable &amp; Propagation Modes<br><span style="font-weight: 400; font-size: 0.78rem; color: #475569;">Labels: Glass Core, Cladding, Multimode (Step &amp; Graded) &amp; Single-Mode</span></figcaption>
+                                    </figure>
                                 </div>
                                 <ol>
                                     <li><strong>Twisted-Pair Cable:</strong> Consists of two insulated copper conductors (one carries signal, the other acts as ground reference) twisted together in a helix. <em>Twisting</em> ensures both wires are equally exposed to external electromagnetic interference (EMI) and crosstalk, so noise cancels out at the receiver. It exists in two forms:
@@ -130,7 +146,7 @@
                                 <ul>
                                     <li><strong>Independent Routing &amp; Forwarding Table:</strong> Every datagram carries a global destination address in its header. Each router maintains a dynamic <em>routing table</em> mapping destination addresses to outgoing interfaces and forwards packets independently based on current network conditions.</li>
                                     <li><strong>Out-of-Order Arrival &amp; Reassembly:</strong> Because consecutive packets of the same message may follow different routes, they can arrive out of sequence, experience varying delays, or be dropped during congestion. Upper layers (like TCP) handle reordering and recovery.</li>
-                                    <li><strong>Efficiency &amp; Delay:</strong> Efficiency is higher than circuit switching because links are shared statistically when idle. There is no setup or teardown phase, but packets incur queuing/waiting delays ($w_1, w_2$) at intermediate routers. For a 3-link path, total delay is $3T + 3\tau + w_1 + w_2$ (where $T$ is transmission time and $\tau$ is propagation delay).</li>
+                                    <li><strong>Efficiency &amp; Delay:</strong> Efficiency is higher than circuit switching because links are shared statistically when idle. There is no setup or teardown phase, but packets incur queuing/waiting delays (<em>w</em><sub>1</sub>, <em>w</em><sub>2</sub>) at intermediate routers. For a 3-link path, total delay is 3<em>T</em> + 3&tau; + <em>w</em><sub>1</sub> + <em>w</em><sub>2</sub> (where <em>T</em> is transmission time and &tau; is propagation delay).</li>
                                 </ul>
                                 <p>Datagram packet switching maximizes link utilization and fault resilience, making it the architectural backbone of the modern Internet.</p>
                             </div>
@@ -150,7 +166,7 @@
                                     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/NetworkTopologies.png" onerror="this.src='https://placehold.co/600x260/ffffff/1e293b?text=Basic+Network+Topologies'" alt="Basic Network Topologies: Mesh, Star, Bus, Ring" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
                                 </div>
                                 <ol>
-                                    <li><strong>Mesh Topology:</strong> Every device has a dedicated point-to-point link to every other device, requiring $n(n - 1)/2$ duplex links for $n$ nodes.
+                                    <li><strong>Mesh Topology:</strong> Every device has a dedicated point-to-point link to every other device, requiring <em>n</em>(<em>n</em> &minus; 1) / 2 duplex links for <em>n</em> nodes.
                                         <br><em>Advantages:</em> Eliminates traffic contention, highly robust (one link failure does not incapacitate the network), high privacy/security, easy fault isolation.
                                         <br><em>Disadvantages:</em> Huge cabling and I/O port requirements, expensive hardware, difficult installation and reconnection.</li>
                                     <li><strong>Star Topology:</strong> Each device connects via a dedicated point-to-point link to a central controller (hub or switch).
@@ -243,13 +259,13 @@
                             <strong>Q9. Explain the types of packet-switched networks and evaluate the total delay of both.</strong>
                             <div class="answer">
                                 <p>Packet-switched networks are classified into two distinct architectures: <strong>Datagram (Connectionless) Networks</strong> and <strong>Virtual-Circuit (Connection-Oriented) Networks</strong>, differing primarily in addressing, path setup, and delay behavior.</p>
-                                <p>Consider transmitting a packet across a network consisting of 2 intermediate switches (3 transmission links), where $T$ is the transmission time per link and $\tau$ is the propagation delay per link.</p>
+                                <p>Consider transmitting a packet across a network consisting of 2 intermediate switches (3 transmission links), where <em>T</em> is the transmission time per link and &tau; is the propagation delay per link.</p>
                                 <ol>
-                                    <li><strong>Datagram Network:</strong> Each packet carries a full destination address and is routed independently with no setup/teardown phases. However, because resources are not reserved, packets may wait in switch queues ($w_1$ at Switch 1, $w_2$ at Switch 2).
-                                        <br><strong>Total Delay (Datagram):</strong> $\text{Total Delay} = 3T + 3\tau + w_1 + w_2$.
+                                    <li><strong>Datagram Network:</strong> Each packet carries a full destination address and is routed independently with no setup/teardown phases. However, because resources are not reserved, packets may wait in switch queues (<em>w</em><sub>1</sub> at Switch 1, <em>w</em><sub>2</sub> at Switch 2).
+                                        <br><strong>Total Delay (Datagram):</strong> Total Delay = 3<em>T</em> + 3&tau; + <em>w</em><sub>1</sub> + <em>w</em><sub>2</sub>.
                                         <br>Each packet may incur different total delays depending on instantaneous network traffic.</li>
-                                    <li><strong>Virtual-Circuit Network:</strong> Uses short local VCIs along a pre-established logical path. Because bandwidth and buffers can be reserved during setup, there is ideally no per-packet waiting delay ($w = 0$) during data transfer, though initial setup and final teardown delays apply once per session.
-                                        <br><strong>Total Delay (Virtual-Circuit):</strong> $\text{Total Delay} = 3T + 3\tau + \text{Setup Delay} + \text{Teardown Delay}$.</li>
+                                    <li><strong>Virtual-Circuit Network:</strong> Uses short local VCIs along a pre-established logical path. Because bandwidth and buffers can be reserved during setup, there is ideally no per-packet waiting delay (<em>w</em> = 0) during data transfer, though initial setup and final teardown delays apply once per session.
+                                        <br><strong>Total Delay (Virtual-Circuit):</strong> Total Delay = 3<em>T</em> + 3&tau; + Setup Delay + Teardown Delay.</li>
                                 </ol>
                                 <p>Datagram networks minimize overhead for short, bursty traffic, whereas virtual-circuit networks amortize setup delay over long sessions to achieve lower, more uniform packet delay.</p>
                             </div>
@@ -301,7 +317,7 @@
                             <strong>Q1. Explain the working of the CRC encoder and decoder.</strong>
                             <div class="answer">
                                 <p><strong>Cyclic Redundancy Check (CRC)</strong> is a powerful polynomial-based cyclic error-detection code used in LANs (Ethernet) and WANs (HDLC) that treats bit strings as binary polynomials and uses modulo-2 (XOR) division.</p>
-                                <p>Suppose a 4-bit dataword is <code>1001</code> and the 4-bit generator divisor is <code>1011</code> ($n-k = 3$ redundant bits). Appending three 0s gives <code>1001000</code>; dividing by <code>1011</code> using XOR yields remainder <code>110</code>, so the transmitted 7-bit codeword is <code>1001110</code>.</p>
+                                <p>Suppose a 4-bit dataword is <code>1001</code> and the 4-bit generator divisor is <code>1011</code> (<em>n</em> &minus; <em>k</em> = 3 redundant bits). Appending three 0s gives <code>1001000</code>; dividing by <code>1011</code> using XOR yields remainder <code>110</code>, so the transmitted 7-bit codeword is <code>1001110</code>.</p>
                                 <div class="diagram" style="text-align: center; margin: 14px 0;">
                                     <svg width="100%" height="150" viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 600px; background: #fff; border-radius: 6px; padding: 6px;">
                                         <!-- Encoder -->
@@ -325,9 +341,9 @@
                                     </svg>
                                 </div>
                                 <ul>
-                                    <li><strong>CRC Encoder:</strong> Takes a $k$-bit dataword and augments it with $(n - k)$ trailing zeros. It performs binary modulo-2 division (XOR without borrows) by a pre-agreed $(n - k + 1)$-bit divisor. The resulting $(n - k)$-bit remainder replaces the appended zeros to form the $n$-bit codeword.</li>
-                                    <li><strong>CRC Decoder:</strong> Receives the potentially corrupted $n$-bit codeword and divides it by the exact same divisor. The resulting $(n - k)$-bit remainder is called the <strong>syndrome</strong>. If every bit of the syndrome is <code>0</code>, the codeword is accepted and the $k$-bit dataword is extracted; otherwise, an error is detected and the frame is discarded.</li>
-                                    <li><strong>Error-Detection Strength:</strong> Properly chosen standard generators (e.g., CRC-16, CRC-32) detect all single-bit errors, all double-bit errors, any odd number of errors (if $(x+1)$ divides $G(x)$), and all burst errors up to length $(n-k)$.</li>
+                                    <li><strong>CRC Encoder:</strong> Takes a <em>k</em>-bit dataword and augments it with (<em>n</em> &minus; <em>k</em>) trailing zeros. It performs binary modulo-2 division (XOR without borrows) by a pre-agreed (<em>n</em> &minus; <em>k</em> + 1)-bit divisor. The resulting (<em>n</em> &minus; <em>k</em>)-bit remainder replaces the appended zeros to form the <em>n</em>-bit codeword.</li>
+                                    <li><strong>CRC Decoder:</strong> Receives the potentially corrupted <em>n</em>-bit codeword and divides it by the exact same divisor. The resulting (<em>n</em> &minus; <em>k</em>)-bit remainder is called the <strong>syndrome</strong>. If every bit of the syndrome is <code>0</code>, the codeword is accepted and the <em>k</em>-bit dataword is extracted; otherwise, an error is detected and the frame is discarded.</li>
+                                    <li><strong>Error-Detection Strength:</strong> Properly chosen standard generators (e.g., CRC-16, CRC-32) detect all single-bit errors, all double-bit errors, any odd number of errors (if (<em>x</em> + 1) divides <em>G</em>(<em>x</em>)), and all burst errors up to length (<em>n</em> &minus; <em>k</em>).</li>
                                 </ul>
                                 <p>Because CRC achieves exceptionally high burst-error detection using simple shift-register XOR hardware, it is the industry standard for data-link error detection.</p>
                             </div>
@@ -344,11 +360,11 @@
                                     <li><strong>Sequence &amp; Acknowledgment Numbers:</strong> Uses 1-bit alternating sequence numbers (<code>0</code> and <code>1</code>, modulo 2) to prevent duplicate frames when an ACK is lost or delayed. Each ACK carries the sequence number of the <em>next expected</em> frame.</li>
                                     <li><strong>Sender FSM (Two States):</strong>
                                         <ol>
-                                            <li><em>Ready State:</em> Waits for a packet from the network layer. Upon arrival, creates a frame with sequence number $S_n$, stores a copy, sends it, starts the timer, and moves to the <em>Blocking</em> state.</li>
-                                            <li><em>Blocking State:</em> Ignores network-layer requests. If an error-free ACK with $\text{ackNo} = (S_n + 1) \bmod 2$ arrives, stops the timer, discards the saved copy, flips $S_n$, and returns to <em>Ready</em>. If the timer expires, resends the saved copy and restarts the timer. Corrupted or mismatched ACKs are ignored.</li>
+                                            <li><em>Ready State:</em> Waits for a packet from the network layer. Upon arrival, creates a frame with sequence number <em>S</em><sub>n</sub>, stores a copy, sends it, starts the timer, and moves to the <em>Blocking</em> state.</li>
+                                            <li><em>Blocking State:</em> Ignores network-layer requests. If an error-free ACK with <code>ackNo</code> = (<em>S</em><sub>n</sub> + 1) mod 2 arrives, stops the timer, discards the saved copy, flips <em>S</em><sub>n</sub>, and returns to <em>Ready</em>. If the timer expires, resends the saved copy and restarts the timer. Corrupted or mismatched ACKs are ignored.</li>
                                         </ol>
                                     </li>
-                                    <li><strong>Receiver FSM (Single Ready State):</strong> Maintains expected sequence number $R_n$. If an error-free frame arrives with $\text{seqNo} = R_n$, delivers data to the network layer, increments $R_n = (R_n + 1) \bmod 2$, and sends ACK($R_n$). If a duplicate arrives ($\text{seqNo} \neq R_n$), discards the frame but re-sends ACK($R_n$).</li>
+                                    <li><strong>Receiver FSM (Single Ready State):</strong> Maintains expected sequence number <em>R</em><sub>n</sub>. If an error-free frame arrives with <code>seqNo</code> = <em>R</em><sub>n</sub>, delivers data to the network layer, increments <em>R</em><sub>n</sub> = (<em>R</em><sub>n</sub> + 1) mod 2, and sends ACK(<em>R</em><sub>n</sub>). If a duplicate arrives (<code>seqNo</code> &ne; <em>R</em><sub>n</sub>), discards the frame but re-sends ACK(<em>R</em><sub>n</sub>).</li>
                                 </ul>
                                 <p>Although simple and reliable, Stop-and-Wait severely underutilizes high bandwidth-delay product links because the sender remains idle for an entire round-trip time after every single frame.</p>
                             </div>
@@ -381,16 +397,16 @@
                         <li>
                             <strong>Q4. Explain Hamming distance and parity-check coding with suitable examples.</strong>
                             <div class="answer">
-                                <p>The <strong>Hamming distance</strong> $d(x, y)$ between two binary words of equal length is the number of bit positions in which they differ (computed as the number of 1s in $x \oplus y$). The <strong>minimum Hamming distance</strong> ($d_{\min}$) of a coding scheme is the smallest Hamming distance among all pairs of valid codewords and directly determines its error-detection and error-correction capabilities.</p>
-                                <p>For example, between <code>x = 10101</code> and <code>y = 11110</code>, the XOR result is <code>01011</code>, which has three 1s, so $d(10101, 11110) = 3$. In a simple even parity-check code, the 4-bit dataword <code>1011</code> (three 1s) receives parity bit <code>1</code> to produce the 5-bit codeword <code>10111</code> (even number of 1s).</p>
+                                <p>The <strong>Hamming distance</strong> <em>d</em>(<em>x</em>, <em>y</em>) between two binary words of equal length is the number of bit positions in which they differ (computed as the number of 1s in <em>x</em> &oplus; <em>y</em>). The <strong>minimum Hamming distance</strong> (<em>d</em><sub>min</sub>) of a coding scheme is the smallest Hamming distance among all pairs of valid codewords and directly determines its error-detection and error-correction capabilities.</p>
+                                <p>For example, between <code>x = 10101</code> and <code>y = 11110</code>, the XOR result is <code>01011</code>, which has three 1s, so <em>d</em>(10101, 11110) = 3. In a simple even parity-check code, the 4-bit dataword <code>1011</code> (three 1s) receives parity bit <code>1</code> to produce the 5-bit codeword <code>10111</code> (even number of 1s).</p>
                                 <ul>
                                     <li><strong>Error Detection &amp; Correction Bounds:</strong>
                                         <ul>
-                                            <li>To guarantee detection of up to $s$ bit errors, the minimum Hamming distance must satisfy $d_{\min} = s + 1$.</li>
-                                            <li>To guarantee correction of up to $t$ bit errors, the minimum Hamming distance must satisfy $d_{\min} = 2t + 1$.</li>
+                                            <li>To guarantee detection of up to <em>s</em> bit errors, the minimum Hamming distance must satisfy <em>d</em><sub>min</sub> = <em>s</em> + 1.</li>
+                                            <li>To guarantee correction of up to <em>t</em> bit errors, the minimum Hamming distance must satisfy <em>d</em><sub>min</sub> = 2<em>t</em> + 1.</li>
                                         </ul>
                                     </li>
-                                    <li><strong>Simple Parity-Check Code:</strong> A linear block code $C(k+1, k)$ that appends a single parity bit $r_0 = (a_{k-1} + \dots + a_0) \bmod 2$ so the total number of 1s in every codeword is even. Its minimum Hamming distance is $d_{\min} = 2$, meaning it detects any single-bit error (and any odd number of bit errors), but cannot detect even-bit errors or correct errors.</li>
+                                    <li><strong>Simple Parity-Check Code:</strong> A linear block code <em>C</em>(<em>k</em> + 1, <em>k</em>) that appends a single parity bit <em>r</em><sub>0</sub> = (<em>a</em><sub><em>k</em>&minus;1</sub> + &hellip; + <em>a</em><sub>0</sub>) mod 2 so the total number of 1s in every codeword is even. Its minimum Hamming distance is <em>d</em><sub>min</sub> = 2, meaning it detects any single-bit error (and any odd number of bit errors), but cannot detect even-bit errors or correct errors.</li>
                                     <li><strong>Two-Dimensional Parity Check:</strong> Arranges datawords in rows and columns, appending parity bits to every row and column. It detects all 1-, 2-, and 3-bit errors and most 4-bit errors, and can pinpoint/correct single-bit errors.</li>
                                 </ul>
                                 <p>Hamming distance establishes the mathematical foundation of coding theory, while parity-check codes provide the simplest, lowest-overhead realization of error detection.</p>
@@ -413,8 +429,8 @@
                                 <p>CSMA/CA avoids collisions using three primary strategies:</p>
                                 <ol>
                                     <li><strong>Interframe Space (IFS):</strong> Even when the medium is sensed idle, a station waits for a short IFS period before transmitting so distant stations' signals can arrive. Shorter IFS values also assign higher priority to control frames (e.g., SIFS &lt; DIFS).</li>
-                                    <li><strong>Contention Window (Backoff):</strong> After IFS, the station chooses a random integer $R$ between $0$ and $2^K - 1$ (binary exponential backoff, where $K$ is the attempt counter) and waits $R$ time slots. If the channel becomes busy during countdown, the timer freezes and resumes once the channel is idle again.</li>
-                                    <li><strong>RTS/CTS &amp; Explicit Acknowledgments:</strong> Before sending data, the sender may transmit a Request-to-Send (RTS) and wait for a Clear-to-Send (CTS), setting a Network Allocation Vector (NAV) timer in nearby stations to prevent hidden-node collisions. Because collisions cannot be sensed directly, the sender waits for an explicit <strong>ACK</strong>; if the ACK timer expires, $K$ increments and backoff repeats up to $K_{\max}$.</li>
+                                    <li><strong>Contention Window (Backoff):</strong> After IFS, the station chooses a random integer <em>R</em> between 0 and 2<sup><em>K</em></sup> &minus; 1 (binary exponential backoff, where <em>K</em> is the attempt counter) and waits <em>R</em> time slots. If the channel becomes busy during countdown, the timer freezes and resumes once the channel is idle again.</li>
+                                    <li><strong>RTS/CTS &amp; Explicit Acknowledgments:</strong> Before sending data, the sender may transmit a Request-to-Send (RTS) and wait for a Clear-to-Send (CTS), setting a Network Allocation Vector (NAV) timer in nearby stations to prevent hidden-node collisions. Because collisions cannot be sensed directly, the sender waits for an explicit <strong>ACK</strong>; if the ACK timer expires, <em>K</em> increments and backoff repeats up to <em>K</em><sub>max</sub>.</li>
                                 </ol>
                                 <p>By combining IFS deferral, randomized backoff, NAV reservation, and explicit ACKs, CSMA/CA reliably coordinates shared wireless channels.</p>
                             </div>
@@ -435,14 +451,14 @@
                             <strong>Q7. Explain Selective Repeat / sliding-window protocol.</strong>
                             <div class="answer">
                                 <p><strong>Selective Repeat ARQ</strong> is a pipelined sliding-window protocol that improves efficiency over Go-Back-N on noisy links by allowing the receiver to accept and buffer out-of-order frames and instructing the sender to retransmit <em>only</em> the specific frames that were lost or corrupted.</p>
-                                <p>For example, with 3-bit sequence numbers ($m = 3$, max window size $2^{m-1} = 4$), if frames 0, 1, 2, 3 are sent and frame 1 is lost, the receiver buffers frames 2 and 3 and requests only frame 1; once frame 1 arrives, frames 1, 2, and 3 are delivered together in order.</p>
+                                <p>For example, with 3-bit sequence numbers (<em>m</em> = 3, max window size 2<sup><em>m</em>&minus;1</sup> = 4), if frames 0, 1, 2, 3 are sent and frame 1 is lost, the receiver buffers frames 2 and 3 and requests only frame 1; once frame 1 arrives, frames 1, 2, and 3 are delivered together in order.</p>
                                 <div class="diagram" style="text-align: center; margin: 14px 0;">
                                     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Selective_repeat_space-time_diagram.png" onerror="this.src='https://placehold.co/480x280/ffffff/1e293b?text=Selective+Repeat+ARQ+Diagram'" alt="Selective Repeat ARQ Space-Time Diagram" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
                                 </div>
                                 <ul>
-                                    <li><strong>Window Size Constraint:</strong> Both the sender window and receiver window have maximum size $W_s = W_r = 2^{m-1}$ (half the sequence number space $2^m$). If window sizes exceed $2^{m-1}$, old retransmitted frames can overlap with new sequence numbers after wrap-around, causing ambiguity.</li>
-                                    <li><strong>Sender Operation:</strong> Maintains variables $S_f$ (first outstanding frame), $S_n$ (next frame to send), and individual timers for each outstanding frame. When a timer expires (or a NAK arrives), only that specific frame is retransmitted.</li>
-                                    <li><strong>Receiver Operation:</strong> Maintains $R_n$ (earliest expected frame). Any error-free frame within the receive window $[R_n, R_n + 2^{m-1} - 1]$ is accepted, acknowledged individually, and stored in the receiver buffer until contiguous frames starting at $R_n$ can be passed upward and the window slides forward.</li>
+                                    <li><strong>Window Size Constraint:</strong> Both the sender window and receiver window have maximum size <em>W</em><sub>s</sub> = <em>W</em><sub>r</sub> = 2<sup><em>m</em>&minus;1</sup> (half the sequence number space 2<sup><em>m</em></sup>). If window sizes exceed 2<sup><em>m</em>&minus;1</sup>, old retransmitted frames can overlap with new sequence numbers after wrap-around, causing ambiguity.</li>
+                                    <li><strong>Sender Operation:</strong> Maintains variables <em>S</em><sub>f</sub> (first outstanding frame), <em>S</em><sub>n</sub> (next frame to send), and individual timers for each outstanding frame. When a timer expires (or a NAK arrives), only that specific frame is retransmitted.</li>
+                                    <li><strong>Receiver Operation:</strong> Maintains <em>R</em><sub>n</sub> (earliest expected frame). Any error-free frame within the receive window [<em>R</em><sub>n</sub>, <em>R</em><sub>n</sub> + 2<sup><em>m</em>&minus;1</sup> &minus; 1] is accepted, acknowledged individually, and stored in the receiver buffer until contiguous frames starting at <em>R</em><sub>n</sub> can be passed upward and the window slides forward.</li>
                                 </ul>
                                 <p>Selective Repeat maximizes bandwidth utilization over error-prone links at the expense of greater receiver buffer memory and per-frame timer logic.</p>
                             </div>
@@ -480,10 +496,10 @@
                             <strong>Q9. Discuss controlled-access protocol using the reservation method.</strong>
                             <div class="answer">
                                 <p>In <strong>controlled-access protocols</strong>, stations consult one another to determine which station has the right to send, preventing collisions entirely. Under the <strong>Reservation method</strong>, a station must explicitly reserve a transmission slot before sending actual data frames.</p>
-                                <p>Consider a shared channel with 5 stations ($N = 5$). Each time interval begins with a reservation frame containing 5 minislots; if stations 1, 3, and 4 set their respective reservation bits to <code>1</code>, only stations 1, 3, and 4 transmit their data frames sequentially immediately afterward.</p>
+                                <p>Consider a shared channel with 5 stations (<em>N</em> = 5). Each time interval begins with a reservation frame containing 5 minislots; if stations 1, 3, and 4 set their respective reservation bits to <code>1</code>, only stations 1, 3, and 4 transmit their data frames sequentially immediately afterward.</p>
                                 <ul>
                                     <li><strong>Structure of Intervals:</strong> Time is divided into repeating intervals, each consisting of a <em>reservation frame</em> followed by one or more <em>data frames</em>.</li>
-                                    <li><strong>Minislot Allocation:</strong> If there are $N$ stations in the network, the reservation frame contains exactly $N$ reservation minislots—one dedicated to each station. A station needing to send data broadcasts a short reservation signal in its assigned minislot.</li>
+                                    <li><strong>Minislot Allocation:</strong> If there are <em>N</em> stations in the network, the reservation frame contains exactly <em>N</em> reservation minislots—one dedicated to each station. A station needing to send data broadcasts a short reservation signal in its assigned minislot.</li>
                                     <li><strong>Collision-Free Data Transfer:</strong> Because every station listens to the reservation frame, all nodes know exactly which stations have reserved turns and transmit in fixed order without contention.</li>
                                 </ul>
                                 <p>The reservation method eliminates collisions and provides deterministic delay bounds, making it well-suited for satellite networks and high-load shared channels.</p>
@@ -497,16 +513,16 @@
                                 <ol>
                                     <li><strong>Sender (Checksum Generation):</strong>
                                         <ul>
-                                            <li>Add all data items: $7 + 11 + 12 + 0 + 6 = 36$.</li>
-                                            <li>Convert $36$ to binary: <code>100100</code> (6 bits). Since the word size is 4 bits, wrap the leftmost 2 overflow bits (<code>10</code> = 2) and add to the rightmost 4 bits (<code>0100</code> = 4): $4 + 2 = 6$ (<code>0110</code>).</li>
-                                            <li>Take the <strong>1's complement</strong> of wrapped sum <code>0110</code> (6): flip all bits to obtain <code>1001</code> ($15 - 6 = 9$).</li>
+                                            <li>Add all data items: 7 + 11 + 12 + 0 + 6 = 36.</li>
+                                            <li>Convert 36 to binary: <code>100100</code> (6 bits). Since the word size is 4 bits, wrap the leftmost 2 overflow bits (<code>10</code> = 2) and add to the rightmost 4 bits (<code>0100</code> = 4): 4 + 2 = 6 (<code>0110</code>).</li>
+                                            <li>Take the <strong>1's complement</strong> of wrapped sum <code>0110</code> (6): flip all bits to obtain <code>1001</code> (15 &minus; 6 = 9).</li>
                                             <li><strong>Transmitted Set:</strong> <code>7, 11, 12, 0, 6, 9</code> (where <code>9</code> is the checksum).</li>
                                         </ul>
                                     </li>
                                     <li><strong>Receiver (Checksum Verification):</strong>
                                         <ul>
-                                            <li>Add all received numbers including the checksum: $7 + 11 + 12 + 0 + 6 + 9 = 45$.</li>
-                                            <li>Convert $45$ to binary: <code>101101</code>. Wrap the extra left bits (<code>10</code> = 2) onto the right 4 bits (<code>1101</code> = 13): $13 + 2 = 15$ (<code>1111</code>).</li>
+                                            <li>Add all received numbers including the checksum: 7 + 11 + 12 + 0 + 6 + 9 = 45.</li>
+                                            <li>Convert 45 to binary: <code>101101</code>. Wrap the extra left bits (<code>10</code> = 2) onto the right 4 bits (<code>1101</code> = 13): 13 + 2 = 15 (<code>1111</code>).</li>
                                             <li>Take the 1's complement of <code>1111</code>: result is <code>0000</code> (<strong>0</strong>). Because the final complement is zero, the data are accepted as error-free; any non-zero result causes the packet to be discarded.</li>
                                         </ul>
                                     </li>
@@ -518,7 +534,7 @@
                             <strong>Q11. Explain the difference between ALOHA and Slotted ALOHA.</strong>
                             <div class="answer">
                                 <p><strong>ALOHA</strong> is the earliest random-access protocol developed at the University of Hawaii for shared wireless broadcast channels, existing in two versions: <strong>Pure ALOHA</strong> (unsynchronized) and <strong>Slotted ALOHA</strong> (time-synchronized).</p>
-                                <p>In Pure ALOHA, any station transmits immediately whenever it has a frame ready, whereas in Slotted ALOHA, stations must wait until the exact start of the next discrete time slot of duration $T_{fr}$.</p>
+                                <p>In Pure ALOHA, any station transmits immediately whenever it has a frame ready, whereas in Slotted ALOHA, stations must wait until the exact start of the next discrete time slot of duration <em>T</em><sub>fr</sub>.</p>
                                 <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse; margin: 12px 0;">
                                     <thead>
                                         <tr>
@@ -528,10 +544,10 @@
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        <tr><td><strong>Time Synchronization</strong></td><td>Not required; stations send at any instant</td><td>Required; time divided into slots of length $T_{fr}$</td></tr>
-                                        <tr><td><strong>Vulnerable Time</strong></td><td>$2 \times T_{fr}$ (collision if another frame overlaps before or during)</td><td>$1 \times T_{fr}$ (only frames sent in the same slot collide)</td></tr>
-                                        <tr><td><strong>Throughput Formula</strong></td><td>$S = G \times e^{-2G}$</td><td>$S = G \times e^{-G}$</td></tr>
-                                        <tr><td><strong>Maximum Throughput ($S_{\max}$)</strong></td><td>$0.184$ (18.4%) at offered load $G = 0.5$</td><td>$0.368$ (36.8%) at offered load $G = 1.0$</td></tr>
+                                        <tr><td><strong>Time Synchronization</strong></td><td>Not required; stations send at any instant</td><td>Required; time divided into slots of length <em>T</em><sub>fr</sub></td></tr>
+                                        <tr><td><strong>Vulnerable Time</strong></td><td>2 &times; <em>T</em><sub>fr</sub> (collision if another frame overlaps before or during)</td><td>1 &times; <em>T</em><sub>fr</sub> (only frames sent in the same slot collide)</td></tr>
+                                        <tr><td><strong>Throughput Formula</strong></td><td><em>S</em> = <em>G</em> &times; <em>e</em><sup>&minus;2<em>G</em></sup></td><td><em>S</em> = <em>G</em> &times; <em>e</em><sup>&minus;<em>G</em></sup></td></tr>
+                                        <tr><td><strong>Maximum Throughput (<em>S</em><sub>max</sub>)</strong></td><td>0.184 (18.4%) at offered load <em>G</em> = 0.5</td><td>0.368 (36.8%) at offered load <em>G</em> = 1.0</td></tr>
                                     </tbody>
                                 </table>
                                 <p>By introducing slot synchronization, Slotted ALOHA halves the vulnerable time window and doubles peak channel efficiency compared to Pure ALOHA.</p>
@@ -595,17 +611,17 @@
                             <strong>Q2. Explain Distance Vector Routing and its algorithm.</strong>
                             <div class="answer">
                                 <p><strong>Distance Vector (DV) Routing</strong> is a distributed, iterative routing paradigm based on the <strong>Bellman-Ford equation</strong> in which every router maintains a one-dimensional array (distance vector) of least-cost distances to all destinations and periodically exchanges this vector only with its immediate neighbors.</p>
-                                <p>For instance, if Router A knows its direct link cost to Neighbor B is $2$ and Neighbor B advertises a distance of $4$ to Destination E, Router A computes its candidate cost via B as $2 + 4 = 6$ and updates its forwarding table if $6$ is lower than its current cost to E.</p>
+                                <p>For instance, if Router A knows its direct link cost to Neighbor B is 2 and Neighbor B advertises a distance of 4 to Destination E, Router A computes its candidate cost via B as 2 + 4 = 6 and updates its forwarding table if 6 is lower than its current cost to E.</p>
                                 <ul>
-                                    <li><strong>Bellman-Ford Equation:</strong> $D_{xy} = \min_{v} \{ c_{xv} + D_{vy} \}$, where $c_{xv}$ is the direct link cost from node $x$ to neighbor $v$, and $D_{vy}$ is neighbor $v$'s advertised distance to destination $y$.</li>
-                                    <li><strong>Algorithm Steps (at each node $x$):</strong>
+                                    <li><strong>Bellman-Ford Equation:</strong> <em>D</em><sub><em>xy</em></sub> = min<sub><em>v</em></sub> { <em>c</em><sub><em>xv</em></sub> + <em>D</em><sub><em>vy</em></sub> }, where <em>c</em><sub><em>xv</em></sub> is the direct link cost from node <em>x</em> to neighbor <em>v</em>, and <em>D</em><sub><em>vy</em></sub> is neighbor <em>v</em>'s advertised distance to destination <em>y</em>.</li>
+                                    <li><strong>Algorithm Steps (at each node <em>x</em>):</strong>
                                         <ol>
-                                            <li><strong>Initialization:</strong> Set $D_x[x] = 0$, $D_x[v] = c_{xv}$ for all directly attached neighbors, and $D_x[y] = \infty$ for all non-neighbors; send $D_x$ to all neighbors.</li>
-                                            <li><strong>Update Loop (Event-Driven):</strong> Whenever a distance vector $D_w$ arrives from neighbor $w$ (or a local link cost changes), recompute $D_x[y] = \min(D_x[y], c_{xw} + D_w[y])$ for every destination $y$.</li>
-                                            <li><strong>Propagation:</strong> If any entry in $D_x$ changes, transmit the updated vector to all immediate neighbors until all tables converge.</li>
+                                            <li><strong>Initialization:</strong> Set <em>D</em><sub><em>x</em></sub>[<em>x</em>] = 0, <em>D</em><sub><em>x</em></sub>[<em>v</em>] = <em>c</em><sub><em>xv</em></sub> for all directly attached neighbors, and <em>D</em><sub><em>x</em></sub>[<em>y</em>] = &infin; for all non-neighbors; send <em>D</em><sub><em>x</em></sub> to all neighbors.</li>
+                                            <li><strong>Update Loop (Event-Driven):</strong> Whenever a distance vector <em>D</em><sub><em>w</em></sub> arrives from neighbor <em>w</em> (or a local link cost changes), recompute <em>D</em><sub><em>x</em></sub>[<em>y</em>] = min(<em>D</em><sub><em>x</em></sub>[<em>y</em>], <em>c</em><sub><em>xw</em></sub> + <em>D</em><sub><em>w</em></sub>[<em>y</em>]) for every destination <em>y</em>.</li>
+                                            <li><strong>Propagation:</strong> If any entry in <em>D</em><sub><em>x</em></sub> changes, transmit the updated vector to all immediate neighbors until all tables converge.</li>
                                         </ol>
                                     </li>
-                                    <li><strong>Count-to-Infinity Problem:</strong> While good news (lower link cost) spreads rapidly, bad news (a link failure) can cause two routers to bounce incrementing costs back and forth indefinitely. Mitigated using <strong>Split Horizon</strong> (never advertise a route back out the interface it was learned from) and <strong>Poison Reverse</strong> (advertise it back with cost $\infty$).</li>
+                                    <li><strong>Count-to-Infinity Problem:</strong> While good news (lower link cost) spreads rapidly, bad news (a link failure) can cause two routers to bounce incrementing costs back and forth indefinitely. Mitigated using <strong>Split Horizon</strong> (never advertise a route back out the interface it was learned from) and <strong>Poison Reverse</strong> (advertise it back with cost &infin;).</li>
                                 </ul>
                                 <p>Distance vector routing is simple and low-memory (implemented in RIP), making it effective for small-to-medium autonomous systems.</p>
                             </div>
@@ -646,18 +662,18 @@
                             <strong>Q5. Explain Dijkstra's algorithm to compute the shortest or least-cost path through a graph.</strong>
                             <div class="answer">
                                 <p><strong>Dijkstra's algorithm</strong> is a greedy graph algorithm used in Link-State Routing (OSPF) to compute the least-cost (shortest-path) tree from a single source router to every other router in a weighted network graph with non-negative link costs.</p>
-                                <p>Consider a 4-node graph with source $A$ and edges $A\text{-}B(2)$, $A\text{-}C(5)$, $B\text{-}C(1)$, $B\text{-}D(4)$, $C\text{-}D(1)$. Starting with $D(A)=0$, $B$ is finalized at cost $2$, relaxing $C$ to $2+1=3$ and $D$ to $2+4=6$; next $C$ is finalized at cost $3$, relaxing $D$ to $3+1=4$; finally $D$ is finalized at cost $4$ via path $A \rightarrow B \rightarrow C \rightarrow D$.</p>
+                                <p>Consider a 4-node graph with source <em>A</em> and edges <em>A</em>&ndash;<em>B</em>(2), <em>A</em>&ndash;<em>C</em>(5), <em>B</em>&ndash;<em>C</em>(1), <em>B</em>&ndash;<em>D</em>(4), <em>C</em>&ndash;<em>D</em>(1). Starting with <em>D</em>(<em>A</em>) = 0, <em>B</em> is finalized at cost 2, relaxing <em>C</em> to 2 + 1 = 3 and <em>D</em> to 2 + 4 = 6; next <em>C</em> is finalized at cost 3, relaxing <em>D</em> to 3 + 1 = 4; finally <em>D</em> is finalized at cost 4 via path <em>A</em> &rarr; <em>B</em> &rarr; <em>C</em> &rarr; <em>D</em>.</p>
                                 <div class="diagram" style="text-align: center; margin: 14px 0;">
                                     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dijkstra_Animation.gif" onerror="this.src='https://placehold.co/500x260/ffffff/1e293b?text=Dijkstra+Shortest+Path+Algorithm'" alt="Dijkstra Shortest Path Algorithm Animation" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
                                 </div>
                                 <ol>
-                                    <li><strong>Initialization:</strong> Put the root node $u$ in the permanent tree set $N' = \{u\}$. For every node $v$, set $D(v) = c(u, v)$ if directly adjacent to $u$, else $D(v) = \infty$.</li>
-                                    <li><strong>Selection:</strong> Find an unvisited node $w \notin N'$ with the minimum current cost $D(w)$, and add $w$ to $N'$.</li>
-                                    <li><strong>Edge Relaxation:</strong> For every unvisited neighbor $v \notin N'$ of $w$, update its tentative distance:
-                                        <br>$D(v) = \min\big(D(v),\; D(w) + c(w, v)\big)$, recording $w$ as the predecessor if updated.</li>
-                                    <li><strong>Termination:</strong> Repeat Steps 2 and 3 until all nodes belong to $N'$, then extract the next-hop forwarding table from the resulting shortest-path tree.</li>
+                                    <li><strong>Initialization:</strong> Put the root node <em>u</em> in the permanent tree set <em>N</em>&prime; = {<em>u</em>}. For every node <em>v</em>, set <em>D</em>(<em>v</em>) = <em>c</em>(<em>u</em>, <em>v</em>) if directly adjacent to <em>u</em>, else <em>D</em>(<em>v</em>) = &infin;.</li>
+                                    <li><strong>Selection:</strong> Find an unvisited node <em>w</em> &notin; <em>N</em>&prime; with the minimum current cost <em>D</em>(<em>w</em>), and add <em>w</em> to <em>N</em>&prime;.</li>
+                                    <li><strong>Edge Relaxation:</strong> For every unvisited neighbor <em>v</em> &notin; <em>N</em>&prime; of <em>w</em>, update its tentative distance:
+                                        <br><em>D</em>(<em>v</em>) = min(<em>D</em>(<em>v</em>), <em>D</em>(<em>w</em>) + <em>c</em>(<em>w</em>, <em>v</em>)), recording <em>w</em> as the predecessor if updated.</li>
+                                    <li><strong>Termination:</strong> Repeat Steps 2 and 3 until all nodes belong to <em>N</em>&prime;, then extract the next-hop forwarding table from the resulting shortest-path tree.</li>
                                 </ol>
-                                <p>With $O(V^2)$ complexity (or $O(E \log V)$ using a priority queue), Dijkstra's algorithm rapidly produces optimal, loop-free shortest paths once complete topology is known.</p>
+                                <p>With <em>O</em>(<em>V</em><sup>2</sup>) complexity (or <em>O</em>(<em>E</em> log <em>V</em>) using a priority queue), Dijkstra's algorithm rapidly produces optimal, loop-free shortest paths once complete topology is known.</p>
                             </div>
                         </li>
                         <li>
@@ -670,14 +686,14 @@
                                         <tr><th>Class</th><th>Leading Bits</th><th>First Octet Range</th><th>Default Mask</th><th>Purpose</th></tr>
                                     </thead>
                                     <tbody>
-                                        <tr><td><strong>Class A</strong></td><td><code>0</code></td><td>0 – 127</td><td><code>/8</code> (255.0.0.0)</td><td>Very large networks ($2^{24}$ addresses)</td></tr>
-                                        <tr><td><strong>Class B</strong></td><td><code>10</code></td><td>128 – 191</td><td><code>/16</code> (255.255.0.0)</td><td>Medium/large orgs ($2^{16}$ addresses)</td></tr>
+                                        <tr><td><strong>Class A</strong></td><td><code>0</code></td><td>0 – 127</td><td><code>/8</code> (255.0.0.0)</td><td>Very large networks (2<sup>24</sup> addresses)</td></tr>
+                                        <tr><td><strong>Class B</strong></td><td><code>10</code></td><td>128 – 191</td><td><code>/16</code> (255.255.0.0)</td><td>Medium/large orgs (2<sup>16</sup> addresses)</td></tr>
                                         <tr><td><strong>Class C</strong></td><td><code>110</code></td><td>192 – 223</td><td><code>/24</code> (255.255.255.0)</td><td>Small orgs (256 addresses)</td></tr>
                                         <tr><td><strong>Class D</strong></td><td><code>1110</code></td><td>224 – 239</td><td>N/A</td><td>Multicast addressing</td></tr>
                                         <tr><td><strong>Class E</strong></td><td><code>1111</code></td><td>240 – 255</td><td>N/A</td><td>Reserved / experimental</td></tr>
                                     </tbody>
                                 </table>
-                                <p><strong>Classless Addressing (CIDR):</strong> Eliminates fixed classes by appending a variable prefix length <code>/n</code> (0 to 32) in slash notation (e.g., <code>205.16.37.39/28</code>). Each allocated block must satisfy three rules: (1) addresses must be <strong>contiguous</strong>, (2) block size must be a <strong>power of 2</strong> ($2^{32-n}$), and (3) the first address must be <strong>evenly divisible</strong> by the block size. CIDR also enables <em>address aggregation (supernetting)</em> to keep backbone router tables compact.</p>
+                                <p><strong>Classless Addressing (CIDR):</strong> Eliminates fixed classes by appending a variable prefix length <code>/n</code> (0 to 32) in slash notation (e.g., <code>205.16.37.39/28</code>). Each allocated block must satisfy three rules: (1) addresses must be <strong>contiguous</strong>, (2) block size must be a <strong>power of 2</strong> (2<sup>32&minus;<em>n</em></sup>), and (3) the first address must be <strong>evenly divisible</strong> by the block size. CIDR also enables <em>address aggregation (supernetting)</em> to keep backbone router tables compact.</p>
                                 <p>Transitioning from rigid classful allocation to CIDR extended the operational life of IPv4 and enabled scalable hierarchical Internet routing.</p>
                             </div>
                         </li>
@@ -725,7 +741,7 @@
                             <strong>Q9. Explain MOSPF with an example and suitable diagram.</strong>
                             <div class="answer">
                                 <p><strong>Multicast Open Shortest Path First (MOSPF)</strong> is a multicast extension to the unicast OSPF protocol that constructs <strong>source-based shortest-path multicast trees</strong> on demand using link-state topology knowledge and IGMP group membership reports.</p>
-                                <p>For example, when a video server in an OSPF area streams live lectures to multicast group $G$, edge routers connected to subscribed classrooms flood Group-Membership LSAs; every router then runs Dijkstra's algorithm rooted at the video server to prune branches without group members and forward packets only toward active receivers.</p>
+                                <p>For example, when a video server in an OSPF area streams live lectures to multicast group <em>G</em>, edge routers connected to subscribed classrooms flood Group-Membership LSAs; every router then runs Dijkstra's algorithm rooted at the video server to prune branches without group members and forward packets only toward active receivers.</p>
                                 <div class="diagram" style="text-align: center; margin: 14px 0;">
                                     <svg width="100%" height="145" viewBox="0 0 560 145" xmlns="http://www.w3.org/2000/svg" style="max-width: 560px; background: #fff; border-radius: 6px; padding: 6px;">
                                         <circle cx="80" cy="72" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="80" y="76" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">Source</text>
@@ -742,8 +758,8 @@
                                     </svg>
                                 </div>
                                 <ul>
-                                    <li><strong>Group-Membership LSA:</strong> Each MOSPF router uses IGMP to discover local hosts belonging to multicast group $G$ and floods a new <em>Group-Membership LSA</em> throughout the area.</li>
-                                    <li><strong>Data-Driven Tree Computation:</strong> Rather than precomputing trees for every possible $(S, G)$ pair, MOSPF computes the least-cost tree rooted at source $S$ via Dijkstra only when the first multicast packet for $(S, G)$ arrives, pruning subtrees without group members and caching the result.</li>
+                                    <li><strong>Group-Membership LSA:</strong> Each MOSPF router uses IGMP to discover local hosts belonging to multicast group <em>G</em> and floods a new <em>Group-Membership LSA</em> throughout the area.</li>
+                                    <li><strong>Data-Driven Tree Computation:</strong> Rather than precomputing trees for every possible (<em>S</em>, <em>G</em>) pair, MOSPF computes the least-cost tree rooted at source <em>S</em> via Dijkstra only when the first multicast packet for (<em>S</em>, <em>G</em>) arrives, pruning subtrees without group members and caching the result.</li>
                                     <li><strong>Least-Cost Tree Advantage:</strong> Eliminates flood-and-prune overhead (unlike DVMRP) because every router already knows exact group locations from the shared LSDB.</li>
                                 </ul>
                                 <p>MOSPF efficiently integrates multicast delivery into existing OSPF domains, though computing per-source trees increases CPU load in very large networks with many sources.</p>
@@ -757,9 +773,9 @@
                                 <ol>
                                     <li><strong>Phase 1 – Create Link-State Packets (LSPs):</strong> Each router identifies its directly attached neighbors and measures link costs (metric), packaging <code>(Router ID, Sequence Number, Age, List of Neighbor &amp; Link Costs)</code> into an LSP whenever a link changes or periodically.</li>
                                     <li><strong>Phase 2 – Reliable Flooding:</strong> Each router sends its LSP out all interfaces; receiving routers compare sequence numbers, store newer LSPs in their <strong>Link-State Database (LSDB)</strong>, and forward copies out all other interfaces so every router obtains an identical global graph.</li>
-                                    <li><strong>Phase 3 – Compute Shortest-Path Tree (Dijkstra):</strong> Using the LSDB as a weighted graph $G(V, E)$, each router runs Dijkstra's algorithm rooted at itself to find minimum-cost paths to all nodes:
+                                    <li><strong>Phase 3 – Compute Shortest-Path Tree (Dijkstra):</strong> Using the LSDB as a weighted graph <em>G</em>(<em>V</em>, <em>E</em>), each router runs Dijkstra's algorithm rooted at itself to find minimum-cost paths to all nodes:
                                         <pre style="background:#f8fafc; color:#0f172a; padding:10px; border-radius:6px; overflow-x:auto; font-size:0.85rem;">1. Initialize: Tree = {root}; D[root] = 0;
-   For each node v != root: D[v] = cost(root, v) if adjacent else ∞
+   For each node v != root: D[v] = cost(root, v) if adjacent else &infin;
 2. While Tree != V:
    Select node w not in Tree with minimum D[w]
    Add w to Tree
@@ -779,7 +795,7 @@
                                 <p>In a small campus network of 6 routers, RIP routers broadcast their routing tables every 30 seconds; if a link fails, neighbors detect the missing updates after 180 seconds and reroute traffic around the failure.</p>
                                 <ul>
                                     <li><strong>Hop-Count Metric &amp; Diameter Limit:</strong> Each traversed network counts as 1 hop. Maximum valid distance is <strong>15 hops</strong>; a cost of <strong>16</strong> represents infinity (unreachable), limiting RIP to small autonomous systems while bounding count-to-infinity loops.</li>
-                                    <li><strong>RIP Update Algorithm:</strong> Upon receiving a RIP response message from neighbor $N$, a router increments every advertised hop count by 1 and sets next-hop to $N$. For each destination: (a) if not in table, add it; (b) if next-hop equals $N$, replace existing entry even if cost grew; (c) if next-hop differs, replace only if the new hop count is strictly smaller.</li>
+                                    <li><strong>RIP Update Algorithm:</strong> Upon receiving a RIP response message from neighbor <em>N</em>, a router increments every advertised hop count by 1 and sets next-hop to <em>N</em>. For each destination: (a) if not in table, add it; (b) if next-hop equals <em>N</em>, replace existing entry even if cost grew; (c) if next-hop differs, replace only if the new hop count is strictly smaller.</li>
                                     <li><strong>Three Timers &amp; Loop Prevention:</strong> Uses a <em>Periodic Timer</em> (25–35 s randomized updates), <em>Expiration Timer</em> (180 s marks a route invalid with cost 16), and <em>Garbage Collection Timer</em> (120 s before purging an expired route), combined with Split Horizon, Poison Reverse, and Triggered Updates.</li>
                                 </ul>
                                 <p>RIP (v1 classful, v2 classless with CIDR/authentication) remains prized for zero-configuration simplicity in small networks despite slower convergence than OSPF.</p>
@@ -789,25 +805,25 @@
                             <strong>Q12. Solve subnetting/address-allocation problems involving a given ISP address block.</strong>
                             <div class="answer">
                                 <p>In classless addressing (CIDR), an <strong>ISP address allocation problem</strong> divides a parent address block into variable-length subnets (VLSM) while strictly obeying the three block rules: contiguous addresses, size as a power of 2, and start address divisible by block size.</p>
-                                <p><strong>Solved Standard Forouzan Problem:</strong> An ISP is granted the block <code>190.100.0.0/16</code> ($2^{16} = 65{,}536$ addresses) and must allocate addresses to three customer groups:</p>
+                                <p><strong>Solved Standard Forouzan Problem:</strong> An ISP is granted the block <code>190.100.0.0/16</code> (2<sup>16</sup> = 65,536 addresses) and must allocate addresses to three customer groups:</p>
                                 <ol>
                                     <li><strong>Group 1 (64 customers, each needing 256 addresses):</strong>
-                                        <br>Prefix length per customer: $n = 32 - \log_2(256) = 32 - 8 = 24$ (<code>/24</code>).
-                                        <br>Total addresses = $64 \times 256 = 16{,}384$.
+                                        <br>Prefix length per customer: <em>n</em> = 32 &minus; log<sub>2</sub>(256) = 32 &minus; 8 = 24 (<code>/24</code>).
+                                        <br>Total addresses = 64 &times; 256 = 16,384.
                                         <br>1st customer: <code>190.100.0.0/24</code> to <code>190.100.0.255/24</code> ...
                                         <br>64th customer: <code>190.100.63.0/24</code> to <code>190.100.63.255/24</code>.</li>
                                     <li><strong>Group 2 (128 customers, each needing 128 addresses):</strong>
-                                        <br>Prefix length per customer: $n = 32 - \log_2(128) = 32 - 7 = 25$ (<code>/25</code>).
-                                        <br>Total addresses = $128 \times 128 = 16{,}384$.
+                                        <br>Prefix length per customer: <em>n</em> = 32 &minus; log<sub>2</sub>(128) = 32 &minus; 7 = 25 (<code>/25</code>).
+                                        <br>Total addresses = 128 &times; 128 = 16,384.
                                         <br>1st customer: <code>190.100.64.0/25</code> to <code>190.100.64.127/25</code> ...
                                         <br>128th customer: <code>190.100.127.128/25</code> to <code>190.100.127.255/25</code>.</li>
                                     <li><strong>Group 3 (128 customers, each needing 64 addresses):</strong>
-                                        <br>Prefix length per customer: $n = 32 - \log_2(64) = 32 - 6 = 26$ (<code>/26</code>).
-                                        <br>Total addresses = $128 \times 64 = 8{,}192$.
+                                        <br>Prefix length per customer: <em>n</em> = 32 &minus; log<sub>2</sub>(64) = 32 &minus; 6 = 26 (<code>/26</code>).
+                                        <br>Total addresses = 128 &times; 64 = 8,192.
                                         <br>1st customer: <code>190.100.128.0/26</code> to <code>190.100.128.63/26</code> ...
                                         <br>128th customer: <code>190.100.159.192/26</code> to <code>190.100.159.255/26</code>.</li>
                                 </ol>
-                                <p><strong>Remaining Unallocated Addresses:</strong> Total granted $= 65{,}536$; Total allocated $= 16{,}384 + 16{,}384 + 8{,}192 = 40{,}960$; Remaining $= 65{,}536 - 40{,}960 = 24{,}576$ addresses (<code>190.100.160.0</code> to <code>190.100.255.255</code>).</p>
+                                <p><strong>Remaining Unallocated Addresses:</strong> Total granted = 65,536; Total allocated = 16,384 + 16,384 + 8,192 = 40,960; Remaining = 65,536 &minus; 40,960 = 24,576 addresses (<code>190.100.160.0</code> to <code>190.100.255.255</code>).</p>
                                 <p>Allocating largest blocks first guarantees boundary alignment with the divisibility rule and minimizes address fragmentation.</p>
                             </div>
                         </li>
@@ -815,18 +831,18 @@
                             <strong>Q13. Explain Bellman-Ford algorithm.</strong>
                             <div class="answer">
                                 <p>The <strong>Bellman-Ford algorithm</strong> computes shortest paths from a source vertex to all other vertices in a weighted graph by repeatedly relaxing every edge, forming the mathematical engine behind distributed Distance Vector routing (RIP).</p>
-                                <p>Given a graph where node $A$ connects to $B$ (cost 3) and $C$ (cost 5), and $B$ connects to $D$ (cost 4) while $C$ connects to $D$ (cost 1), Bellman-Ford evaluates $D_{A,D} = \min(c_{AB} + D_{BD}, c_{AC} + D_{CD}) = \min(3+4, 5+1) = 6$ via neighbor $C$.</p>
+                                <p>Given a graph where node <em>A</em> connects to <em>B</em> (cost 3) and <em>C</em> (cost 5), and <em>B</em> connects to <em>D</em> (cost 4) while <em>C</em> connects to <em>D</em> (cost 1), Bellman-Ford evaluates <em>D</em><sub><em>A,D</em></sub> = min(<em>c</em><sub><em>AB</em></sub> + <em>D</em><sub><em>BD</em></sub>, <em>c</em><sub><em>AC</em></sub> + <em>D</em><sub><em>CD</em></sub>) = min(3 + 4, 5 + 1) = 6 via neighbor <em>C</em>.</p>
                                 <ul>
                                     <li><strong>Core Recurrence Relation:</strong>
-                                        <br>$D_{ij} = \min_{k \in \text{neighbors}(i)} \{ c_{ik} + D_{kj} \}$, where $c_{ik}$ is the direct edge weight from $i$ to neighbor $k$ and $D_{kj}$ is the known shortest cost from $k$ to destination $j$.</li>
+                                        <br><em>D</em><sub><em>ij</em></sub> = min<sub><em>k</em> &isin; neighbors(<em>i</em>)</sub> { <em>c</em><sub><em>ik</em></sub> + <em>D</em><sub><em>kj</em></sub> }, where <em>c</em><sub><em>ik</em></sub> is the direct edge weight from <em>i</em> to neighbor <em>k</em> and <em>D</em><sub><em>kj</em></sub> is the known shortest cost from <em>k</em> to destination <em>j</em>.</li>
                                     <li><strong>Algorithm Procedure:</strong>
                                         <ol>
-                                            <li>Initialize $D[\text{source}] = 0$ and $D[v] = \infty$ for all other vertices $v \in V$.</li>
-                                            <li>Repeat $|V| - 1$ times: for every directed edge $(u, v)$ with weight $w(u, v)$, if $D[u] + w(u, v) &lt; D[v]$, update $D[v] = D[u] + w(u, v)$.</li>
+                                            <li>Initialize <em>D</em>[source] = 0 and <em>D</em>[<em>v</em>] = &infin; for all other vertices <em>v</em> &isin; <em>V</em>.</li>
+                                            <li>Repeat |<em>V</em>| &minus; 1 times: for every directed edge (<em>u</em>, <em>v</em>) with weight <em>w</em>(<em>u</em>, <em>v</em>), if <em>D</em>[<em>u</em>] + <em>w</em>(<em>u</em>, <em>v</em>) &lt; <em>D</em>[<em>v</em>], update <em>D</em>[<em>v</em>] = <em>D</em>[<em>u</em>] + <em>w</em>(<em>u</em>, <em>v</em>).</li>
                                             <li>(Optional negative-cycle check) Run one extra pass; if any distance still decreases, a negative-weight cycle exists.</li>
                                         </ol>
                                     </li>
-                                    <li><strong>Distributed Nature:</strong> Unlike Dijkstra, Bellman-Ford requires no global topology knowledge—each node only needs direct neighbor costs and neighbor distance estimates—with centralized complexity $O(|V||E|)$.</li>
+                                    <li><strong>Distributed Nature:</strong> Unlike Dijkstra, Bellman-Ford requires no global topology knowledge—each node only needs direct neighbor costs and neighbor distance estimates—with centralized complexity <em>O</em>(|<em>V</em>||<em>E</em>|).</li>
                                 </ul>
                                 <p>Bellman-Ford's asynchronous, decentralized update property makes it ideally suited for simple distance-vector routing protocols.</p>
                             </div>
@@ -843,7 +859,7 @@
                                             <li><strong>DHCPDISCOVER:</strong> Client broadcasts (<code>255.255.255.255</code>) a discovery message searching for available DHCP servers.</li>
                                             <li><strong>DHCPOFFER:</strong> Available DHCP server(s) reply with a proposed IP address, subnet mask, lease duration, and gateway/DNS info.</li>
                                             <li><strong>DHCPREQUEST:</strong> Client selects one offer and broadcasts a formal request confirming the chosen server and IP address.</li>
-                                            <li><strong>DHCPACK:</strong> Selected server binds the IP lease in its database and sends an acknowledgment finalizing configuration (client renews at 50% of lease time $T1$).</li>
+                                            <li><strong>DHCPACK:</strong> Selected server binds the IP lease in its database and sends an acknowledgment finalizing configuration (client renews at 50% of lease time <em>T</em><sub>1</sub>).</li>
                                         </ol>
                                     </li>
                                 </ul>
@@ -889,7 +905,7 @@
                             <strong>Q2. Explain the working of the Go-Back-N protocol with an example.</strong>
                             <div class="answer">
                                 <p><strong>Go-Back-N (GBN)</strong> is a pipelined sliding-window transport/data-link protocol that keeps multiple packets in flight to maximize channel utilization while keeping receiver logic minimal (receive window size = 1) by retransmitting all outstanding packets starting from any lost or corrupted packet.</p>
-                                <p>For example, with 3-bit sequence numbers ($m = 3$, sender window $W_s = 2^3 - 1 = 7$), suppose the sender transmits packets 0, 1, 2, 3. Packet 0 arrives and triggers ACK 1, but Packet 1 is lost. When Packets 2 and 3 arrive out of order, the receiver silently discards them. When the sender's timer for Packet 1 expires, the sender "goes back" and retransmits Packets 1, 2, and 3.</p>
+                                <p>For example, with 3-bit sequence numbers (<em>m</em> = 3, sender window <em>W</em><sub>s</sub> = 2<sup>3</sup> &minus; 1 = 7), suppose the sender transmits packets 0, 1, 2, 3. Packet 0 arrives and triggers ACK 1, but Packet 1 is lost. When Packets 2 and 3 arrive out of order, the receiver silently discards them. When the sender's timer for Packet 1 expires, the sender "goes back" and retransmits Packets 1, 2, and 3.</p>
                                 <div class="diagram" style="text-align: center; margin: 14px 0;">
                                     <svg width="100%" height="190" viewBox="0 0 580 190" xmlns="http://www.w3.org/2000/svg" style="max-width: 580px; background: #fff; border-radius: 6px; padding: 6px;">
                                         <text x="80" y="18" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Sender (Ws = 2^m - 1)</text>
@@ -906,9 +922,9 @@
                                     </svg>
                                 </div>
                                 <ul>
-                                    <li><strong>Window Sizes &amp; Variables:</strong> Maximum sender window size is $2^m - 1$ (preventing ambiguity if all ACKs are lost), governed by $S_f$ (first unacknowledged packet) and $S_n$ (next packet to send). Receiver window size is strictly <code>1</code>, tracking only $R_n$ (next expected packet).</li>
-                                    <li><strong>Cumulative Acknowledgments:</strong> An arriving <code>ACK n</code> confirms receipt of all packets up through $n - 1$, allowing the sender window to slide past multiple packets even if an earlier ACK was lost.</li>
-                                    <li><strong>Single Timer:</strong> Only one timer runs for the oldest outstanding packet ($S_f$). If it times out, the sender retransmits all unacknowledged packets from $S_f$ through $S_n - 1$.</li>
+                                    <li><strong>Window Sizes &amp; Variables:</strong> Maximum sender window size is 2<sup><em>m</em></sup> &minus; 1 (preventing ambiguity if all ACKs are lost), governed by <em>S</em><sub>f</sub> (first unacknowledged packet) and <em>S</em><sub>n</sub> (next packet to send). Receiver window size is strictly <code>1</code>, tracking only <em>R</em><sub>n</sub> (next expected packet).</li>
+                                    <li><strong>Cumulative Acknowledgments:</strong> An arriving <code>ACK n</code> confirms receipt of all packets up through <em>n</em> &minus; 1, allowing the sender window to slide past multiple packets even if an earlier ACK was lost.</li>
+                                    <li><strong>Single Timer:</strong> Only one timer runs for the oldest outstanding packet (<em>S</em><sub>f</sub>). If it times out, the sender retransmits all unacknowledged packets from <em>S</em><sub>f</sub> through <em>S</em><sub>n</sub> &minus; 1.</li>
                                 </ul>
                                 <p>Go-Back-N achieves high throughput on low-error links with minimal receiver buffering, though frequent packet loss causes wasted retransmissions.</p>
                             </div>
@@ -955,18 +971,18 @@
                         <li>
                             <strong>Q5. Explain TCP congestion-control algorithms.</strong>
                             <div class="answer">
-                                <p><strong>TCP Congestion Control</strong> dynamically regulates the sender's transmission rate using a <strong>congestion window (<code>cwnd</code>)</strong>—bounding sent data to $\min(\text{cwnd}, \text{rwnd})$—to prevent overwhelming intermediate router queues across the Internet.</p>
-                                <p>Starting from $\text{cwnd} = 1\text{ MSS}$ with a slow-start threshold ($\text{ssthresh}$) of $16\text{ MSS}$, a TCP sender doubles `cwnd` each RTT (1, 2, 4, 8, 16) during Slow Start, grows linearly (17, 18, 19...) during Congestion Avoidance, and immediately cuts back upon detecting packet loss.</p>
+                                <p><strong>TCP Congestion Control</strong> dynamically regulates the sender's transmission rate using a <strong>congestion window (<code>cwnd</code>)</strong>—bounding sent data to min(<code>cwnd</code>, <code>rwnd</code>)—to prevent overwhelming intermediate router queues across the Internet.</p>
+                                <p>Starting from <code>cwnd</code> = 1 MSS with a slow-start threshold (<code>ssthresh</code>) of 16 MSS, a TCP sender doubles <code>cwnd</code> each RTT (1, 2, 4, 8, 16) during Slow Start, grows linearly (17, 18, 19...) during Congestion Avoidance, and immediately cuts back upon detecting packet loss.</p>
                                 <div class="diagram" style="text-align: center; margin: 14px 0;">
                                     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TCP_Slow-Start_and_Congestion_Avoidance.svg" onerror="this.src='https://placehold.co/580x280/ffffff/1e293b?text=TCP+Congestion+Control+Slow+Start+Avoidance'" alt="TCP Slow Start and Congestion Avoidance Graph" style="max-width: 100%; max-height: 310px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
                                 </div>
                                 <ol>
-                                    <li><strong>Slow Start (Exponential Increase):</strong> Begins with $\text{cwnd} = 1\text{ MSS}$. Each received ACK increments $\text{cwnd}$ by $1\text{ MSS}$, causing `cwnd` to double every RTT until reaching `ssthresh`.</li>
-                                    <li><strong>Congestion Avoidance (Additive Increase):</strong> Once $\text{cwnd} \ge \text{ssthresh}$, each ACK increments `cwnd` by only $1 / \text{cwnd}$, increasing `cwnd` linearly by $1\text{ MSS}$ per RTT to probe bandwidth cautiously.</li>
+                                    <li><strong>Slow Start (Exponential Increase):</strong> Begins with <code>cwnd</code> = 1 MSS. Each received ACK increments <code>cwnd</code> by 1 MSS, causing <code>cwnd</code> to double every RTT until reaching <code>ssthresh</code>.</li>
+                                    <li><strong>Congestion Avoidance (Additive Increase):</strong> Once <code>cwnd</code> &ge; <code>ssthresh</code>, each ACK increments <code>cwnd</code> by only 1 / <code>cwnd</code>, increasing <code>cwnd</code> linearly by 1 MSS per RTT to probe bandwidth cautiously.</li>
                                     <li><strong>Congestion Detection &amp; Reaction (Multiplicative Decrease / Fast Recovery):</strong>
                                         <ul>
-                                            <li><em>Timeout (Severe Congestion):</em> Sets $\text{ssthresh} = \text{cwnd} / 2$, resets $\text{cwnd} = 1\text{ MSS}$, and restarts Slow Start (TCP Tahoe &amp; Reno).</li>
-                                            <li><em>Three Duplicate ACKs (Mild Congestion – Fast Retransmit &amp; Fast Recovery in TCP Reno):</em> Immediately retransmits the missing segment without waiting for timeout, sets $\text{ssthresh} = \text{cwnd} / 2$, sets $\text{cwnd} = \text{ssthresh}$ (plus inflated dup ACKs), and transitions directly to Congestion Avoidance instead of dropping to 1 MSS.</li>
+                                            <li><em>Timeout (Severe Congestion):</em> Sets <code>ssthresh</code> = <code>cwnd</code> / 2, resets <code>cwnd</code> = 1 MSS, and restarts Slow Start (TCP Tahoe &amp; Reno).</li>
+                                            <li><em>Three Duplicate ACKs (Mild Congestion – Fast Retransmit &amp; Fast Recovery in TCP Reno):</em> Immediately retransmits the missing segment without waiting for timeout, sets <code>ssthresh</code> = <code>cwnd</code> / 2, sets <code>cwnd</code> = <code>ssthresh</code> (plus inflated dup ACKs), and transitions directly to Congestion Avoidance instead of dropping to 1 MSS.</li>
                                         </ul>
                                     </li>
                                 </ol>
@@ -980,7 +996,7 @@
                                 <p>On a high-speed link capable of holding 100 packets in flight, Stop-and-Wait achieves less than 1% link efficiency, whereas Selective Repeat fills the pipe and re-sends only the exact packet dropped by router congestion.</p>
                                 <ul>
                                     <li><strong>Stop-and-Wait Working:</strong> Uses a 1-bit alternating sequence number (0/1). The sender transmits one packet, starts a timer, and blocks until the matching ACK returns. If the timer expires before the ACK arrives, the sender retransmits the exact same packet. Receiver window size is 1, and duplicate packets are silently discarded after re-ACKing.</li>
-                                    <li><strong>Selective Repeat Working:</strong> Uses $m$-bit sequence numbers with equal sender and receiver windows of size $2^{m-1}$. The sender transmits up to $2^{m-1}$ packets continuously, maintaining an independent timer per packet. The receiver accepts error-free packets arriving out of order within its window, buffers them, sends individual ACKs (or NAKs), and delivers contiguous batches upward as soon as missing gaps are filled by selective retransmission.</li>
+                                    <li><strong>Selective Repeat Working:</strong> Uses <em>m</em>-bit sequence numbers with equal sender and receiver windows of size 2<sup><em>m</em>&minus;1</sup>. The sender transmits up to 2<sup><em>m</em>&minus;1</sup> packets continuously, maintaining an independent timer per packet. The receiver accepts error-free packets arriving out of order within its window, buffers them, sends individual ACKs (or NAKs), and delivers contiguous batches upward as soon as missing gaps are filled by selective retransmission.</li>
                                 </ul>
                                 <p>Selective Repeat dramatically outperforms Stop-and-Wait in throughput and loss recovery, at the price of larger buffers and more intricate state tracking.</p>
                             </div>
@@ -1012,7 +1028,7 @@
                                 <p>Suppose a sender transmits segments covering bytes 1–100, 101–200, and 201–300, and the second segment is lost. The receiver returns <code>ACK 101</code> for the first segment and repeats duplicate <code>ACK 101</code> upon receiving bytes 201–300; after three duplicate ACKs (or an RTO timeout), the sender retransmits bytes 101–200.</p>
                                 <ul>
                                     <li><strong>Cumulative Acknowledgments:</strong> Every TCP ACK carries the next expected byte number, cumulatively acknowledging all preceding bytes. Delayed ACKs (up to 500 ms or every 2 segments) reduce ACK traffic.</li>
-                                    <li><strong>Retransmission After RTO Timeout:</strong> TCP maintains a dynamically calculated Retransmission Time-Out (RTO) timer based on smoothed RTT ($RTT_S$) and variance ($RTT_D$). If no ACK arrives before RTO expires, the earliest unacknowledged segment is retransmitted.</li>
+                                    <li><strong>Retransmission After RTO Timeout:</strong> TCP maintains a dynamically calculated Retransmission Time-Out (RTO) timer based on smoothed RTT (<em>RTT</em><sub>S</sub>) and variance (<em>RTT</em><sub>D</sub>). If no ACK arrives before RTO expires, the earliest unacknowledged segment is retransmitted.</li>
                                     <li><strong>Fast Retransmission (3 Duplicate ACKs):</strong> When an out-of-order segment arrives, the receiver buffers it and immediately emits a duplicate ACK for the missing byte. Receipt of <strong>three duplicate ACKs</strong> triggers immediate retransmission of the lost segment without waiting for RTO expiry.</li>
                                     <li><strong>Selective Acknowledgments (SACK Option):</strong> Allows receivers to report non-contiguous blocks of received bytes so the sender retransmits only truly missing gaps.</li>
                                 </ul>
@@ -1032,7 +1048,7 @@
                                             <li><strong>Full-Duplex Communication:</strong> Allows simultaneous two-way data flow with piggybacked acknowledgments.</li>
                                             <li><strong>Multiplexing and Demultiplexing:</strong> Supports multiple concurrent application connections over a single IP host.</li>
                                             <li><strong>Connection-Oriented Service:</strong> Enforces 3-way handshake setup and graceful teardown.</li>
-                                            <li><strong>Reliable Delivery, Flow Control &amp; Congestion Control:</strong> Guarantees ordered, uncorrupted data using sequence numbers, ACKs, `rwnd`, and `cwnd`.</li>
+                                            <li><strong>Reliable Delivery, Flow Control &amp; Congestion Control:</strong> Guarantees ordered, uncorrupted data using sequence numbers, ACKs, <code>rwnd</code>, and <code>cwnd</code>.</li>
                                         </ol>
                                     </li>
                                     <li><strong>Major Applications:</strong> World Wide Web (HTTP/HTTPS), File Transfer (FTP), Electronic Mail (SMTP, POP3, IMAP), Remote Login (SSH, TELNET), and Database/API transactions.</li>
@@ -1044,14 +1060,14 @@
                             <strong>Q10. Explain TCP FSM for Reno TCP.</strong>
                             <div class="answer">
                                 <p>The <strong>TCP Finite State Machine (FSM)</strong> models connection lifecycle transitions (connection setup, data transfer, termination), while the <strong>Reno TCP Congestion-Control FSM</strong> specifically governs transitions among three congestion states—<strong>Slow Start</strong>, <strong>Congestion Avoidance</strong>, and <strong>Fast Recovery</strong>—in response to new ACKs, duplicate ACKs, and timeouts.</p>
-                                <p>Unlike earlier Tahoe TCP (which always collapsed `cwnd` to 1 MSS on any loss), Reno TCP enters Fast Recovery upon receiving 3 duplicate ACKs so throughput halves gently instead of stalling completely.</p>
+                                <p>Unlike earlier Tahoe TCP (which always collapsed <code>cwnd</code> to 1 MSS on any loss), Reno TCP enters Fast Recovery upon receiving 3 duplicate ACKs so throughput halves gently instead of stalling completely.</p>
                                 <div class="diagram" style="text-align: center; margin: 14px 0;">
                                     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tcp_state_diagram.png" onerror="this.src='https://placehold.co/560x320/ffffff/1e293b?text=TCP+Finite+State+Machine+Diagram'" alt="TCP Finite State Machine (FSM) Diagram" style="max-width: 100%; max-height: 360px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
                                 </div>
                                 <ol>
-                                    <li><strong>Slow Start State:</strong> Initial state ($\text{cwnd} = 1\text{ MSS}$, $\text{dupACK} = 0$). Each new ACK sets $\text{cwnd} = \text{cwnd} + 1$. Transitions to <em>Congestion Avoidance</em> when $\text{cwnd} \ge \text{ssthresh}$; transitions to <em>Fast Recovery</em> on 3 duplicate ACKs ($\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = \text{ssthresh} + 3$, retransmit missing segment); stays in Slow Start on timeout ($\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = 1$).</li>
-                                    <li><strong>Congestion Avoidance State:</strong> Each new ACK increases $\text{cwnd} = \text{cwnd} + 1/\text{cwnd}$ (linear growth). On timeout, sets $\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = 1$, and returns to <em>Slow Start</em>. On 3 duplicate ACKs, retransmits missing segment, sets $\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = \text{ssthresh} + 3$, and enters <em>Fast Recovery</em>.</li>
-                                    <li><strong>Fast Recovery State:</strong> Each additional duplicate ACK inflates $\text{cwnd} = \text{cwnd} + 1$ (keeping pipe flowing). When a fresh ACK arrives acknowledging new data, deflates $\text{cwnd} = \text{ssthresh}$ and transitions to <em>Congestion Avoidance</em>. If a timeout occurs here, resets $\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = 1$, and drops back to <em>Slow Start</em>.</li>
+                                    <li><strong>Slow Start State:</strong> Initial state (<code>cwnd</code> = 1 MSS, <code>dupACK</code> = 0). Each new ACK sets <code>cwnd</code> = <code>cwnd</code> + 1. Transitions to <em>Congestion Avoidance</em> when <code>cwnd</code> &ge; <code>ssthresh</code>; transitions to <em>Fast Recovery</em> on 3 duplicate ACKs (<code>ssthresh</code> = <code>cwnd</code> / 2, <code>cwnd</code> = <code>ssthresh</code> + 3, retransmit missing segment); stays in Slow Start on timeout (<code>ssthresh</code> = <code>cwnd</code> / 2, <code>cwnd</code> = 1).</li>
+                                    <li><strong>Congestion Avoidance State:</strong> Each new ACK increases <code>cwnd</code> = <code>cwnd</code> + 1 / <code>cwnd</code> (linear growth). On timeout, sets <code>ssthresh</code> = <code>cwnd</code> / 2, <code>cwnd</code> = 1, and returns to <em>Slow Start</em>. On 3 duplicate ACKs, retransmits missing segment, sets <code>ssthresh</code> = <code>cwnd</code> / 2, <code>cwnd</code> = <code>ssthresh</code> + 3, and enters <em>Fast Recovery</em>.</li>
+                                    <li><strong>Fast Recovery State:</strong> Each additional duplicate ACK inflates <code>cwnd</code> = <code>cwnd</code> + 1 (keeping pipe flowing). When a fresh ACK arrives acknowledging new data, deflates <code>cwnd</code> = <code>ssthresh</code> and transitions to <em>Congestion Avoidance</em>. If a timeout occurs here, resets <code>ssthresh</code> = <code>cwnd</code> / 2, <code>cwnd</code> = 1, and drops back to <em>Slow Start</em>.</li>
                                 </ol>
                                 <p>Reno TCP's three-state congestion FSM significantly improves throughput on links experiencing isolated packet losses.</p>
                             </div>
@@ -1099,7 +1115,7 @@
                                             <li><em>Response Message:</em> Consists of a <strong>Status Line</strong> (<code>Version Status-Code Phrase</code>, e.g., <code>HTTP/1.1 200 OK</code>, <code>404 Not Found</code>), <strong>Header Lines</strong> (<code>Date</code>, <code>Content-Type</code>, <code>Content-Length</code>), a <strong>Blank Line</strong>, and the requested <strong>Message Body</strong>.</li>
                                         </ol>
                                     </li>
-                                    <li><strong>Non-Persistent Connections (HTTP/1.0):</strong> Opens a separate TCP connection for every single object (HTML + each image), closing it immediately after the response. Fetching $N$ objects requires $N$ TCP 3-way handshakes ($2\text{ RTT}$ per object) and heavy server buffer overhead.</li>
+                                    <li><strong>Non-Persistent Connections (HTTP/1.0):</strong> Opens a separate TCP connection for every single object (HTML + each image), closing it immediately after the response. Fetching <em>N</em> objects requires <em>N</em> TCP 3-way handshakes (2 RTT per object) and heavy server buffer overhead.</li>
                                     <li><strong>Persistent Connections (Default in HTTP/1.1):</strong> Keeps the underlying TCP connection open after sending a response so multiple sequential or <em>pipelined</em> requests and responses reuse the same connection, cutting latency and CPU overhead dramatically.</li>
                                 </ul>
                                 <p>HTTP's clean ASCII message syntax and persistent connections form the high-speed foundation of the modern World Wide Web.</p>
