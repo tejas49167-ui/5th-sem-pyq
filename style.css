@@ -272,13 +272,45 @@ h2 span {
     list-style: none;
 }
 
-.question-list li {
-    padding: 15px;
+.question-list > li {
+    margin-bottom: 10px;
+    background: transparent;
+    border-radius: 0;
+    line-height: 1.5;
+}
+
+.question-list > li > strong {
+    display: block;
     margin-bottom: 10px;
     background: var(--surface);
- 
     border-radius: 5px;
-    line-height: 1.5;
+    padding: 15px;
+}
+
+.question-list > li > .answer {
+    padding: 12px 15px;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.answer p + p,
+.answer p + ol,
+.answer p + ul,
+.answer ol + p,
+.answer ul + p,
+.answer ol + ul,
+.answer ul + ol {
+    margin-top: 12px;
+}
+
+.answer ol,
+.answer ul {
+    padding-left: 24px;
+}
+
+.answer img {
+    max-width: 100%;
+    height: auto;
 }
 
 .pdf-container {

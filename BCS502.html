@@ -4,30 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BCS502</title>
-     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="icon" type="image/png" href="favicon.png">
     <script src="script.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-
-
-
+    <!-- Site Header -->
     <header>
-      <a href="index.html" class="logo"> 5th<span>Sem</span></a>
+        <a href="index.html" class="logo"> 5th<span>Sem</span></a>
 
-   <a href="https://drive.google.com/drive/u/0/folders/1RhutQ9tTqwx0YY119Aw0mXzbQ9MnAc_M"
-   target="_blank"
-   rel="noopener noreferrer">
-    VTU 5th sem PYQ
-</a>
+        <a href="https://drive.google.com/drive/u/0/folders/1RhutQ9tTqwx0YY119Aw0mXzbQ9MnAc_M"
+           target="_blank"
+           rel="noopener noreferrer">
+            VTU 5th sem PYQ
+        </a>
 
-    <button class="theme-toggle" type="button" aria-label="Switch theme"></button>
+        <button class="theme-toggle" type="button" aria-label="Switch theme"></button>
     </header>
-
-
-
-
 
     <main class="subject-page">
 
@@ -36,426 +30,1307 @@
             <p>Computer Networks</p>
         </section>
 
+        <section class="important-section">
 
+            <!-- MODULE 1 -->
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
+                    MODULE 1
+                </h3>
 
+                <div class="frequency-group">
+                    <h4>Repeated 4 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q1. Explain the layers of the TCP/IP protocol suite / TCP/IP reference model with a neat diagram.</strong>
+                            <div class="answer">
+                                <p>The <strong>TCP/IP protocol suite</strong> (Transmission Control Protocol / Internet Protocol) is a hierarchical, five-layer networking architecture (Physical, Data-Link, Network, Transport, and Application) defined in Forouzan's 5th Edition that governs end-to-end communication across the modern Internet.</p>
+                                <p>For instance, when a user loads a web page, HTTP builds the request at the Application layer, TCP segments it at the Transport layer, IP attaches logical IP addresses at the Network layer, Ethernet encapsulates it with MAC addresses at the Data-Link layer, and the Physical layer transmits the bits as electrical or optical signals.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/OSI_vs_TCP_comparison.png" onerror="this.src='https://placehold.co/600x260/ffffff/1e293b?text=TCP+IP+Protocol+Suite+Layers'" alt="TCP/IP Protocol Suite Layers Diagram" style="max-width: 100%; max-height: 360px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Physical Layer:</strong> Carries individual bits in a frame across a physical transmission link. It defines mechanical and electrical specifications of media, bit encoding, data rate, and clock synchronization.</li>
+                                    <li><strong>Data-Link Layer:</strong> Provides node-to-node (hop-to-hop) delivery across a single link (LAN or WAN). It encapsulates network-layer datagrams into <em>frames</em> with link-layer (MAC) addresses and manages framing, access control, error detection, and flow control (e.g., Ethernet, Wi-Fi, PPP).</li>
+                                    <li><strong>Network Layer (Internet Layer):</strong> Provides host-to-host (source-to-destination) packet delivery across interconnected networks. Its core protocol is <strong>IP</strong> (connectionless, best-effort delivery of <em>datagrams</em>), supported by routing protocols (RIP, OSPF, BGP) and auxiliary protocols (ARP, ICMP, IGMP).</li>
+                                    <li><strong>Transport Layer:</strong> Provides process-to-process delivery of an entire message using port numbers. It encapsulates messages into <em>segments</em> (TCP) or <em>user datagrams</em> (UDP). Key protocols are <strong>TCP</strong> (reliable, connection-oriented), <strong>UDP</strong> (unreliable, connectionless), and <strong>SCTP</strong>.</li>
+                                    <li><strong>Application Layer:</strong> Offers network services directly to user applications via logical end-to-end communication (e.g., HTTP, SMTP, FTP, DNS, SSH, TELNET, SNMP).</li>
+                                </ol>
+                                <p>By modularizing communication into five well-defined layers, the TCP/IP suite achieves interoperability across heterogeneous hardware and scales reliably across the global Internet.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
+                <div class="frequency-group">
+                    <h4>Repeated 3 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q2. Define Data Communication. Explain its characteristics and components with a neat diagram.</strong>
+                            <div class="answer">
+                                <p><strong>Data Communication</strong> is the exchange of data (represented as binary 0s and 1s) between two or more devices via some form of wired or wireless transmission medium.</p>
+                                <p>Sending a WhatsApp voice note from a smartphone over Wi-Fi to a friend's phone demonstrates data communication governed by network protocols across a wireless medium.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="150" viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 600px; background: #fff; border-radius: 6px; padding: 6px;">
+                                        <rect x="20" y="30" width="110" height="80" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                                        <text x="75" y="55" fill="#0f172a" font-size="13" font-weight="bold" text-anchor="middle">Sender</text>
+                                        <text x="75" y="78" fill="#334155" font-size="11" text-anchor="middle">Protocol</text>
+                                        <text x="75" y="95" fill="#475569" font-size="10" text-anchor="middle">Rule 1..n</text>
+                                        <rect x="470" y="30" width="110" height="80" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                                        <text x="525" y="55" fill="#0f172a" font-size="13" font-weight="bold" text-anchor="middle">Receiver</text>
+                                        <text x="525" y="78" fill="#334155" font-size="11" text-anchor="middle">Protocol</text>
+                                        <text x="525" y="95" fill="#475569" font-size="10" text-anchor="middle">Rule 1..n</text>
+                                        <line x1="130" y1="88" x2="470" y2="88" stroke="#0f172a" stroke-width="3"/>
+                                        <polygon points="470,88 460,82 460,94" fill="#0f172a"/>
+                                        <rect x="225" y="55" width="150" height="24" rx="4" fill="#fef3c7" stroke="#d97706"/>
+                                        <text x="300" y="71" fill="#92400e" font-size="11" font-weight="bold" text-anchor="middle">Message (Data)</text>
+                                        <text x="300" y="112" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Transmission Medium</text>
+                                    </svg>
+                                </div>
+                                <p><strong>Four Fundamental Characteristics:</strong></p>
+                                <ul>
+                                    <li><strong>Delivery:</strong> The system must deliver data to the correct destination and only to the intended device or user.</li>
+                                    <li><strong>Accuracy:</strong> The system must deliver data accurately without corruption or alteration during transmission.</li>
+                                    <li><strong>Timeliness:</strong> Data must be delivered in a timely manner—critical for real-time audio and video streaming.</li>
+                                    <li><strong>Jitter:</strong> Refers to variation in packet arrival times; uneven delay degrades real-time media playback quality.</li>
+                                </ul>
+                                <p><strong>Five Essential Components:</strong> (1) <strong>Message</strong> (information such as text, numbers, images, audio, or video), (2) <strong>Sender</strong> (device sending the message, e.g., computer or phone), (3) <strong>Receiver</strong> (device receiving the message), (4) <strong>Transmission Medium</strong> (physical path such as twisted-pair, coaxial, optical fiber, or radio waves), and (5) <strong>Protocol</strong> (set of rules governing communication syntax, semantics, and timing).</p>
+                                <p>Seamless coordination of all five components ensures reliable, accurate, and timely data exchange across communication networks.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q3. Explain guided transmission media, including twisted-pair cable, with a suitable diagram.</strong>
+                            <div class="answer">
+                                <p><strong>Guided transmission media</strong> provide a physical conduit from one device to another, directing electromagnetic or optical signals along a solid medium. The three primary guided media are <strong>twisted-pair cable</strong>, <strong>coaxial cable</strong>, and <strong>fiber-optic cable</strong>.</p>
+                                <p>Standard Ethernet LANs use Category 6 Unshielded Twisted-Pair (UTP) cables to link desktops to switches, while undersea Internet backbones rely on optical fiber cables.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Twistedpairdiss.jpg" onerror="this.src='https://placehold.co/550x240/ffffff/1e293b?text=Twisted+Pair+Cable+Structure'" alt="Dissected Twisted Pair Cable Showing Conductors and Shielding" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Twisted-Pair Cable:</strong> Consists of two insulated copper conductors (one carries signal, the other acts as ground reference) twisted together in a helix. <em>Twisting</em> ensures both wires are equally exposed to external electromagnetic interference (EMI) and crosstalk, so noise cancels out at the receiver. It exists in two forms:
+                                        <ul>
+                                            <li><strong>UTP (Unshielded Twisted-Pair):</strong> Inexpensive, flexible, widely used in telephone lines and Ethernet LANs (EIA Cat 3 to Cat 7 with RJ-45 connectors).</li>
+                                            <li><strong>STP (Shielded Twisted-Pair):</strong> Adds a braided metal foil sheath around each pair to reduce noise further, though bulkier and costlier than UTP.</li>
+                                        </ul>
+                                    </li>
+                                    <li><strong>Coaxial Cable:</strong> Carries higher frequency signals than twisted pair. It features a central solid copper core surrounded by insulating material, an outer braided metallic shield (second conductor and noise barrier), and a plastic jacket. Used in cable TV networks (HFC) and broadband Internet (BNC connectors).</li>
+                                    <li><strong>Fiber-Optic Cable:</strong> Made of high-purity glass or plastic core surrounded by lower-density cladding; transmits signals as light pulses via <strong>total internal reflection</strong>. Supports <em>multimode</em> (step-index, graded-index) and <em>single-mode</em> propagation. Offers huge bandwidth, negligible attenuation, and complete immunity to EMI, though it is fragile and expensive to install.</li>
+                                </ol>
+                                <p>Selecting among twisted-pair, coaxial, and fiber-optic media balances bandwidth, distance, noise immunity, and deployment cost.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q4. Explain packet-switched networks / datagram or connectionless packet-switched networks with suitable diagrams or sketches.</strong>
+                            <div class="answer">
+                                <p>In a <strong>packet-switched network</strong>, messages are divided into discrete fixed- or variable-sized blocks called <strong>packets</strong>, with no physical path or bandwidth reserved in advance; network resources are allocated dynamically on demand. In a <strong>datagram (connectionless) network</strong>, each packet (datagram) is routed independently by switches/routers.</p>
+                                <p>The global IPv4/IPv6 Internet operates as a datagram network: packets belonging to a single email or file download may travel different router paths and arrive out of order at the destination.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Packet_Switching.gif" onerror="this.src='https://placehold.co/600x260/ffffff/1e293b?text=Datagram+Packet+Switched+Network'" alt="Packet Switching Datagram Network Diagram" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ul>
+                                    <li><strong>Independent Routing &amp; Forwarding Table:</strong> Every datagram carries a global destination address in its header. Each router maintains a dynamic <em>routing table</em> mapping destination addresses to outgoing interfaces and forwards packets independently based on current network conditions.</li>
+                                    <li><strong>Out-of-Order Arrival &amp; Reassembly:</strong> Because consecutive packets of the same message may follow different routes, they can arrive out of sequence, experience varying delays, or be dropped during congestion. Upper layers (like TCP) handle reordering and recovery.</li>
+                                    <li><strong>Efficiency &amp; Delay:</strong> Efficiency is higher than circuit switching because links are shared statistically when idle. There is no setup or teardown phase, but packets incur queuing/waiting delays ($w_1, w_2$) at intermediate routers. For a 3-link path, total delay is $3T + 3\tau + w_1 + w_2$ (where $T$ is transmission time and $\tau$ is propagation delay).</li>
+                                </ul>
+                                <p>Datagram packet switching maximizes link utilization and fault resilience, making it the architectural backbone of the modern Internet.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-<section class="important-section">
+                <div class="frequency-group">
+                    <h4>Repeated 2 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q5. Discuss the basic network topologies and explain the advantages and disadvantages of each.</strong>
+                            <div class="answer">
+                                <p><strong>Network topology</strong> refers to the geometric arrangement in which links and communicating devices (nodes) are physically or logically interconnected. The four basic topologies are <strong>Mesh, Star, Bus, and Ring</strong>.</p>
+                                <p>A modern office Ethernet LAN typically uses a Star topology connected to a central switch, whereas core ISP backbone routers often form a partial or full Mesh topology for high fault tolerance.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/NetworkTopologies.png" onerror="this.src='https://placehold.co/600x260/ffffff/1e293b?text=Basic+Network+Topologies'" alt="Basic Network Topologies: Mesh, Star, Bus, Ring" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Mesh Topology:</strong> Every device has a dedicated point-to-point link to every other device, requiring $n(n - 1)/2$ duplex links for $n$ nodes.
+                                        <br><em>Advantages:</em> Eliminates traffic contention, highly robust (one link failure does not incapacitate the network), high privacy/security, easy fault isolation.
+                                        <br><em>Disadvantages:</em> Huge cabling and I/O port requirements, expensive hardware, difficult installation and reconnection.</li>
+                                    <li><strong>Star Topology:</strong> Each device connects via a dedicated point-to-point link to a central controller (hub or switch).
+                                        <br><em>Advantages:</em> Less expensive than mesh (only 1 link and 1 port per device), easy to install and reconfigure, robust against individual link failures.
+                                        <br><em>Disadvantages:</em> Single point of failure (if the central hub/switch fails, the entire network goes down) and requires more cable than bus or ring.</li>
+                                    <li><strong>Bus Topology:</strong> Multipoint architecture where one long backbone cable connects all nodes via drop lines and taps, terminated at both ends.
+                                        <br><em>Advantages:</em> Ease of installation and minimal cabling compared to mesh or star.
+                                        <br><em>Disadvantages:</em> Difficult reconnection and fault isolation, signal degradation with added taps, and a single backbone break halts all transmission.</li>
+                                    <li><strong>Ring Topology:</strong> Each device has a dedicated point-to-point connection with only its two immediate neighbors; signals circulate unidirectionally through repeaters.
+                                        <br><em>Advantages:</em> Easy to install/reconfigure and straightforward fault isolation via alarm signals.
+                                        <br><em>Disadvantages:</em> A single break in a unidirectional ring disables the whole network (mitigated by dual counter-rotating rings).</li>
+                                </ol>
+                                <p>Choosing the optimal topology—or combining them into a hybrid topology—depends on budget, fault-tolerance requirements, and ease of future expansion.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-    <!-- MODULE 1 -->
-    <div class="module-group">
-        <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
-            MODULE 1
-        </h3>
+                <div class="frequency-group">
+                    <h4>Appeared Once</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q6. Define switching. Explain circuit-switched and packet-switched networks.</strong>
+                            <div class="answer">
+                                <p><strong>Switching</strong> is the process of connecting multiple devices across a large network using intermediate hardware/software nodes (switches) that dynamically create temporary links between input and output ports.</p>
+                                <p>Traditional landline voice telephone calls use circuit switching, whereas browsing websites or streaming data over the Internet uses packet switching.</p>
+                                <ol>
+                                    <li><strong>Circuit-Switched Networks:</strong> Operate at the physical layer. A dedicated physical end-to-end path (composed of fixed channels via FDM or TDM) is reserved exclusively for the entire duration of communication across three phases: <em>Setup</em> (reserving resources), <em>Data Transfer</em> (continuous stream with minimal, constant delay), and <em>Teardown</em> (releasing resources). Efficiency is low during silent periods, but quality and delay are predictable.</li>
+                                    <li><strong>Packet-Switched Networks:</strong> Operate at the data-link/network layers. Messages are broken into fixed- or variable-length packets that share network links dynamically without reserving dedicated physical bandwidth. Subdivided into <em>Datagram networks</em> (connectionless, independent routing) and <em>Virtual-Circuit networks</em> (connection-oriented with logical VCI paths). Efficiency is high, though packets may experience variable queuing delays.</li>
+                                </ol>
+                                <p>While circuit switching guarantees steady real-time bandwidth at the cost of idle capacity, packet switching maximizes network utilization and underpins all modern data networks.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q7. What is a Virtual Circuit Network (VCN)? Explain the three phases involved in VCN with a neat diagram.</strong>
+                            <div class="answer">
+                                <p>A <strong>Virtual Circuit Network (VCN)</strong> is a cross between a circuit-switched and a datagram network: packets are switched across shared links, yet a logical path is established before transmission so all packets of a session follow the same route in order using short local labels called <strong>Virtual-Circuit Identifiers (VCIs)</strong>.</p>
+                                <p>ATM (Asynchronous Transfer Mode), Frame Relay, and MPLS backbone networks use virtual circuits to combine packet-switching efficiency with predictable QoS.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="175" viewBox="0 0 600 175" xmlns="http://www.w3.org/2000/svg" style="max-width: 600px; background: #fff; border-radius: 6px; padding: 6px;">
+                                        <text x="60" y="20" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Source A</text>
+                                        <text x="230" y="20" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Switch 1</text>
+                                        <text x="390" y="20" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Switch 2</text>
+                                        <text x="540" y="20" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Dest B</text>
+                                        <line x1="60" y1="28" x2="60" y2="165" stroke="#64748b" stroke-width="2"/>
+                                        <line x1="230" y1="28" x2="230" y2="165" stroke="#64748b" stroke-width="2"/>
+                                        <line x1="390" y1="28" x2="390" y2="165" stroke="#64748b" stroke-width="2"/>
+                                        <line x1="540" y1="28" x2="540" y2="165" stroke="#64748b" stroke-width="2"/>
+                                        <!-- Phase 1: Setup -->
+                                        <line x1="60" y1="45" x2="540" y2="62" stroke="#0284c7" stroke-width="2"/>
+                                        <text x="300" y="45" fill="#0284c7" font-size="11" font-weight="bold" text-anchor="middle">1. Setup Request (Reserve Path &amp; VCIs)</text>
+                                        <line x1="540" y1="68" x2="60" y2="85" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4"/>
+                                        <text x="300" y="75" fill="#0284c7" font-size="10" text-anchor="middle">Setup Acknowledgment (VCI Confirmation)</text>
+                                        <!-- Phase 2: Data Transfer -->
+                                        <line x1="60" y1="102" x2="540" y2="118" stroke="#16a34a" stroke-width="3"/>
+                                        <text x="300" y="106" fill="#16a34a" font-size="11" font-weight="bold" text-anchor="middle">2. Data Transfer (Frames Swapping Local VCIs)</text>
+                                        <!-- Phase 3: Teardown -->
+                                        <line x1="60" y1="138" x2="540" y2="152" stroke="#dc2626" stroke-width="2"/>
+                                        <text x="300" y="142" fill="#dc2626" font-size="11" font-weight="bold" text-anchor="middle">3. Teardown Request &amp; Confirmation (Delete Table Entries)</text>
+                                    </svg>
+                                </div>
+                                <ol>
+                                    <li><strong>Setup Phase:</strong> Source A sends a <em>setup frame</em> carrying global source/destination addresses to Switch 1, which routes it toward Destination B while recording incoming port/VCI entries. Destination B returns an <em>acknowledgment frame</em> assigning outgoing VCIs backward along each switch to complete every switch's forwarding table.</li>
+                                    <li><strong>Data Transfer Phase:</strong> All frames travel along the established virtual circuit. Each switch inspects the incoming port and local VCI, swaps it for the outgoing VCI listed in its table, and forwards the frame—guaranteeing in-order delivery.</li>
+                                    <li><strong>Teardown Phase:</strong> After transferring all data, Source A sends a <em>teardown request</em> frame; Destination B replies with a confirmation frame, and every switch along the path deletes the corresponding VCI table entry.</li>
+                                </ol>
+                                <p>VCNs deliver ordered, low-overhead packet forwarding and resource reservation while retaining the statistical link-sharing benefits of packet switching.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q8. Write a note on encapsulation and decapsulation at the source host for the TCP/IP protocol suite.</strong>
+                            <div class="answer">
+                                <p><strong>Encapsulation</strong> is the downward process at the source host where each layer of the TCP/IP protocol suite adds its own control header (and trailer at the data-link layer) to the data unit received from the layer above, while <strong>decapsulation</strong> is the reverse upward stripping of headers at intermediate routers and the destination host.</p>
+                                <p>When sending an email from a laptop to a remote mail server, the message is wrapped progressively in TCP, IP, and Ethernet headers before leaving the network interface card.</p>
+                                <ul>
+                                    <li><strong>Encapsulation at the Source Host:</strong>
+                                        <ol>
+                                            <li><strong>Application Layer:</strong> Creates the raw payload called a <em>message</em> (no header added here).</li>
+                                            <li><strong>Transport Layer:</strong> Encapsulates the message with a transport header (source/destination port numbers, sequence numbers) to form a <em>segment</em> (TCP) or <em>user datagram</em> (UDP).</li>
+                                            <li><strong>Network Layer:</strong> Adds an IP header (source/destination logical IP addresses, TTL, protocol) to form a <em>datagram</em>.</li>
+                                            <li><strong>Data-Link Layer:</strong> Adds a link header (MAC addresses) and trailer (CRC error check) to create a <em>frame</em>, which the Physical layer converts into raw bits.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Decapsulation &amp; Re-encapsulation at Routers and Destination:</strong> Intermediate routers decapsulate only up to the Network layer to read the destination IP, update the forwarding link, and re-encapsulate into a new Data-Link frame. At the destination host, each layer strips its respective header, verifies error/control fields, and passes the payload upward until the original message reaches the target application.</li>
+                                </ul>
+                                <p>Encapsulation and decapsulation enforce strict layer independence, allowing each protocol layer to perform its specialized service transparently without altering upper-layer payloads.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q9. Explain the types of packet-switched networks and evaluate the total delay of both.</strong>
+                            <div class="answer">
+                                <p>Packet-switched networks are classified into two distinct architectures: <strong>Datagram (Connectionless) Networks</strong> and <strong>Virtual-Circuit (Connection-Oriented) Networks</strong>, differing primarily in addressing, path setup, and delay behavior.</p>
+                                <p>Consider transmitting a packet across a network consisting of 2 intermediate switches (3 transmission links), where $T$ is the transmission time per link and $\tau$ is the propagation delay per link.</p>
+                                <ol>
+                                    <li><strong>Datagram Network:</strong> Each packet carries a full destination address and is routed independently with no setup/teardown phases. However, because resources are not reserved, packets may wait in switch queues ($w_1$ at Switch 1, $w_2$ at Switch 2).
+                                        <br><strong>Total Delay (Datagram):</strong> $\text{Total Delay} = 3T + 3\tau + w_1 + w_2$.
+                                        <br>Each packet may incur different total delays depending on instantaneous network traffic.</li>
+                                    <li><strong>Virtual-Circuit Network:</strong> Uses short local VCIs along a pre-established logical path. Because bandwidth and buffers can be reserved during setup, there is ideally no per-packet waiting delay ($w = 0$) during data transfer, though initial setup and final teardown delays apply once per session.
+                                        <br><strong>Total Delay (Virtual-Circuit):</strong> $\text{Total Delay} = 3T + 3\tau + \text{Setup Delay} + \text{Teardown Delay}$.</li>
+                                </ol>
+                                <p>Datagram networks minimize overhead for short, bursty traffic, whereas virtual-circuit networks amortize setup delay over long sessions to achieve lower, more uniform packet delay.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q10. Compare the OSI and TCP/IP models. Explain the reasons for the failure of the OSI model.</strong>
+                            <div class="answer">
+                                <p>The <strong>ISO OSI model</strong> is a seven-layer theoretical reference framework (Physical, Data-Link, Network, Transport, Session, Presentation, Application), whereas the <strong>TCP/IP protocol suite</strong> is a practical five-layer model that merges OSI's top three layers (Session, Presentation, Application) into a single Application layer.</p>
+                                <p>For example, while OSI specifies separate Presentation and Session protocols for encryption and dialog management, TCP/IP handles these directly within application protocols (such as HTTPS/TLS) or sockets.</p>
+                                <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse; margin: 12px 0;">
+                                    <thead>
+                                        <tr>
+                                            <th>Criterion</th>
+                                            <th>OSI Reference Model</th>
+                                            <th>TCP/IP Protocol Suite</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td><strong>Layers</strong></td><td>7 layers (includes Session &amp; Presentation)</td><td>5 layers (Forouzan 5th Ed.) / 4 original</td></tr>
+                                        <tr><td><strong>Development Order</strong></td><td>Model defined first, protocols developed later</td><td>Protocols implemented first, model described later</td></tr>
+                                        <tr><td><strong>Coupling</strong></td><td>Strict distinction between services, interfaces, protocols</td><td>Pragmatic, looser boundaries across layers</td></tr>
+                                        <tr><td><strong>Network Layer Mode</strong></td><td>Supports both connectionless and connection-oriented</td><td>Connectionless (IP) at Network layer</td></tr>
+                                        <tr><td><strong>Adoption</strong></td><td>Teaching/conceptual reference standard</td><td>Universal operational standard of the Internet</td></tr>
+                                    </tbody>
+                                </table>
+                                <p><strong>Reasons for the Failure of OSI (Forouzan):</strong></p>
+                                <ol>
+                                    <li><strong>Bad Timing:</strong> OSI was finalized when TCP/IP was already widely deployed, tested, and funded across ARPANET and universities; switching cost was prohibitive.</li>
+                                    <li><strong>Incomplete Layer Definitions:</strong> Certain layers—especially Session and Presentation—were poorly defined and lacked compelling independent protocols, whereas Network/Data-Link layers were overcrowded.</li>
+                                    <li><strong>High Complexity &amp; Poor Performance:</strong> Initial OSI implementations were overly complex, bloated, and failed to demonstrate performance levels strong enough to persuade Internet authorities to abandon TCP/IP.</li>
+                                </ol>
+                                <p>Although OSI failed commercially as an operational protocol stack, it remains an indispensable conceptual benchmark alongside the practical TCP/IP model.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 4 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q1.</strong>
-                    Explain the layers of the TCP/IP protocol suite / TCP/IP reference model with a neat diagram.
-                </li>
-            </ul>
-        </div>
+            <!-- MODULE 2 -->
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
+                    MODULE 2
+                </h3>
 
-        <div class="frequency-group">
-            <h4>Repeated 3 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q2.</strong>
-                    Define Data Communication. Explain its characteristics and components with a neat diagram.
-                </li>
-                <li>
-                    <strong>Q3.</strong>
-                    Explain guided transmission media, including twisted-pair cable, with a suitable diagram.
-                </li>
-                <li>
-                    <strong>Q4.</strong>
-                    Explain packet-switched networks / datagram or connectionless packet-switched networks with suitable diagrams or sketches.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Repeated 4 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q1. Explain the working of the CRC encoder and decoder.</strong>
+                            <div class="answer">
+                                <p><strong>Cyclic Redundancy Check (CRC)</strong> is a powerful polynomial-based cyclic error-detection code used in LANs (Ethernet) and WANs (HDLC) that treats bit strings as binary polynomials and uses modulo-2 (XOR) division.</p>
+                                <p>Suppose a 4-bit dataword is <code>1001</code> and the 4-bit generator divisor is <code>1011</code> ($n-k = 3$ redundant bits). Appending three 0s gives <code>1001000</code>; dividing by <code>1011</code> using XOR yields remainder <code>110</code>, so the transmitted 7-bit codeword is <code>1001110</code>.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="150" viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 600px; background: #fff; border-radius: 6px; padding: 6px;">
+                                        <!-- Encoder -->
+                                        <rect x="15" y="20" width="235" height="110" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+                                        <text x="132" y="38" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">CRC Encoder (Sender)</text>
+                                        <text x="132" y="60" fill="#0f172a" font-size="10" text-anchor="middle">1. Append (n-k) zeros to Dataword</text>
+                                        <text x="132" y="80" fill="#0f172a" font-size="10" text-anchor="middle">2. Modulo-2 Divide by Divisor G(x)</text>
+                                        <text x="132" y="100" fill="#0f172a" font-size="10" text-anchor="middle">3. Replace zeros with Remainder R</text>
+                                        <text x="132" y="120" fill="#2563eb" font-size="10" font-weight="bold" text-anchor="middle">Codeword = Dataword + R</text>
+                                        <!-- Channel -->
+                                        <line x1="250" y1="75" x2="345" y2="75" stroke="#0f172a" stroke-width="2"/>
+                                        <polygon points="345,75 335,70 335,80" fill="#0f172a"/>
+                                        <text x="297" y="66" fill="#dc2626" font-size="10" font-weight="bold" text-anchor="middle">Channel</text>
+                                        <!-- Decoder -->
+                                        <rect x="345" y="20" width="240" height="110" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+                                        <text x="465" y="38" fill="#14532d" font-size="12" font-weight="bold" text-anchor="middle">CRC Decoder (Receiver)</text>
+                                        <text x="465" y="60" fill="#0f172a" font-size="10" text-anchor="middle">1. Modulo-2 Divide Received Codeword</text>
+                                        <text x="465" y="80" fill="#0f172a" font-size="10" text-anchor="middle">   by same Divisor G(x) &rarr; Syndrome</text>
+                                        <text x="465" y="102" fill="#16a34a" font-size="10" font-weight="bold" text-anchor="middle">Syndrome == 0 &rarr; Accept Dataword</text>
+                                        <text x="465" y="120" fill="#dc2626" font-size="10" font-weight="bold" text-anchor="middle">Syndrome != 0 &rarr; Discard Frame</text>
+                                    </svg>
+                                </div>
+                                <ul>
+                                    <li><strong>CRC Encoder:</strong> Takes a $k$-bit dataword and augments it with $(n - k)$ trailing zeros. It performs binary modulo-2 division (XOR without borrows) by a pre-agreed $(n - k + 1)$-bit divisor. The resulting $(n - k)$-bit remainder replaces the appended zeros to form the $n$-bit codeword.</li>
+                                    <li><strong>CRC Decoder:</strong> Receives the potentially corrupted $n$-bit codeword and divides it by the exact same divisor. The resulting $(n - k)$-bit remainder is called the <strong>syndrome</strong>. If every bit of the syndrome is <code>0</code>, the codeword is accepted and the $k$-bit dataword is extracted; otherwise, an error is detected and the frame is discarded.</li>
+                                    <li><strong>Error-Detection Strength:</strong> Properly chosen standard generators (e.g., CRC-16, CRC-32) detect all single-bit errors, all double-bit errors, any odd number of errors (if $(x+1)$ divides $G(x)$), and all burst errors up to length $(n-k)$.</li>
+                                </ul>
+                                <p>Because CRC achieves exceptionally high burst-error detection using simple shift-register XOR hardware, it is the industry standard for data-link error detection.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q2. Explain the Stop-and-Wait protocol with an example or FSM.</strong>
+                            <div class="answer">
+                                <p>The <strong>Stop-and-Wait protocol</strong> is a connection-oriented data-link layer ARQ protocol that provides both flow control and error control by allowing the sender to transmit only one frame at a time and wait for an acknowledgment (ACK) before sending the next.</p>
+                                <p>For example, Sender A transmits Frame 0 and starts a timer; if Frame 0 is lost in transit, the timer expires and Sender A retransmits Frame 0. Once Receiver B receives Frame 0 cleanly, it returns ACK 1, prompting Sender A to transmit Frame 1.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Stop_and_wait_arq.png" onerror="this.src='https://placehold.co/580x300/ffffff/1e293b?text=Stop+and+Wait+ARQ+Protocol'" alt="Stop-and-Wait ARQ Operation Diagram" style="max-width: 100%; max-height: 360px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ul>
+                                    <li><strong>Sequence &amp; Acknowledgment Numbers:</strong> Uses 1-bit alternating sequence numbers (<code>0</code> and <code>1</code>, modulo 2) to prevent duplicate frames when an ACK is lost or delayed. Each ACK carries the sequence number of the <em>next expected</em> frame.</li>
+                                    <li><strong>Sender FSM (Two States):</strong>
+                                        <ol>
+                                            <li><em>Ready State:</em> Waits for a packet from the network layer. Upon arrival, creates a frame with sequence number $S_n$, stores a copy, sends it, starts the timer, and moves to the <em>Blocking</em> state.</li>
+                                            <li><em>Blocking State:</em> Ignores network-layer requests. If an error-free ACK with $\text{ackNo} = (S_n + 1) \bmod 2$ arrives, stops the timer, discards the saved copy, flips $S_n$, and returns to <em>Ready</em>. If the timer expires, resends the saved copy and restarts the timer. Corrupted or mismatched ACKs are ignored.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Receiver FSM (Single Ready State):</strong> Maintains expected sequence number $R_n$. If an error-free frame arrives with $\text{seqNo} = R_n$, delivers data to the network layer, increments $R_n = (R_n + 1) \bmod 2$, and sends ACK($R_n$). If a duplicate arrives ($\text{seqNo} \neq R_n$), discards the frame but re-sends ACK($R_n$).</li>
+                                </ul>
+                                <p>Although simple and reliable, Stop-and-Wait severely underutilizes high bandwidth-delay product links because the sender remains idle for an entire round-trip time after every single frame.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 2 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q5.</strong>
-                    Discuss the basic network topologies and explain the advantages and disadvantages of each.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Repeated 3 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q3. Explain the three types of HDLC frames / control fields of I-frames, S-frames and U-frames.</strong>
+                            <div class="answer">
+                                <p><strong>High-Level Data Link Control (HDLC)</strong> is a bit-oriented data-link protocol supporting both point-to-point and multipoint communication in Normal Response Mode (NRM) and Asynchronous Balanced Mode (ABM). It defines three frame types—<strong>I-frames, S-frames, and U-frames</strong>—distinguished by the first one or two bits of the 8-bit (or 16-bit) <strong>Control field</strong>.</p>
+                                <p>During a full-duplex link session, user payloads travel inside I-frames, acknowledgments without data travel in S-frames (e.g., RR or REJ), and link setup commands (SABM) travel in U-frames.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Formato_PDU_HDLC.png" onerror="this.src='https://placehold.co/600x220/ffffff/1e293b?text=HDLC+Frame+and+Control+Fields'" alt="HDLC Frame Format and Control Field Diagram" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Information Frames (I-frames):</strong> Carry user data from the network layer and piggybacked flow/error control information.
+                                        <br><em>Control Field:</em> Bit 0 is <code>0</code>; followed by 3-bit <code>N(S)</code> (send sequence number of frame), 1-bit <code>P/F</code> (Poll/Final bit), and 3-bit <code>N(R)</code> (next expected frame acknowledgment).</li>
+                                    <li><strong>Supervisory Frames (S-frames):</strong> Used solely for flow and error control when piggybacking is impossible (no Information field).
+                                        <br><em>Control Field:</em> First two bits are <code>10</code>; followed by a 2-bit supervisory code—<code>00</code> <strong>RR</strong> (Receive Ready), <code>10</code> <strong>RNR</strong> (Receive Not Ready), <code>01</code> <strong>REJ</strong> (Reject / Go-Back-N), <code>11</code> <strong>SREJ</strong> (Selective Reject)—then <code>P/F</code> and 3-bit <code>N(R)</code>.</li>
+                                    <li><strong>Unnumbered Frames (U-frames):</strong> Used for link management, session setup, mode setting, and disconnection.
+                                        <br><em>Control Field:</em> First two bits are <code>11</code>; followed by a 2-bit prefix code, <code>P/F</code> bit, and a 3-bit suffix code (5 total code bits defining up to 32 commands/responses such as SABM, DISC, UA).</li>
+                                </ol>
+                                <p>HDLC's unified frame format and versatile control fields influenced nearly all modern bit-oriented protocols, including PPP and IEEE 802.2 LLC.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q4. Explain Hamming distance and parity-check coding with suitable examples.</strong>
+                            <div class="answer">
+                                <p>The <strong>Hamming distance</strong> $d(x, y)$ between two binary words of equal length is the number of bit positions in which they differ (computed as the number of 1s in $x \oplus y$). The <strong>minimum Hamming distance</strong> ($d_{\min}$) of a coding scheme is the smallest Hamming distance among all pairs of valid codewords and directly determines its error-detection and error-correction capabilities.</p>
+                                <p>For example, between <code>x = 10101</code> and <code>y = 11110</code>, the XOR result is <code>01011</code>, which has three 1s, so $d(10101, 11110) = 3$. In a simple even parity-check code, the 4-bit dataword <code>1011</code> (three 1s) receives parity bit <code>1</code> to produce the 5-bit codeword <code>10111</code> (even number of 1s).</p>
+                                <ul>
+                                    <li><strong>Error Detection &amp; Correction Bounds:</strong>
+                                        <ul>
+                                            <li>To guarantee detection of up to $s$ bit errors, the minimum Hamming distance must satisfy $d_{\min} = s + 1$.</li>
+                                            <li>To guarantee correction of up to $t$ bit errors, the minimum Hamming distance must satisfy $d_{\min} = 2t + 1$.</li>
+                                        </ul>
+                                    </li>
+                                    <li><strong>Simple Parity-Check Code:</strong> A linear block code $C(k+1, k)$ that appends a single parity bit $r_0 = (a_{k-1} + \dots + a_0) \bmod 2$ so the total number of 1s in every codeword is even. Its minimum Hamming distance is $d_{\min} = 2$, meaning it detects any single-bit error (and any odd number of bit errors), but cannot detect even-bit errors or correct errors.</li>
+                                    <li><strong>Two-Dimensional Parity Check:</strong> Arranges datawords in rows and columns, appending parity bits to every row and column. It detects all 1-, 2-, and 3-bit errors and most 4-bit errors, and can pinpoint/correct single-bit errors.</li>
+                                </ul>
+                                <p>Hamming distance establishes the mathematical foundation of coding theory, while parity-check codes provide the simplest, lowest-overhead realization of error detection.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Appeared Once</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q6.</strong>
-                    Define switching. Explain circuit-switched and packet-switched networks.
-                </li>
-                <li>
-                    <strong>Q7.</strong>
-                    What is a Virtual Circuit Network (VCN)? Explain the three phases involved in VCN with a neat diagram.
-                </li>
-                <li>
-                    <strong>Q8.</strong>
-                    Write a note on encapsulation and decapsulation at the source host for the TCP/IP protocol suite.
-                </li>
-                <li>
-                    <strong>Q9.</strong>
-                    Explain the types of packet-switched networks and evaluate the total delay of both.
-                </li>
-                <li>
-                    <strong>Q10.</strong>
-                    Compare the OSI and TCP/IP models. Explain the reasons for the failure of the OSI model.
-                </li>
-            </ul>
-        </div>
-    </div>
+                <div class="frequency-group">
+                    <h4>Repeated 2 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q5. Explain CSMA/CA with a flow diagram.</strong>
+                            <div class="answer">
+                                <p><strong>Carrier Sense Multiple Access with Collision Avoidance (CSMA/CA)</strong> is a random-access protocol designed for wireless LANs (IEEE 802.11 Wi-Fi) where stations cannot reliably detect collisions while transmitting due to signal attenuation and the hidden-node problem.</p>
+                                <p>When a laptop wants to send a Wi-Fi frame to an access point, it senses the channel, waits an Interframe Space (IFS), counts down a random backoff window, optionally exchanges RTS/CTS control frames, transmits the frame, and waits for an explicit ACK.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Csma_ca.svg" onerror="this.src='https://placehold.co/540x360/ffffff/1e293b?text=CSMA+CA+Flow+Diagram'" alt="CSMA/CA Protocol Flow Diagram" style="max-width: 100%; max-height: 400px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <p>CSMA/CA avoids collisions using three primary strategies:</p>
+                                <ol>
+                                    <li><strong>Interframe Space (IFS):</strong> Even when the medium is sensed idle, a station waits for a short IFS period before transmitting so distant stations' signals can arrive. Shorter IFS values also assign higher priority to control frames (e.g., SIFS &lt; DIFS).</li>
+                                    <li><strong>Contention Window (Backoff):</strong> After IFS, the station chooses a random integer $R$ between $0$ and $2^K - 1$ (binary exponential backoff, where $K$ is the attempt counter) and waits $R$ time slots. If the channel becomes busy during countdown, the timer freezes and resumes once the channel is idle again.</li>
+                                    <li><strong>RTS/CTS &amp; Explicit Acknowledgments:</strong> Before sending data, the sender may transmit a Request-to-Send (RTS) and wait for a Clear-to-Send (CTS), setting a Network Allocation Vector (NAV) timer in nearby stations to prevent hidden-node collisions. Because collisions cannot be sensed directly, the sender waits for an explicit <strong>ACK</strong>; if the ACK timer expires, $K$ increments and backoff repeats up to $K_{\max}$.</li>
+                                </ol>
+                                <p>By combining IFS deferral, randomized backoff, NAV reservation, and explicit ACKs, CSMA/CA reliably coordinates shared wireless channels.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q6. Explain framing, including character-oriented and bit-oriented framing.</strong>
+                            <div class="answer">
+                                <p><strong>Framing</strong> is the data-link layer process of packaging a raw stream of bits into distinct, identifiable blocks called <strong>frames</strong> by adding source/destination addresses, delimiters (flags), and error-checking trailers so the receiver can separate one message from another.</p>
+                                <p>Protocol standards such as PPP use byte-oriented framing, whereas HDLC uses bit-oriented framing with the unique flag pattern <code>01111110</code>.</p>
+                                <ol>
+                                    <li><strong>Character-Oriented (Byte-Oriented) Framing:</strong> Data are carried as 8-bit characters (ASCII). Each frame begins and ends with an 8-bit <strong>Flag</strong> byte. If the flag byte accidentally appears inside the payload (e.g., in binary graphics or audio files), <strong>Byte Stuffing (Character Stuffing)</strong> inserts a special 8-bit Escape (<code>ESC</code>) byte immediately before any flag or <code>ESC</code> byte in the payload. The receiver removes the stuffed <code>ESC</code> bytes (unstuffing) to recover the original data.</li>
+                                    <li><strong>Bit-Oriented Framing:</strong> Treats the payload as an arbitrary sequence of bits delimited by the special 8-bit flag <code>01111110</code> (six consecutive 1s). To ensure this flag never appears inside the payload, <strong>Bit Stuffing</strong> automatically inserts a single extra <code>0</code> bit immediately after any sequence of five consecutive <code>1</code>s in the data (e.g., <code>01111110</code> in data becomes <code>011111010</code>). At the receiver, any <code>0</code> following five consecutive <code>1</code>s is stripped out (unstuffed).</li>
+                                </ol>
+                                <p>Both character- and bit-oriented framing provide data transparency, with bit-oriented framing offering lower overhead for arbitrary binary streams.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q7. Explain Selective Repeat / sliding-window protocol.</strong>
+                            <div class="answer">
+                                <p><strong>Selective Repeat ARQ</strong> is a pipelined sliding-window protocol that improves efficiency over Go-Back-N on noisy links by allowing the receiver to accept and buffer out-of-order frames and instructing the sender to retransmit <em>only</em> the specific frames that were lost or corrupted.</p>
+                                <p>For example, with 3-bit sequence numbers ($m = 3$, max window size $2^{m-1} = 4$), if frames 0, 1, 2, 3 are sent and frame 1 is lost, the receiver buffers frames 2 and 3 and requests only frame 1; once frame 1 arrives, frames 1, 2, and 3 are delivered together in order.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Selective_repeat_space-time_diagram.png" onerror="this.src='https://placehold.co/480x280/ffffff/1e293b?text=Selective+Repeat+ARQ+Diagram'" alt="Selective Repeat ARQ Space-Time Diagram" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ul>
+                                    <li><strong>Window Size Constraint:</strong> Both the sender window and receiver window have maximum size $W_s = W_r = 2^{m-1}$ (half the sequence number space $2^m$). If window sizes exceed $2^{m-1}$, old retransmitted frames can overlap with new sequence numbers after wrap-around, causing ambiguity.</li>
+                                    <li><strong>Sender Operation:</strong> Maintains variables $S_f$ (first outstanding frame), $S_n$ (next frame to send), and individual timers for each outstanding frame. When a timer expires (or a NAK arrives), only that specific frame is retransmitted.</li>
+                                    <li><strong>Receiver Operation:</strong> Maintains $R_n$ (earliest expected frame). Any error-free frame within the receive window $[R_n, R_n + 2^{m-1} - 1]$ is accepted, acknowledged individually, and stored in the receiver buffer until contiguous frames starting at $R_n$ can be passed upward and the window slides forward.</li>
+                                </ul>
+                                <p>Selective Repeat maximizes bandwidth utilization over error-prone links at the expense of greater receiver buffer memory and per-frame timer logic.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
+                <div class="frequency-group">
+                    <h4>Appeared Once</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q8. Distinguish between Flow Control and Error Control.</strong>
+                            <div class="answer">
+                                <p><strong>Flow Control</strong> and <strong>Error Control</strong> are two fundamental reliability mechanisms implemented at the Data-Link and Transport layers to guarantee orderly, uncorrupted data transfer between communicating entities.</p>
+                                <p>For example, when a high-speed server streams data to a low-memory IoT sensor, flow control throttles the server so the sensor's buffer does not overflow, while error control detects bit flips caused by wireless noise and triggers retransmission.</p>
+                                <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse; margin: 12px 0;">
+                                    <thead>
+                                        <tr>
+                                            <th>Feature</th>
+                                            <th>Flow Control</th>
+                                            <th>Error Control</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td><strong>Primary Objective</strong></td><td>Matches sender transmission rate to receiver's processing/buffer capacity</td><td>Ensures error-free, complete, and duplicate-free delivery of frames</td></tr>
+                                        <tr><td><strong>Problem Addressed</strong></td><td>Receiver buffer overflow and packet drops due to fast sender</td><td>Bit corruption, lost frames, and duplicate frames caused by channel noise</td></tr>
+                                        <tr><td><strong>Key Techniques</strong></td><td>Stop-and-Wait, Sliding Window (advertised receive window <code>rwnd</code>)</td><td>Parity, Checksum, CRC, FEC, ARQ (ACK/NAK, timers, sequence numbers)</td></tr>
+                                        <tr><td><strong>Focus</strong></td><td>Managing traffic speed between sender and receiver</td><td>Maintaining data integrity and reliability across the channel</td></tr>
+                                    </tbody>
+                                </table>
+                                <p>Together, flow control prevents buffer exhaustion while error control repairs transmission faults, providing reliable end-to-end communication.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q9. Discuss controlled-access protocol using the reservation method.</strong>
+                            <div class="answer">
+                                <p>In <strong>controlled-access protocols</strong>, stations consult one another to determine which station has the right to send, preventing collisions entirely. Under the <strong>Reservation method</strong>, a station must explicitly reserve a transmission slot before sending actual data frames.</p>
+                                <p>Consider a shared channel with 5 stations ($N = 5$). Each time interval begins with a reservation frame containing 5 minislots; if stations 1, 3, and 4 set their respective reservation bits to <code>1</code>, only stations 1, 3, and 4 transmit their data frames sequentially immediately afterward.</p>
+                                <ul>
+                                    <li><strong>Structure of Intervals:</strong> Time is divided into repeating intervals, each consisting of a <em>reservation frame</em> followed by one or more <em>data frames</em>.</li>
+                                    <li><strong>Minislot Allocation:</strong> If there are $N$ stations in the network, the reservation frame contains exactly $N$ reservation minislots—one dedicated to each station. A station needing to send data broadcasts a short reservation signal in its assigned minislot.</li>
+                                    <li><strong>Collision-Free Data Transfer:</strong> Because every station listens to the reservation frame, all nodes know exactly which stations have reserved turns and transmit in fixed order without contention.</li>
+                                </ul>
+                                <p>The reservation method eliminates collisions and provides deterministic delay bounds, making it well-suited for satellite networks and high-load shared channels.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q10. Generate and verify checksum for a given set of numbers.</strong>
+                            <div class="answer">
+                                <p>A <strong>checksum</strong> is an error-detection technique widely used in IP, TCP, and UDP that uses <strong>one's complement binary arithmetic</strong> to compute a fixed-size verification word appended to the transmitted data.</p>
+                                <p>Using Forouzan's classic example, suppose we transmit five 4-bit unsigned numbers: <strong>7, 11, 12, 0, and 6</strong> (each represented in 4 bits, maximum value 15).</p>
+                                <ol>
+                                    <li><strong>Sender (Checksum Generation):</strong>
+                                        <ul>
+                                            <li>Add all data items: $7 + 11 + 12 + 0 + 6 = 36$.</li>
+                                            <li>Convert $36$ to binary: <code>100100</code> (6 bits). Since the word size is 4 bits, wrap the leftmost 2 overflow bits (<code>10</code> = 2) and add to the rightmost 4 bits (<code>0100</code> = 4): $4 + 2 = 6$ (<code>0110</code>).</li>
+                                            <li>Take the <strong>1's complement</strong> of wrapped sum <code>0110</code> (6): flip all bits to obtain <code>1001</code> ($15 - 6 = 9$).</li>
+                                            <li><strong>Transmitted Set:</strong> <code>7, 11, 12, 0, 6, 9</code> (where <code>9</code> is the checksum).</li>
+                                        </ul>
+                                    </li>
+                                    <li><strong>Receiver (Checksum Verification):</strong>
+                                        <ul>
+                                            <li>Add all received numbers including the checksum: $7 + 11 + 12 + 0 + 6 + 9 = 45$.</li>
+                                            <li>Convert $45$ to binary: <code>101101</code>. Wrap the extra left bits (<code>10</code> = 2) onto the right 4 bits (<code>1101</code> = 13): $13 + 2 = 15$ (<code>1111</code>).</li>
+                                            <li>Take the 1's complement of <code>1111</code>: result is <code>0000</code> (<strong>0</strong>). Because the final complement is zero, the data are accepted as error-free; any non-zero result causes the packet to be discarded.</li>
+                                        </ul>
+                                    </li>
+                                </ol>
+                                <p>One's complement checksums are fast and simple to compute in software across transport and network protocols, though slightly weaker against burst errors than CRC.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q11. Explain the difference between ALOHA and Slotted ALOHA.</strong>
+                            <div class="answer">
+                                <p><strong>ALOHA</strong> is the earliest random-access protocol developed at the University of Hawaii for shared wireless broadcast channels, existing in two versions: <strong>Pure ALOHA</strong> (unsynchronized) and <strong>Slotted ALOHA</strong> (time-synchronized).</p>
+                                <p>In Pure ALOHA, any station transmits immediately whenever it has a frame ready, whereas in Slotted ALOHA, stations must wait until the exact start of the next discrete time slot of duration $T_{fr}$.</p>
+                                <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse; margin: 12px 0;">
+                                    <thead>
+                                        <tr>
+                                            <th>Parameter</th>
+                                            <th>Pure ALOHA</th>
+                                            <th>Slotted ALOHA</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td><strong>Time Synchronization</strong></td><td>Not required; stations send at any instant</td><td>Required; time divided into slots of length $T_{fr}$</td></tr>
+                                        <tr><td><strong>Vulnerable Time</strong></td><td>$2 \times T_{fr}$ (collision if another frame overlaps before or during)</td><td>$1 \times T_{fr}$ (only frames sent in the same slot collide)</td></tr>
+                                        <tr><td><strong>Throughput Formula</strong></td><td>$S = G \times e^{-2G}$</td><td>$S = G \times e^{-G}$</td></tr>
+                                        <tr><td><strong>Maximum Throughput ($S_{\max}$)</strong></td><td>$0.184$ (18.4%) at offered load $G = 0.5$</td><td>$0.368$ (36.8%) at offered load $G = 1.0$</td></tr>
+                                    </tbody>
+                                </table>
+                                <p>By introducing slot synchronization, Slotted ALOHA halves the vulnerable time window and doubles peak channel efficiency compared to Pure ALOHA.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q12. Explain PPP and the services provided by PPP.</strong>
+                            <div class="answer">
+                                <p><strong>Point-to-Point Protocol (PPP)</strong> is the most widely used byte-oriented data-link protocol for direct point-to-point links (such as DSL, leased lines, and serial router-to-router connections), built around a flexible HDLC-like frame structure with a Protocol field to carry multiple network-layer protocols.</p>
+                                <p>When a home broadband modem dials into an ISP router using PPPoE, PPP handles link setup, verifies the subscriber's username/password, and negotiates an IPv4/IPv6 address before data packets flow.</p>
+                                <ul>
+                                    <li><strong>Services Provided by PPP:</strong>
+                                        <ol>
+                                            <li>Defines the exact byte-oriented frame format (Flag <code>01111110</code>, Address, Control, Protocol, Payload, FCS).</li>
+                                            <li>Establishes, configures, tests, and terminates the link using <strong>LCP (Link Control Protocol)</strong>.</li>
+                                            <li>Authenticates communicating parties via <strong>PAP</strong> (Password Authentication Protocol) or <strong>CHAP</strong> (Challenge Handshake Authentication Protocol).</li>
+                                            <li>Supports multiple network-layer protocols simultaneously (IPv4, IPv6) via dedicated <strong>NCPs (Network Control Protocols)</strong> such as IPCP.</li>
+                                            <li>Supports link configuration across multiple physical lines (Multilink PPP) and dynamic network address negotiation.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Services NOT Provided by PPP:</strong> Provides no flow control, only basic CRC error detection (no retransmission/error recovery), and no multipoint addressing mechanism.</li>
+                                </ul>
+                                <p>PPP's clean separation of framing, LCP, authentication, and NCPs makes it an adaptable, lightweight protocol for point-to-point Internet links.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
 
-    <!-- MODULE 2 -->
-    <div class="module-group">
-        <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
-            MODULE 2
-        </h3>
+            <!-- MODULE 3 -->
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
+                    MODULE 3
+                </h3>
 
-        <div class="frequency-group">
-            <h4>Repeated 4 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q1.</strong>
-                    Explain the working of the CRC encoder and decoder.
-                </li>
-                <li>
-                    <strong>Q2.</strong>
-                    Explain the Stop-and-Wait protocol with an example or FSM.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Repeated 3 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q1. Explain the IPv6 packet/datagram format with a neat diagram.</strong>
+                            <div class="answer">
+                                <p><strong>IPv6 (Internet Protocol version 6)</strong> is the next-generation network-layer protocol engineered to eliminate IPv4 address exhaustion by expanding addresses to <strong>128 bits</strong> while simplifying the packet header to a fixed <strong>40-byte base header</strong> for faster router processing.</p>
+                                <p>For example, an IPv6 packet carrying a TCP segment places the 40-byte fixed header first with its <code>Next Header</code> field set to <code>6</code> (TCP), optionally followed by extension headers (such as fragmentation or IPSec) before the TCP payload.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/IPv6_header-en.svg" onerror="this.src='https://placehold.co/560x260/ffffff/1e293b?text=IPv6+Base+Header+Format'" alt="IPv6 Packet Header Format Diagram" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <p><strong>Base Header Fields (40 Bytes Fixed):</strong></p>
+                                <ol>
+                                    <li><strong>Version (4 bits):</strong> Set to binary <code>0110</code> (6) indicating IPv6.</li>
+                                    <li><strong>Traffic Class (8 bits):</strong> Differentiates packet priority and Differentiated Services (QoS) classes, replacing IPv4's TOS field.</li>
+                                    <li><strong>Flow Label (20 bits):</strong> Identifies packets belonging to a specific real-time flow so routers can provide special handling without inspecting upper layers.</li>
+                                    <li><strong>Payload Length (16 bits):</strong> Total length of the IPv6 payload (extension headers + upper-layer data) in bytes, excluding the 40-byte base header.</li>
+                                    <li><strong>Next Header (8 bits):</strong> Identifies either the first optional <em>Extension Header</em> (Hop-by-Hop, Routing, Fragment, ESP/AH) or the encapsulated transport protocol (TCP=6, UDP=17).</li>
+                                    <li><strong>Hop Limit (8 bits):</strong> Replaces IPv4's TTL; decremented by 1 at each router, and the packet is discarded when it reaches 0.</li>
+                                    <li><strong>Source &amp; Destination Addresses (128 bits each):</strong> Globally unique 16-byte addresses identifying the sender and final receiver.</li>
+                                </ol>
+                                <p>By removing header checksums and in-network fragmentation from the fixed base header and chaining optional extension headers, IPv6 dramatically streamlines high-speed routing.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q2. Explain Distance Vector Routing and its algorithm.</strong>
+                            <div class="answer">
+                                <p><strong>Distance Vector (DV) Routing</strong> is a distributed, iterative routing paradigm based on the <strong>Bellman-Ford equation</strong> in which every router maintains a one-dimensional array (distance vector) of least-cost distances to all destinations and periodically exchanges this vector only with its immediate neighbors.</p>
+                                <p>For instance, if Router A knows its direct link cost to Neighbor B is $2$ and Neighbor B advertises a distance of $4$ to Destination E, Router A computes its candidate cost via B as $2 + 4 = 6$ and updates its forwarding table if $6$ is lower than its current cost to E.</p>
+                                <ul>
+                                    <li><strong>Bellman-Ford Equation:</strong> $D_{xy} = \min_{v} \{ c_{xv} + D_{vy} \}$, where $c_{xv}$ is the direct link cost from node $x$ to neighbor $v$, and $D_{vy}$ is neighbor $v$'s advertised distance to destination $y$.</li>
+                                    <li><strong>Algorithm Steps (at each node $x$):</strong>
+                                        <ol>
+                                            <li><strong>Initialization:</strong> Set $D_x[x] = 0$, $D_x[v] = c_{xv}$ for all directly attached neighbors, and $D_x[y] = \infty$ for all non-neighbors; send $D_x$ to all neighbors.</li>
+                                            <li><strong>Update Loop (Event-Driven):</strong> Whenever a distance vector $D_w$ arrives from neighbor $w$ (or a local link cost changes), recompute $D_x[y] = \min(D_x[y], c_{xw} + D_w[y])$ for every destination $y$.</li>
+                                            <li><strong>Propagation:</strong> If any entry in $D_x$ changes, transmit the updated vector to all immediate neighbors until all tables converge.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Count-to-Infinity Problem:</strong> While good news (lower link cost) spreads rapidly, bad news (a link failure) can cause two routers to bounce incrementing costs back and forth indefinitely. Mitigated using <strong>Split Horizon</strong> (never advertise a route back out the interface it was learned from) and <strong>Poison Reverse</strong> (advertise it back with cost $\infty$).</li>
+                                </ul>
+                                <p>Distance vector routing is simple and low-memory (implemented in RIP), making it effective for small-to-medium autonomous systems.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 3 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q3.</strong>
-                    Explain the three types of HDLC frames / control fields of I-frames, S-frames and U-frames.
-                </li>
-                <li>
-                    <strong>Q4.</strong>
-                    Explain Hamming distance and parity-check coding with suitable examples.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Repeated 2 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q3. Explain BGP protocol / illustrate the working of BGP.</strong>
+                            <div class="answer">
+                                <p><strong>Border Gateway Protocol (BGP-4)</strong> is the sole standard <strong>inter-domain (exterior) routing protocol</strong> of the Internet, operating on the <strong>Path-Vector Routing</strong> principle over reliable TCP port 179 to exchange reachability information between Autonomous Systems (ASes).</p>
+                                <p>For example, when an ISP in India (AS 100) advertises a prefix to a transit provider (AS 200), AS 200 prepends its own AS number to the <code>AS-PATH</code> attribute before passing it to AS 300; if AS 100 ever receives an advertisement containing its own AS number, it drops it immediately to prevent routing loops.</p>
+                                <ul>
+                                    <li><strong>eBGP and iBGP Sessions:</strong> Border routers of different ASes establish <em>external BGP (eBGP)</em> sessions to exchange inter-AS routes, while routers within the same AS run <em>internal BGP (iBGP)</em> sessions to distribute externally learned routes consistently across the AS.</li>
+                                    <li><strong>Policy-Based Path Selection &amp; Attributes:</strong> Unlike RIP or OSPF, BGP selects routes using business policies and path attributes rather than pure hop count—chiefly <code>AS-PATH</code> (ordered list of traversed ASes for loop prevention), <code>NEXT-HOP</code> (border router IP), <code>LOCAL-PREF</code> (outbound preference), and <code>MED</code>.</li>
+                                    <li><strong>Four BGP Message Types:</strong> (1) <strong>OPEN</strong> (establishes TCP/BGP peer session), (2) <strong>UPDATE</strong> (advertises new routes or withdraws unreachable routes), (3) <strong>KEEPALIVE</strong> (confirms peers are active), and (4) <strong>NOTIFICATION</strong> (reports errors and closes the session).</li>
+                                </ul>
+                                <p>By combining path-vector loop prevention with flexible administrative policy routing, BGP glues tens of thousands of independent Autonomous Systems into a unified Internet.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q4. Explain OSPF / Open Shortest Path First with an example.</strong>
+                            <div class="answer">
+                                <p><strong>Open Shortest Path First (OSPF)</strong> is an intra-domain (interior) routing protocol based on <strong>Link-State Routing</strong> that runs directly over IP (protocol number 89) and uses <strong>Dijkstra's shortest-path algorithm</strong> to calculate least-cost forwarding tables.</p>
+                                <p>In a large enterprise network divided into regional campuses, OSPF partitions the AS into Areas (Area 1, Area 2) connected through a central <strong>Backbone Area (Area 0)</strong> via Area Border Routers (ABRs) so link-state flooding stays localized.</p>
+                                <ul>
+                                    <li><strong>Metrics &amp; Hierarchical Areas:</strong> Administrators assign flexible link weights based on bandwidth, delay, or throughput. Dividing a large AS into areas limits the size of each router's Link-State Database (LSDB) and speeds up convergence.</li>
+                                    <li><strong>Link-State Advertisements (LSAs):</strong> Routers discover neighbors, measure link costs, package them into LSAs (Router Link, Network Link, Summary Link, AS External Link), and reliably flood them across their area so every router holds an identical topology graph.</li>
+                                    <li><strong>Five OSPF Packet Types:</strong> (1) <strong>Hello</strong> (discovers neighbors and maintains adjacency), (2) <strong>Database Description (DBD)</strong> (summarizes LSDB contents), (3) <strong>Link-State Request (LSR)</strong> (requests missing/newer LSAs), (4) <strong>Link-State Update (LSU)</strong> (carries full LSA records), and (5) <strong>Link-State Acknowledgment (LSAck)</strong> (confirms reliable flooding).</li>
+                                </ul>
+                                <p>OSPF delivers fast convergence, loop-free routing, load balancing across equal-cost paths, and scalable area hierarchy for large enterprise and ISP networks.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q5. Explain Dijkstra's algorithm to compute the shortest or least-cost path through a graph.</strong>
+                            <div class="answer">
+                                <p><strong>Dijkstra's algorithm</strong> is a greedy graph algorithm used in Link-State Routing (OSPF) to compute the least-cost (shortest-path) tree from a single source router to every other router in a weighted network graph with non-negative link costs.</p>
+                                <p>Consider a 4-node graph with source $A$ and edges $A\text{-}B(2)$, $A\text{-}C(5)$, $B\text{-}C(1)$, $B\text{-}D(4)$, $C\text{-}D(1)$. Starting with $D(A)=0$, $B$ is finalized at cost $2$, relaxing $C$ to $2+1=3$ and $D$ to $2+4=6$; next $C$ is finalized at cost $3$, relaxing $D$ to $3+1=4$; finally $D$ is finalized at cost $4$ via path $A \rightarrow B \rightarrow C \rightarrow D$.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dijkstra_Animation.gif" onerror="this.src='https://placehold.co/500x260/ffffff/1e293b?text=Dijkstra+Shortest+Path+Algorithm'" alt="Dijkstra Shortest Path Algorithm Animation" style="max-width: 100%; max-height: 280px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Initialization:</strong> Put the root node $u$ in the permanent tree set $N' = \{u\}$. For every node $v$, set $D(v) = c(u, v)$ if directly adjacent to $u$, else $D(v) = \infty$.</li>
+                                    <li><strong>Selection:</strong> Find an unvisited node $w \notin N'$ with the minimum current cost $D(w)$, and add $w$ to $N'$.</li>
+                                    <li><strong>Edge Relaxation:</strong> For every unvisited neighbor $v \notin N'$ of $w$, update its tentative distance:
+                                        <br>$D(v) = \min\big(D(v),\; D(w) + c(w, v)\big)$, recording $w$ as the predecessor if updated.</li>
+                                    <li><strong>Termination:</strong> Repeat Steps 2 and 3 until all nodes belong to $N'$, then extract the next-hop forwarding table from the resulting shortest-path tree.</li>
+                                </ol>
+                                <p>With $O(V^2)$ complexity (or $O(E \log V)$ using a priority queue), Dijkstra's algorithm rapidly produces optimal, loop-free shortest paths once complete topology is known.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q6. Explain classful and classless addressing / classful addressing system.</strong>
+                            <div class="answer">
+                                <p>IPv4 uses 32-bit addresses partitioned into a <strong>network prefix (netid)</strong> and a <strong>host suffix (hostid)</strong>. Originally structured under fixed-boundary <strong>classful addressing</strong>, IPv4 transitioned to flexible <strong>classless addressing (CIDR)</strong> to curb rapid address exhaustion.</p>
+                                <p>Under classful rules, an organization needing 500 hosts was forced to take an entire Class B block of 65,536 addresses (wasting over 65,000), whereas under CIDR it receives a compact <code>/23</code> block of exactly 512 addresses.</p>
+                                <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse; margin: 12px 0;">
+                                    <thead>
+                                        <tr><th>Class</th><th>Leading Bits</th><th>First Octet Range</th><th>Default Mask</th><th>Purpose</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td><strong>Class A</strong></td><td><code>0</code></td><td>0 – 127</td><td><code>/8</code> (255.0.0.0)</td><td>Very large networks ($2^{24}$ addresses)</td></tr>
+                                        <tr><td><strong>Class B</strong></td><td><code>10</code></td><td>128 – 191</td><td><code>/16</code> (255.255.0.0)</td><td>Medium/large orgs ($2^{16}$ addresses)</td></tr>
+                                        <tr><td><strong>Class C</strong></td><td><code>110</code></td><td>192 – 223</td><td><code>/24</code> (255.255.255.0)</td><td>Small orgs (256 addresses)</td></tr>
+                                        <tr><td><strong>Class D</strong></td><td><code>1110</code></td><td>224 – 239</td><td>N/A</td><td>Multicast addressing</td></tr>
+                                        <tr><td><strong>Class E</strong></td><td><code>1111</code></td><td>240 – 255</td><td>N/A</td><td>Reserved / experimental</td></tr>
+                                    </tbody>
+                                </table>
+                                <p><strong>Classless Addressing (CIDR):</strong> Eliminates fixed classes by appending a variable prefix length <code>/n</code> (0 to 32) in slash notation (e.g., <code>205.16.37.39/28</code>). Each allocated block must satisfy three rules: (1) addresses must be <strong>contiguous</strong>, (2) block size must be a <strong>power of 2</strong> ($2^{32-n}$), and (3) the first address must be <strong>evenly divisible</strong> by the block size. CIDR also enables <em>address aggregation (supernetting)</em> to keep backbone router tables compact.</p>
+                                <p>Transitioning from rigid classful allocation to CIDR extended the operational life of IPv4 and enabled scalable hierarchical Internet routing.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 2 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q5.</strong>
-                    Explain CSMA/CA with a flow diagram.
-                </li>
-                <li>
-                    <strong>Q6.</strong>
-                    Explain framing, including character-oriented and bit-oriented framing.
-                </li>
-                <li>
-                    <strong>Q7.</strong>
-                    Explain Selective Repeat / sliding-window protocol.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Appeared Once</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q7. Explain the services offered by the Network Layer.</strong>
+                            <div class="answer">
+                                <p>The <strong>Network Layer</strong> is responsible for host-to-host delivery of individual packets from the original source to the final destination across multiple interconnected heterogeneous networks.</p>
+                                <p>When a laptop in Bengaluru fetches a file from a server in London across 14 intermediate routers, the network layer encapsulates segments into IP datagrams, computes optimal paths, and forwards each packet hop-by-hop.</p>
+                                <ul>
+                                    <li><strong>Core Services:</strong>
+                                        <ol>
+                                            <li><strong>Packetizing:</strong> Encapsulating upper-layer payloads with source/destination logical IP addresses at the source and decapsulating them at the destination without modifying payload data.</li>
+                                            <li><strong>Routing:</strong> Executing routing protocols (RIP, OSPF, BGP) to find the optimal path across the internetwork and populate router forwarding tables.</li>
+                                            <li><strong>Forwarding:</strong> The local action at each router of inspecting a packet's header, consulting the forwarding table, and moving the packet from the input port to the appropriate output port.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Other/Optional Services:</strong> Error control (header checksum in IPv4; omitted in IPv6), flow control, congestion control, Quality of Service (QoS for multimedia), and network-layer security (IPSec).</li>
+                                </ul>
+                                <p>By cleanly decoupling routing intelligence from high-speed packet forwarding, the network layer provides universal end-to-end connectivity across diverse physical links.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q8. Explain Network Address Translation (NAT) with a neat diagram.</strong>
+                            <div class="answer">
+                                <p><strong>Network Address Translation (NAT)</strong> allows an organization or home network to use large blocks of private IPv4 addresses internally while sharing one or a small pool of globally unique public IPv4 addresses to communicate with the external Internet.</p>
+                                <p>In a home Wi-Fi network, phones and laptops receive private addresses like <code>192.168.1.5</code>, and the NAT router translates outgoing traffic to its single ISP-assigned global IP (e.g., <code>200.24.5.8</code>) using unique transport port numbers.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/NAT.svg" onerror="this.src='https://placehold.co/560x280/ffffff/1e293b?text=Network+Address+Translation+NAT'" alt="Network Address Translation (NAT) Diagram" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ul>
+                                    <li><strong>Private Address Blocks (RFC 1918):</strong> <code>10.0.0.0/8</code>, <code>172.16.0.0/12</code>, and <code>192.168.0.0/16</code> are non-routable on the public Internet and reusable by any private network.</li>
+                                    <li><strong>Address Translation Mechanism:</strong> For outgoing packets, the NAT router replaces the private source IP (and source port under NAPT/PAT) with its global IP and records the mapping—<code>Private IP, Private Port, External IP, External Port, Transport Protocol</code>—in a dynamic <strong>NAT Translation Table</strong>.</li>
+                                    <li><strong>Incoming Reply Demultiplexing:</strong> When external replies return to the global IP, the router looks up the destination port/external address in its translation table, restores the original private IP and port, and delivers the packet internally.</li>
+                                </ul>
+                                <p>NAT effectively conserved scarce IPv4 addresses and adds a layer of internal topology hiding, though it breaks pure end-to-end transparency for peer-to-peer apps.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q9. Explain MOSPF with an example and suitable diagram.</strong>
+                            <div class="answer">
+                                <p><strong>Multicast Open Shortest Path First (MOSPF)</strong> is a multicast extension to the unicast OSPF protocol that constructs <strong>source-based shortest-path multicast trees</strong> on demand using link-state topology knowledge and IGMP group membership reports.</p>
+                                <p>For example, when a video server in an OSPF area streams live lectures to multicast group $G$, edge routers connected to subscribed classrooms flood Group-Membership LSAs; every router then runs Dijkstra's algorithm rooted at the video server to prune branches without group members and forward packets only toward active receivers.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="145" viewBox="0 0 560 145" xmlns="http://www.w3.org/2000/svg" style="max-width: 560px; background: #fff; border-radius: 6px; padding: 6px;">
+                                        <circle cx="80" cy="72" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="80" y="76" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">Source</text>
+                                        <circle cx="220" cy="72" r="20" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="220" y="76" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">R1</text>
+                                        <circle cx="360" cy="35" r="20" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="360" y="39" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">R2</text>
+                                        <circle cx="360" cy="110" r="20" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3"/><text x="360" y="114" fill="#64748b" font-size="11" text-anchor="middle">R3</text>
+                                        <rect x="445" y="18" width="95" height="34" rx="4" fill="#dcfce7" stroke="#16a34a"/><text x="492" y="39" fill="#14532d" font-size="10" font-weight="bold" text-anchor="middle">Group G Host</text>
+                                        <rect x="445" y="93" width="95" height="34" rx="4" fill="#f8fafc" stroke="#94a3b8"/><text x="492" y="114" fill="#64748b" font-size="10" text-anchor="middle">No Members</text>
+                                        <line x1="102" y1="72" x2="200" y2="72" stroke="#2563eb" stroke-width="3"/>
+                                        <line x1="238" y1="64" x2="340" y2="40" stroke="#16a34a" stroke-width="3"/>
+                                        <line x1="380" y1="35" x2="445" y2="35" stroke="#16a34a" stroke-width="3"/>
+                                        <line x1="238" y1="80" x2="340" y2="105" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4"/>
+                                        <text x="295" y="128" fill="#64748b" font-size="10" text-anchor="middle">(Pruned Branch)</text>
+                                    </svg>
+                                </div>
+                                <ul>
+                                    <li><strong>Group-Membership LSA:</strong> Each MOSPF router uses IGMP to discover local hosts belonging to multicast group $G$ and floods a new <em>Group-Membership LSA</em> throughout the area.</li>
+                                    <li><strong>Data-Driven Tree Computation:</strong> Rather than precomputing trees for every possible $(S, G)$ pair, MOSPF computes the least-cost tree rooted at source $S$ via Dijkstra only when the first multicast packet for $(S, G)$ arrives, pruning subtrees without group members and caching the result.</li>
+                                    <li><strong>Least-Cost Tree Advantage:</strong> Eliminates flood-and-prune overhead (unlike DVMRP) because every router already knows exact group locations from the shared LSDB.</li>
+                                </ul>
+                                <p>MOSPF efficiently integrates multicast delivery into existing OSPF domains, though computing per-source trees increases CPU load in very large networks with many sources.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q10. Develop an algorithm for Link State Routing and explain it.</strong>
+                            <div class="answer">
+                                <p><strong>Link-State Routing (LSR)</strong> is a global-knowledge routing paradigm in which every router discovers its immediate link costs, broadcasts them to the entire domain to construct an identical topology database (LSDB), and independently runs Dijkstra's algorithm to build its forwarding table.</p>
+                                <p>Protocols like OSPF and IS-IS implement link-state routing so every router in an enterprise area reacts within milliseconds to a fiber cut.</p>
+                                <ol>
+                                    <li><strong>Phase 1 – Create Link-State Packets (LSPs):</strong> Each router identifies its directly attached neighbors and measures link costs (metric), packaging <code>(Router ID, Sequence Number, Age, List of Neighbor &amp; Link Costs)</code> into an LSP whenever a link changes or periodically.</li>
+                                    <li><strong>Phase 2 – Reliable Flooding:</strong> Each router sends its LSP out all interfaces; receiving routers compare sequence numbers, store newer LSPs in their <strong>Link-State Database (LSDB)</strong>, and forward copies out all other interfaces so every router obtains an identical global graph.</li>
+                                    <li><strong>Phase 3 – Compute Shortest-Path Tree (Dijkstra):</strong> Using the LSDB as a weighted graph $G(V, E)$, each router runs Dijkstra's algorithm rooted at itself to find minimum-cost paths to all nodes:
+                                        <pre style="background:#f8fafc; color:#0f172a; padding:10px; border-radius:6px; overflow-x:auto; font-size:0.85rem;">1. Initialize: Tree = {root}; D[root] = 0;
+   For each node v != root: D[v] = cost(root, v) if adjacent else ∞
+2. While Tree != V:
+   Select node w not in Tree with minimum D[w]
+   Add w to Tree
+   For each neighbor v of w not in Tree:
+      If D[w] + cost(w, v) &lt; D[v]:
+         D[v] = D[w] + cost(w, v); Prev[v] = w</pre>
+                                    </li>
+                                    <li><strong>Phase 4 – Build Forwarding Table:</strong> Trace back predecessors to determine the outgoing first-hop interface for every destination prefix.</li>
+                                </ol>
+                                <p>Link-state routing avoids distance-vector count-to-infinity loops and converges rapidly across medium-to-large autonomous systems.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q11. Explain RIP algorithm.</strong>
+                            <div class="answer">
+                                <p><strong>Routing Information Protocol (RIP)</strong> is an intra-domain routing protocol based on the <strong>Distance Vector algorithm</strong> that uses <strong>hop count</strong> as its routing metric and runs as an application-layer process over UDP port 520.</p>
+                                <p>In a small campus network of 6 routers, RIP routers broadcast their routing tables every 30 seconds; if a link fails, neighbors detect the missing updates after 180 seconds and reroute traffic around the failure.</p>
+                                <ul>
+                                    <li><strong>Hop-Count Metric &amp; Diameter Limit:</strong> Each traversed network counts as 1 hop. Maximum valid distance is <strong>15 hops</strong>; a cost of <strong>16</strong> represents infinity (unreachable), limiting RIP to small autonomous systems while bounding count-to-infinity loops.</li>
+                                    <li><strong>RIP Update Algorithm:</strong> Upon receiving a RIP response message from neighbor $N$, a router increments every advertised hop count by 1 and sets next-hop to $N$. For each destination: (a) if not in table, add it; (b) if next-hop equals $N$, replace existing entry even if cost grew; (c) if next-hop differs, replace only if the new hop count is strictly smaller.</li>
+                                    <li><strong>Three Timers &amp; Loop Prevention:</strong> Uses a <em>Periodic Timer</em> (25–35 s randomized updates), <em>Expiration Timer</em> (180 s marks a route invalid with cost 16), and <em>Garbage Collection Timer</em> (120 s before purging an expired route), combined with Split Horizon, Poison Reverse, and Triggered Updates.</li>
+                                </ul>
+                                <p>RIP (v1 classful, v2 classless with CIDR/authentication) remains prized for zero-configuration simplicity in small networks despite slower convergence than OSPF.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q12. Solve subnetting/address-allocation problems involving a given ISP address block.</strong>
+                            <div class="answer">
+                                <p>In classless addressing (CIDR), an <strong>ISP address allocation problem</strong> divides a parent address block into variable-length subnets (VLSM) while strictly obeying the three block rules: contiguous addresses, size as a power of 2, and start address divisible by block size.</p>
+                                <p><strong>Solved Standard Forouzan Problem:</strong> An ISP is granted the block <code>190.100.0.0/16</code> ($2^{16} = 65{,}536$ addresses) and must allocate addresses to three customer groups:</p>
+                                <ol>
+                                    <li><strong>Group 1 (64 customers, each needing 256 addresses):</strong>
+                                        <br>Prefix length per customer: $n = 32 - \log_2(256) = 32 - 8 = 24$ (<code>/24</code>).
+                                        <br>Total addresses = $64 \times 256 = 16{,}384$.
+                                        <br>1st customer: <code>190.100.0.0/24</code> to <code>190.100.0.255/24</code> ...
+                                        <br>64th customer: <code>190.100.63.0/24</code> to <code>190.100.63.255/24</code>.</li>
+                                    <li><strong>Group 2 (128 customers, each needing 128 addresses):</strong>
+                                        <br>Prefix length per customer: $n = 32 - \log_2(128) = 32 - 7 = 25$ (<code>/25</code>).
+                                        <br>Total addresses = $128 \times 128 = 16{,}384$.
+                                        <br>1st customer: <code>190.100.64.0/25</code> to <code>190.100.64.127/25</code> ...
+                                        <br>128th customer: <code>190.100.127.128/25</code> to <code>190.100.127.255/25</code>.</li>
+                                    <li><strong>Group 3 (128 customers, each needing 64 addresses):</strong>
+                                        <br>Prefix length per customer: $n = 32 - \log_2(64) = 32 - 6 = 26$ (<code>/26</code>).
+                                        <br>Total addresses = $128 \times 64 = 8{,}192$.
+                                        <br>1st customer: <code>190.100.128.0/26</code> to <code>190.100.128.63/26</code> ...
+                                        <br>128th customer: <code>190.100.159.192/26</code> to <code>190.100.159.255/26</code>.</li>
+                                </ol>
+                                <p><strong>Remaining Unallocated Addresses:</strong> Total granted $= 65{,}536$; Total allocated $= 16{,}384 + 16{,}384 + 8{,}192 = 40{,}960$; Remaining $= 65{,}536 - 40{,}960 = 24{,}576$ addresses (<code>190.100.160.0</code> to <code>190.100.255.255</code>).</p>
+                                <p>Allocating largest blocks first guarantees boundary alignment with the divisibility rule and minimizes address fragmentation.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q13. Explain Bellman-Ford algorithm.</strong>
+                            <div class="answer">
+                                <p>The <strong>Bellman-Ford algorithm</strong> computes shortest paths from a source vertex to all other vertices in a weighted graph by repeatedly relaxing every edge, forming the mathematical engine behind distributed Distance Vector routing (RIP).</p>
+                                <p>Given a graph where node $A$ connects to $B$ (cost 3) and $C$ (cost 5), and $B$ connects to $D$ (cost 4) while $C$ connects to $D$ (cost 1), Bellman-Ford evaluates $D_{A,D} = \min(c_{AB} + D_{BD}, c_{AC} + D_{CD}) = \min(3+4, 5+1) = 6$ via neighbor $C$.</p>
+                                <ul>
+                                    <li><strong>Core Recurrence Relation:</strong>
+                                        <br>$D_{ij} = \min_{k \in \text{neighbors}(i)} \{ c_{ik} + D_{kj} \}$, where $c_{ik}$ is the direct edge weight from $i$ to neighbor $k$ and $D_{kj}$ is the known shortest cost from $k$ to destination $j$.</li>
+                                    <li><strong>Algorithm Procedure:</strong>
+                                        <ol>
+                                            <li>Initialize $D[\text{source}] = 0$ and $D[v] = \infty$ for all other vertices $v \in V$.</li>
+                                            <li>Repeat $|V| - 1$ times: for every directed edge $(u, v)$ with weight $w(u, v)$, if $D[u] + w(u, v) &lt; D[v]$, update $D[v] = D[u] + w(u, v)$.</li>
+                                            <li>(Optional negative-cycle check) Run one extra pass; if any distance still decreases, a negative-weight cycle exists.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Distributed Nature:</strong> Unlike Dijkstra, Bellman-Ford requires no global topology knowledge—each node only needs direct neighbor costs and neighbor distance estimates—with centralized complexity $O(|V||E|)$.</li>
+                                </ul>
+                                <p>Bellman-Ford's asynchronous, decentralized update property makes it ideally suited for simple distance-vector routing protocols.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q14. Explain DHCP and its importance.</strong>
+                            <div class="answer">
+                                <p><strong>Dynamic Host Configuration Protocol (DHCP)</strong> is an application-layer client-server protocol (running over UDP server port 67 and client port 68) that automatically assigns temporary IPv4 addresses and essential network configuration parameters to joining hosts.</p>
+                                <p>When a student opens a laptop on campus Wi-Fi, DHCP automatically supplies its IP address, subnet mask, default gateway router IP, and DNS server IP within milliseconds without manual administrator entry.</p>
+                                <ul>
+                                    <li><strong>Importance of DHCP:</strong> Provides plug-and-play networking, eliminates manual IP typos and duplicate-IP conflicts, and conserves scarce IPv4 addresses by dynamically leasing addresses to mobile devices and reclaiming them when disconnected.</li>
+                                    <li><strong>Four-Step DORA Leasing Process:</strong>
+                                        <ol>
+                                            <li><strong>DHCPDISCOVER:</strong> Client broadcasts (<code>255.255.255.255</code>) a discovery message searching for available DHCP servers.</li>
+                                            <li><strong>DHCPOFFER:</strong> Available DHCP server(s) reply with a proposed IP address, subnet mask, lease duration, and gateway/DNS info.</li>
+                                            <li><strong>DHCPREQUEST:</strong> Client selects one offer and broadcasts a formal request confirming the chosen server and IP address.</li>
+                                            <li><strong>DHCPACK:</strong> Selected server binds the IP lease in its database and sends an acknowledgment finalizing configuration (client renews at 50% of lease time $T1$).</li>
+                                        </ol>
+                                    </li>
+                                </ul>
+                                <p>DHCP automates large-scale IP administration and makes seamless mobility across modern wired and wireless networks possible.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
 
-        <div class="frequency-group">
-            <h4>Appeared Once</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q8.</strong>
-                    Distinguish between Flow Control and Error Control.
-                </li>
-                <li>
-                    <strong>Q9.</strong>
-                    Discuss controlled-access protocol using the reservation method.
-                </li>
-                <li>
-                    <strong>Q10.</strong>
-                    Generate and verify checksum for a given set of numbers.
-                </li>
-                <li>
-                    <strong>Q11.</strong>
-                    Explain the difference between ALOHA and Slotted ALOHA.
-                </li>
-                <li>
-                    <strong>Q12.</strong>
-                    Explain PPP and the services provided by PPP.
-                </li>
-            </ul>
-        </div>
-    </div>
+            <!-- MODULE 4 -->
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
+                    MODULE 4
+                </h3>
 
+                <div class="frequency-group">
+                    <h4>Repeated 4 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q1. Explain TCP connection establishment using the three-way handshake with a neat diagram/sketch.</strong>
+                            <div class="answer">
+                                <p><strong>TCP connection establishment</strong> uses a <strong>three-way handshake</strong> to synchronize initial sequence numbers (ISNs), negotiate receive window sizes (<code>rwnd</code>) and Maximum Segment Size (MSS), and allocate full-duplex buffers at both client and server before application data are exchanged.</p>
+                                <p>For instance, when a browser connects to a web server on port 80, the client initiates an active open with ISN <code>8000</code>, the server responds with ISN <code>15000</code> acknowledging <code>8001</code>, and the client confirms with <code>ack = 15001</code>.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TCP_Three-Way_Handshake.svg" onerror="this.src='https://placehold.co/560x260/ffffff/1e293b?text=TCP+Three+Way+Handshake'" alt="TCP Three-Way Handshake Diagram" style="max-width: 100%; max-height: 290px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Step 1 – SYN Segment (Client &rarr; Server):</strong> The server performs a <em>passive open</em> (<code>LISTEN</code>). The client performs an <em>active open</em> and sends a segment with the <code>SYN</code> flag set to 1, containing its randomly chosen Initial Sequence Number <code>seq = x</code>. Although it carries no payload, a <code>SYN</code> segment consumes 1 sequence number.</li>
+                                    <li><strong>Step 2 – SYN + ACK Segment (Server &rarr; Client):</strong> The server allocates buffers and responds with both <code>SYN</code> and <code>ACK</code> flags set: <code>seq = y</code> (server's own ISN), <code>ack = x + 1</code> (confirming client's SYN), and its advertised <code>rwnd</code>. This segment also consumes 1 sequence number.</li>
+                                    <li><strong>Step 3 – ACK Segment (Client &rarr; Server):</strong> The client sends an acknowledgment segment with <code>ACK = 1</code>, <code>seq = x + 1</code>, <code>ack = y + 1</code>, and its own <code>rwnd</code>. If it carries no data, this ACK consumes 0 sequence numbers (though piggybacked data is allowed). Both sides enter the <code>ESTABLISHED</code> state.</li>
+                                </ol>
+                                <p>The three-way handshake reliably establishes full-duplex state while preventing delayed duplicate connection requests from falsely opening half-open sessions.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-    <!-- MODULE 3 -->
-    <div class="module-group">
-        <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
-            MODULE 3
-        </h3>
+                <div class="frequency-group">
+                    <h4>Repeated 3 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q2. Explain the working of the Go-Back-N protocol with an example.</strong>
+                            <div class="answer">
+                                <p><strong>Go-Back-N (GBN)</strong> is a pipelined sliding-window transport/data-link protocol that keeps multiple packets in flight to maximize channel utilization while keeping receiver logic minimal (receive window size = 1) by retransmitting all outstanding packets starting from any lost or corrupted packet.</p>
+                                <p>For example, with 3-bit sequence numbers ($m = 3$, sender window $W_s = 2^3 - 1 = 7$), suppose the sender transmits packets 0, 1, 2, 3. Packet 0 arrives and triggers ACK 1, but Packet 1 is lost. When Packets 2 and 3 arrive out of order, the receiver silently discards them. When the sender's timer for Packet 1 expires, the sender "goes back" and retransmits Packets 1, 2, and 3.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="190" viewBox="0 0 580 190" xmlns="http://www.w3.org/2000/svg" style="max-width: 580px; background: #fff; border-radius: 6px; padding: 6px;">
+                                        <text x="80" y="18" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Sender (Ws = 2^m - 1)</text>
+                                        <text x="480" y="18" fill="#0f172a" font-size="12" font-weight="bold" text-anchor="middle">Receiver (Wr = 1)</text>
+                                        <line x1="80" y1="26" x2="80" y2="180" stroke="#334155" stroke-width="2"/>
+                                        <line x1="480" y1="26" x2="480" y2="180" stroke="#334155" stroke-width="2"/>
+                                        <line x1="80" y1="38" x2="480" y2="54" stroke="#16a34a" stroke-width="2"/><text x="275" y="42" fill="#16a34a" font-size="10" font-weight="bold" text-anchor="middle">Packet 0 (Accepted &rarr; ACK 1)</text>
+                                        <line x1="80" y1="62" x2="290" y2="74" stroke="#dc2626" stroke-width="2" stroke-dasharray="4"/><text x="195" y="65" fill="#dc2626" font-size="10" font-weight="bold" text-anchor="middle">Packet 1 (LOST X)</text>
+                                        <line x1="80" y1="86" x2="480" y2="102" stroke="#94a3b8" stroke-width="1.5"/><text x="275" y="90" fill="#64748b" font-size="10" text-anchor="middle">Packet 2 (Out of order - Discarded)</text>
+                                        <line x1="80" y1="110" x2="480" y2="124" stroke="#94a3b8" stroke-width="1.5"/><text x="275" y="114" fill="#64748b" font-size="10" text-anchor="middle">Packet 3 (Out of order - Discarded)</text>
+                                        <text x="15" y="148" fill="#dc2626" font-size="10" font-weight="bold">Timeout!</text>
+                                        <line x1="80" y1="142" x2="480" y2="156" stroke="#2563eb" stroke-width="2"/><text x="275" y="146" fill="#2563eb" font-size="10" font-weight="bold" text-anchor="middle">Go-Back: Retransmit Packets 1, 2, 3</text>
+                                        <line x1="480" y1="164" x2="80" y2="176" stroke="#16a34a" stroke-width="2"/><text x="275" y="176" fill="#16a34a" font-size="10" font-weight="bold" text-anchor="middle">Cumulative ACK 4</text>
+                                    </svg>
+                                </div>
+                                <ul>
+                                    <li><strong>Window Sizes &amp; Variables:</strong> Maximum sender window size is $2^m - 1$ (preventing ambiguity if all ACKs are lost), governed by $S_f$ (first unacknowledged packet) and $S_n$ (next packet to send). Receiver window size is strictly <code>1</code>, tracking only $R_n$ (next expected packet).</li>
+                                    <li><strong>Cumulative Acknowledgments:</strong> An arriving <code>ACK n</code> confirms receipt of all packets up through $n - 1$, allowing the sender window to slide past multiple packets even if an earlier ACK was lost.</li>
+                                    <li><strong>Single Timer:</strong> Only one timer runs for the oldest outstanding packet ($S_f$). If it times out, the sender retransmits all unacknowledged packets from $S_f$ through $S_n - 1$.</li>
+                                </ul>
+                                <p>Go-Back-N achieves high throughput on low-error links with minimal receiver buffering, though frequent packet loss causes wasted retransmissions.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 3 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q1.</strong>
-                    Explain the IPv6 packet/datagram format with a neat diagram.
-                </li>
-                <li>
-                    <strong>Q2.</strong>
-                    Explain Distance Vector Routing and its algorithm.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Repeated 2 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q3. Explain the TCP segment format with a neat diagram and describe its fields.</strong>
+                            <div class="answer">
+                                <p>A <strong>TCP segment</strong> is the transport-layer protocol data unit consisting of a <strong>20-byte mandatory header</strong>, up to <strong>40 bytes of optional fields</strong> (total header 20–60 bytes), and the encapsulated application-layer byte stream payload.</p>
+                                <p>For example, an HTTPS GET request travels inside a TCP segment whose source port is an ephemeral client port (e.g., 52104), destination port is 443, and <code>ACK</code> and <code>PSH</code> control flags are asserted.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TCP_Header.png" onerror="this.src='https://placehold.co/580x280/ffffff/1e293b?text=TCP+Segment+Header+Format'" alt="TCP Segment Header Format Diagram" style="max-width: 100%; max-height: 310px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Source &amp; Destination Port Addresses (16 bits each):</strong> Identify the sending and receiving application processes on the source and destination hosts.</li>
+                                    <li><strong>Sequence Number (32 bits):</strong> Specifies the byte-stream number assigned to the first data byte in this segment (or ISN during SYN).</li>
+                                    <li><strong>Acknowledgment Number (32 bits):</strong> Contains the next byte sequence number the sender of the ACK expects to receive (cumulative acknowledgment).</li>
+                                    <li><strong>Header Length / HLEN (4 bits):</strong> Indicates header size in 32-bit (4-byte) words (values 5 to 15, corresponding to 20 to 60 bytes).</li>
+                                    <li><strong>Reserved (6 bits) &amp; Control Flags (6 bits):</strong> Six 1-bit flags—<code>URG</code> (urgent pointer valid), <code>ACK</code> (ack field valid), <code>PSH</code> (push data immediately), <code>RST</code> (reset connection), <code>SYN</code> (synchronize sequence numbers), and <code>FIN</code> (terminate connection).</li>
+                                    <li><strong>Window Size (16 bits):</strong> Advertises the receiver's available buffer space (<code>rwnd</code>) in bytes for flow control.</li>
+                                    <li><strong>Checksum (16 bits):</strong> Mandatory 1's complement error check covering a pseudoheader, TCP header, and payload.</li>
+                                    <li><strong>Urgent Pointer (16 bits) &amp; Options (0–40 bytes):</strong> Urgent pointer marks the end of urgent data when <code>URG=1</code>; Options negotiate MSS, Window Scale, Timestamps, and SACK.</li>
+                                </ol>
+                                <p>Every field in the TCP header directly supports reliable, ordered, flow-controlled, full-duplex byte-stream delivery.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q4. Explain connectionless and connection-oriented services in the Transport Layer.</strong>
+                            <div class="answer">
+                                <p>The Transport Layer provides two contrasting process-to-process delivery paradigms: <strong>Connectionless Service</strong> (exemplified by <strong>UDP</strong>) and <strong>Connection-Oriented Service</strong> (exemplified by <strong>TCP</strong>).</p>
+                                <p>Real-time DNS lookups and VoIP calls favor connectionless UDP for low latency, whereas file downloads, banking, and email rely on connection-oriented TCP for guaranteed accuracy.</p>
+                                <ol>
+                                    <li><strong>Connectionless Service (UDP):</strong> Treats every user datagram as an independent entity with no prior handshake or teardown. Packets carry minimal 8-byte headers and may arrive out of order, duplicated, or lost without recovery. Offers minimal delay, zero connection-state overhead, and native multicast/broadcast support.</li>
+                                    <li><strong>Connection-Oriented Service (TCP):</strong> Establishes a logical full-duplex virtual connection between client and server processes across three distinct phases: (1) <em>Connection Establishment</em> (3-way handshake), (2) <em>Data Transfer</em> (numbered, ordered byte stream with flow control, error control, and congestion control), and (3) <em>Connection Termination</em> (graceful FIN/ACK teardown).</li>
+                                </ol>
+                                <p>Providing both services enables applications to choose between ultra-low-latency datagrams and guaranteed, ordered byte streams.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q5. Explain TCP congestion-control algorithms.</strong>
+                            <div class="answer">
+                                <p><strong>TCP Congestion Control</strong> dynamically regulates the sender's transmission rate using a <strong>congestion window (<code>cwnd</code>)</strong>—bounding sent data to $\min(\text{cwnd}, \text{rwnd})$—to prevent overwhelming intermediate router queues across the Internet.</p>
+                                <p>Starting from $\text{cwnd} = 1\text{ MSS}$ with a slow-start threshold ($\text{ssthresh}$) of $16\text{ MSS}$, a TCP sender doubles `cwnd` each RTT (1, 2, 4, 8, 16) during Slow Start, grows linearly (17, 18, 19...) during Congestion Avoidance, and immediately cuts back upon detecting packet loss.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TCP_Slow-Start_and_Congestion_Avoidance.svg" onerror="this.src='https://placehold.co/580x280/ffffff/1e293b?text=TCP+Congestion+Control+Slow+Start+Avoidance'" alt="TCP Slow Start and Congestion Avoidance Graph" style="max-width: 100%; max-height: 310px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Slow Start (Exponential Increase):</strong> Begins with $\text{cwnd} = 1\text{ MSS}$. Each received ACK increments $\text{cwnd}$ by $1\text{ MSS}$, causing `cwnd` to double every RTT until reaching `ssthresh`.</li>
+                                    <li><strong>Congestion Avoidance (Additive Increase):</strong> Once $\text{cwnd} \ge \text{ssthresh}$, each ACK increments `cwnd` by only $1 / \text{cwnd}$, increasing `cwnd` linearly by $1\text{ MSS}$ per RTT to probe bandwidth cautiously.</li>
+                                    <li><strong>Congestion Detection &amp; Reaction (Multiplicative Decrease / Fast Recovery):</strong>
+                                        <ul>
+                                            <li><em>Timeout (Severe Congestion):</em> Sets $\text{ssthresh} = \text{cwnd} / 2$, resets $\text{cwnd} = 1\text{ MSS}$, and restarts Slow Start (TCP Tahoe &amp; Reno).</li>
+                                            <li><em>Three Duplicate ACKs (Mild Congestion – Fast Retransmit &amp; Fast Recovery in TCP Reno):</em> Immediately retransmits the missing segment without waiting for timeout, sets $\text{ssthresh} = \text{cwnd} / 2$, sets $\text{cwnd} = \text{ssthresh}$ (plus inflated dup ACKs), and transitions directly to Congestion Avoidance instead of dropping to 1 MSS.</li>
+                                        </ul>
+                                    </li>
+                                </ol>
+                                <p>This AIMD (Additive Increase, Multiplicative Decrease) sawtooth cycle keeps the Internet stable and shares bottleneck bandwidth fairly among competing flows.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q6. Explain Stop-and-Wait and Selective Repeat protocol working.</strong>
+                            <div class="answer">
+                                <p><strong>Stop-and-Wait</strong> and <strong>Selective Repeat</strong> represent the two ends of reliable transport ARQ design: Stop-and-Wait enforces strict one-packet-at-a-time transmission, whereas Selective Repeat pipelines multiple packets concurrently and retransmits only lost segments.</p>
+                                <p>On a high-speed link capable of holding 100 packets in flight, Stop-and-Wait achieves less than 1% link efficiency, whereas Selective Repeat fills the pipe and re-sends only the exact packet dropped by router congestion.</p>
+                                <ul>
+                                    <li><strong>Stop-and-Wait Working:</strong> Uses a 1-bit alternating sequence number (0/1). The sender transmits one packet, starts a timer, and blocks until the matching ACK returns. If the timer expires before the ACK arrives, the sender retransmits the exact same packet. Receiver window size is 1, and duplicate packets are silently discarded after re-ACKing.</li>
+                                    <li><strong>Selective Repeat Working:</strong> Uses $m$-bit sequence numbers with equal sender and receiver windows of size $2^{m-1}$. The sender transmits up to $2^{m-1}$ packets continuously, maintaining an independent timer per packet. The receiver accepts error-free packets arriving out of order within its window, buffers them, sends individual ACKs (or NAKs), and delivers contiguous batches upward as soon as missing gaps are filled by selective retransmission.</li>
+                                </ul>
+                                <p>Selective Repeat dramatically outperforms Stop-and-Wait in throughput and loss recovery, at the price of larger buffers and more intricate state tracking.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 2 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q3.</strong>
-                    Explain BGP protocol / illustrate the working of BGP.
-                </li>
-                <li>
-                    <strong>Q4.</strong>
-                    Explain OSPF / Open Shortest Path First with an example.
-                </li>
-                <li>
-                    <strong>Q5.</strong>
-                    Explain Dijkstra's algorithm to compute the shortest or least-cost path through a graph.
-                </li>
-                <li>
-                    <strong>Q6.</strong>
-                    Explain classful and classless addressing / classful addressing system.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Appeared Once</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q7. Explain the concept of port numbers and mention ICANN ranges.</strong>
+                            <div class="answer">
+                                <p>A <strong>port number</strong> is a 16-bit unsigned integer (ranging from <strong>0 to 65,535</strong>) used by Transport Layer protocols (TCP, UDP, SCTP) to uniquely identify specific running application processes on a host; combined with an IP address, it forms a globally unique <strong>socket address</strong>.</p>
+                                <p>While an IP address routes packets to a specific computer, port numbers allow that computer to simultaneously run a web browser (ephemeral port 51422 talking to server port 443), an SSH client (port 22), and an email client (port 25/143) without mixing up data streams.</p>
+                                <p><strong>ICANN / IANA Port Number Ranges:</strong></p>
+                                <ol>
+                                    <li><strong>Well-Known Ports (0 – 1023):</strong> Strictly assigned and controlled by ICANN for universal server protocols (e.g., FTP 20/21, SSH 22, TELNET 23, SMTP 25, DNS 53, HTTP 80, POP3 110, HTTPS 443).</li>
+                                    <li><strong>Registered Ports (1024 – 49151):</strong> Not rigidly controlled by ICANN but registered to prevent duplication across commercial/user applications (e.g., MySQL 3306, HTTP-Alt 8080).</li>
+                                    <li><strong>Dynamic / Private / Ephemeral Ports (49152 – 65535):</strong> Neither controlled nor registered; dynamically allocated by the operating system as temporary client port numbers for short-lived outgoing sessions.</li>
+                                </ol>
+                                <p>Standardized port ranges enable reliable multiplexing and demultiplexing of concurrent process-to-process sessions on every Internet host.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q8. Explain error control in TCP using acknowledgements.</strong>
+                            <div class="answer">
+                                <p><strong>TCP Error Control</strong> guarantees a reliable, ordered, gap-free byte stream over an unreliable IP network by combining three mechanisms: <strong>Checksum</strong> (detecting corrupted segments), <strong>Acknowledgments (ACKs)</strong> (confirming received bytes), and <strong>Retransmission</strong> (recovering lost segments).</p>
+                                <p>Suppose a sender transmits segments covering bytes 1–100, 101–200, and 201–300, and the second segment is lost. The receiver returns <code>ACK 101</code> for the first segment and repeats duplicate <code>ACK 101</code> upon receiving bytes 201–300; after three duplicate ACKs (or an RTO timeout), the sender retransmits bytes 101–200.</p>
+                                <ul>
+                                    <li><strong>Cumulative Acknowledgments:</strong> Every TCP ACK carries the next expected byte number, cumulatively acknowledging all preceding bytes. Delayed ACKs (up to 500 ms or every 2 segments) reduce ACK traffic.</li>
+                                    <li><strong>Retransmission After RTO Timeout:</strong> TCP maintains a dynamically calculated Retransmission Time-Out (RTO) timer based on smoothed RTT ($RTT_S$) and variance ($RTT_D$). If no ACK arrives before RTO expires, the earliest unacknowledged segment is retransmitted.</li>
+                                    <li><strong>Fast Retransmission (3 Duplicate ACKs):</strong> When an out-of-order segment arrives, the receiver buffers it and immediately emits a duplicate ACK for the missing byte. Receipt of <strong>three duplicate ACKs</strong> triggers immediate retransmission of the lost segment without waiting for RTO expiry.</li>
+                                    <li><strong>Selective Acknowledgments (SACK Option):</strong> Allows receivers to report non-contiguous blocks of received bytes so the sender retransmits only truly missing gaps.</li>
+                                </ul>
+                                <p>Combining cumulative/selective ACKs with adaptive RTO timers and fast retransmission ensures full reliability even over lossy networks.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q9. List the services and applications of TCP.</strong>
+                            <div class="answer">
+                                <p><strong>Transmission Control Protocol (TCP)</strong> is a heavyweight, connection-oriented, reliable transport-layer protocol engineered to give application processes the illusion of an error-free, continuous bidirectional pipe of bytes.</p>
+                                <p>Web browsing (HTTP/HTTPS), secure remote terminal access (SSH), file transfers (FTP), and email transmission (SMTP/IMAP) all rely on TCP as their underlying transport.</p>
+                                <ul>
+                                    <li><strong>Core Services Provided by TCP:</strong>
+                                        <ol>
+                                            <li><strong>Process-to-Process Communication:</strong> Uses 16-bit port numbers to identify source and destination processes.</li>
+                                            <li><strong>Stream Delivery Service:</strong> Sends and receives data as an unstructured stream of bytes buffered into segments.</li>
+                                            <li><strong>Full-Duplex Communication:</strong> Allows simultaneous two-way data flow with piggybacked acknowledgments.</li>
+                                            <li><strong>Multiplexing and Demultiplexing:</strong> Supports multiple concurrent application connections over a single IP host.</li>
+                                            <li><strong>Connection-Oriented Service:</strong> Enforces 3-way handshake setup and graceful teardown.</li>
+                                            <li><strong>Reliable Delivery, Flow Control &amp; Congestion Control:</strong> Guarantees ordered, uncorrupted data using sequence numbers, ACKs, `rwnd`, and `cwnd`.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Major Applications:</strong> World Wide Web (HTTP/HTTPS), File Transfer (FTP), Electronic Mail (SMTP, POP3, IMAP), Remote Login (SSH, TELNET), and Database/API transactions.</li>
+                                </ul>
+                                <p>TCP's rich suite of reliability and traffic-management services makes it the default transport choice whenever data integrity outweighs raw minimum latency.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q10. Explain TCP FSM for Reno TCP.</strong>
+                            <div class="answer">
+                                <p>The <strong>TCP Finite State Machine (FSM)</strong> models connection lifecycle transitions (connection setup, data transfer, termination), while the <strong>Reno TCP Congestion-Control FSM</strong> specifically governs transitions among three congestion states—<strong>Slow Start</strong>, <strong>Congestion Avoidance</strong>, and <strong>Fast Recovery</strong>—in response to new ACKs, duplicate ACKs, and timeouts.</p>
+                                <p>Unlike earlier Tahoe TCP (which always collapsed `cwnd` to 1 MSS on any loss), Reno TCP enters Fast Recovery upon receiving 3 duplicate ACKs so throughput halves gently instead of stalling completely.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tcp_state_diagram.png" onerror="this.src='https://placehold.co/560x320/ffffff/1e293b?text=TCP+Finite+State+Machine+Diagram'" alt="TCP Finite State Machine (FSM) Diagram" style="max-width: 100%; max-height: 360px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Slow Start State:</strong> Initial state ($\text{cwnd} = 1\text{ MSS}$, $\text{dupACK} = 0$). Each new ACK sets $\text{cwnd} = \text{cwnd} + 1$. Transitions to <em>Congestion Avoidance</em> when $\text{cwnd} \ge \text{ssthresh}$; transitions to <em>Fast Recovery</em> on 3 duplicate ACKs ($\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = \text{ssthresh} + 3$, retransmit missing segment); stays in Slow Start on timeout ($\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = 1$).</li>
+                                    <li><strong>Congestion Avoidance State:</strong> Each new ACK increases $\text{cwnd} = \text{cwnd} + 1/\text{cwnd}$ (linear growth). On timeout, sets $\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = 1$, and returns to <em>Slow Start</em>. On 3 duplicate ACKs, retransmits missing segment, sets $\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = \text{ssthresh} + 3$, and enters <em>Fast Recovery</em>.</li>
+                                    <li><strong>Fast Recovery State:</strong> Each additional duplicate ACK inflates $\text{cwnd} = \text{cwnd} + 1$ (keeping pipe flowing). When a fresh ACK arrives acknowledging new data, deflates $\text{cwnd} = \text{ssthresh}$ and transitions to <em>Congestion Avoidance</em>. If a timeout occurs here, resets $\text{ssthresh} = \text{cwnd}/2$, $\text{cwnd} = 1$, and drops back to <em>Slow Start</em>.</li>
+                                </ol>
+                                <p>Reno TCP's three-state congestion FSM significantly improves throughput on links experiencing isolated packet losses.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q11. Explain Transport-Layer services for process-to-process communication.</strong>
+                            <div class="answer">
+                                <p>While the Network Layer delivers packets from host to host, the <strong>Transport Layer</strong> provides logical <strong>process-to-process communication</strong> between specific running application programs on remote hosts.</p>
+                                <p>For example, on a single server hosting both an HTTP daemon and an SMTP mail daemon, the transport layer inspects destination port numbers to route web requests strictly to the web process and emails strictly to the mail process.</p>
+                                <ol>
+                                    <li><strong>Addressing (Port Numbers):</strong> Identifies local and remote processes via 16-bit port numbers paired with IP addresses (socket addresses).</li>
+                                    <li><strong>Encapsulation &amp; Decapsulation:</strong> Wraps application messages into transport-layer packets (segments/datagrams) at the sender and strips headers at the receiver.</li>
+                                    <li><strong>Multiplexing &amp; Demultiplexing:</strong> Many-to-one multiplexing combines messages from multiple local processes into outgoing network packets; one-to-many demultiplexing delivers incoming segments to the correct destination process socket.</li>
+                                    <li><strong>Flow Control:</strong> Uses sliding windows and buffers (pushing vs. pulling) to ensure a fast sending process never overflows a slower receiving process.</li>
+                                    <li><strong>Error Control &amp; Congestion Control:</strong> Detects/recovers corrupted, lost, out-of-order, and duplicate packets via checksums, sequence numbers, ACKs, and timers, while throttling sending rates during network congestion.</li>
+                                </ol>
+                                <p>These transport-layer services shield application developers from the complexities of underlying physical and IP networks.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
 
-        <div class="frequency-group">
-            <h4>Appeared Once</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q7.</strong>
-                    Explain the services offered by the Network Layer.
-                </li>
-                <li>
-                    <strong>Q8.</strong>
-                    Explain Network Address Translation (NAT) with a neat diagram.
-                </li>
-                <li>
-                    <strong>Q9.</strong>
-                    Explain MOSPF with an example and suitable diagram.
-                </li>
-                <li>
-                    <strong>Q10.</strong>
-                    Develop an algorithm for Link State Routing and explain it.
-                </li>
-                <li>
-                    <strong>Q11.</strong>
-                    Explain RIP algorithm.
-                </li>
-                <li>
-                    <strong>Q12.</strong>
-                    Solve subnetting/address-allocation problems involving a given ISP address block.
-                </li>
-                <li>
-                    <strong>Q13.</strong>
-                    Explain Bellman-Ford algorithm.
-                </li>
-                <li>
-                    <strong>Q14.</strong>
-                    Explain DHCP and its importance.
-                </li>
-            </ul>
-        </div>
-    </div>
+            <!-- MODULE 5 -->
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
+                    MODULE 5
+                </h3>
 
+                <div class="frequency-group">
+                    <h4>Repeated 4 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q1. Explain HTTP, including message formats, connection types, and persistent and non-persistent connections.</strong>
+                            <div class="answer">
+                                <p><strong>HyperText Transfer Protocol (HTTP)</strong> is a stateless, client-server application-layer protocol running over TCP (port 80; HTTPS port 443) that defines how web browsers request web documents and how web servers return them.</p>
+                                <p>When a browser loads a news page containing one HTML file and 10 JPEG images, HTTP issues <code>GET</code> requests for each resource and receives <code>200 OK</code> responses carrying the HTML and image payloads.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/HTTP_persistent_connection.svg" onerror="this.src='https://placehold.co/540x280/ffffff/1e293b?text=HTTP+Non+Persistent+vs+Persistent+Connections'" alt="HTTP Non-Persistent vs Persistent Connection Diagram" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ul>
+                                    <li><strong>HTTP Message Formats:</strong>
+                                        <ol>
+                                            <li><em>Request Message:</em> Consists of a <strong>Request Line</strong> (<code>Method URL Version</code>, e.g., <code>GET /index.html HTTP/1.1</code>), zero or more <strong>Header Lines</strong> (<code>Host</code>, <code>User-Agent</code>, <code>Accept</code>), a mandatory <strong>Blank Line</strong> (CRLF), and an optional <strong>Message Body</strong> (used in <code>POST</code>/<code>PUT</code>). Common methods include <code>GET</code>, <code>HEAD</code>, <code>POST</code>, <code>PUT</code>, and <code>DELETE</code>.</li>
+                                            <li><em>Response Message:</em> Consists of a <strong>Status Line</strong> (<code>Version Status-Code Phrase</code>, e.g., <code>HTTP/1.1 200 OK</code>, <code>404 Not Found</code>), <strong>Header Lines</strong> (<code>Date</code>, <code>Content-Type</code>, <code>Content-Length</code>), a <strong>Blank Line</strong>, and the requested <strong>Message Body</strong>.</li>
+                                        </ol>
+                                    </li>
+                                    <li><strong>Non-Persistent Connections (HTTP/1.0):</strong> Opens a separate TCP connection for every single object (HTML + each image), closing it immediately after the response. Fetching $N$ objects requires $N$ TCP 3-way handshakes ($2\text{ RTT}$ per object) and heavy server buffer overhead.</li>
+                                    <li><strong>Persistent Connections (Default in HTTP/1.1):</strong> Keeps the underlying TCP connection open after sending a response so multiple sequential or <em>pipelined</em> requests and responses reuse the same connection, cutting latency and CPU overhead dramatically.</li>
+                                </ul>
+                                <p>HTTP's clean ASCII message syntax and persistent connections form the high-speed foundation of the modern World Wide Web.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-    <!-- MODULE 4 -->
-    <div class="module-group">
-        <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
-            MODULE 4
-        </h3>
+                <div class="frequency-group">
+                    <h4>Repeated 3 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q2. Explain DNS and its resolution mechanisms, including Recursive and Iterative Resolution.</strong>
+                            <div class="answer">
+                                <p>The <strong>Domain Name System (DNS)</strong> is a hierarchical, distributed directory service (running primarily over UDP port 53) that translates human-readable domain names (e.g., <code>www.vtu.ac.in</code>) into numeric IP addresses so applications can locate remote hosts.</p>
+                                <p>Organized as an inverted tree rooted at the <strong>Root</strong> servers, branching into Top-Level Domains (Generic like <code>.com/.edu</code>, Country like <code>.in</code>, Inverse <code>in-addr.arpa</code>) and authoritative organizational zones, DNS resolves names using two mechanisms.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Query_DNS_ricorsiva.png" onerror="this.src='https://placehold.co/300x220/ffffff/1e293b?text=Recursive+DNS+Resolution'" alt="Recursive DNS Query Resolution" style="max-width: 48%; max-height: 240px; height: auto; border-radius: 6px; background: #fff; padding: 6px;" />
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Query_DNS_iterativa.png" onerror="this.src='https://placehold.co/300x220/ffffff/1e293b?text=Iterative+DNS+Resolution'" alt="Iterative DNS Query Resolution" style="max-width: 48%; max-height: 240px; height: auto; border-radius: 6px; background: #fff; padding: 6px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Recursive Resolution:</strong> The client (stub resolver) sends a query to its local DNS server and expects the final IP answer back. If the local server lacks the record, it acts on the client's behalf, forwarding the request up to the Root server, which forwards to the TLD server, which forwards to the Authoritative server; the final answer then propagates backward down the chain to the client. (Places heavy load on root servers.)</li>
+                                    <li><strong>Iterative Resolution:</strong> If a queried DNS server does not hold the exact answer, it does <em>not</em> query other servers itself; instead, it returns a referral containing the IP address of the next best server to ask. Typically, the client makes a recursive query to its local ISP resolver, and the local resolver performs iterative queries to the Root &rarr; TLD &rarr; Authoritative servers, caching the final result (with a TTL) to accelerate future lookups.</li>
+                                </ol>
+                                <p>DNS's hierarchical distribution, caching, and hybrid recursive-iterative resolution deliver millisecond global name translation without a single bottleneck.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q3. Explain SSH and its applications/components with a neat diagram.</strong>
+                            <div class="answer">
+                                <p><strong>Secure Shell (SSH)</strong> is a cryptographic client-server application protocol (TCP port 22) engineered to replace insecure plaintext TELNET by providing encrypted remote login, secure file transfer, and port forwarding over untrusted networks.</p>
+                                <p>For example, a cloud administrator uses an SSH client to log into a remote Linux server, authenticate using RSA public keys, and securely execute administrative commands or copy files via SFTP inside an encrypted tunnel.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="175" viewBox="0 0 560 175" xmlns="http://www.w3.org/2000/svg" style="max-width: 560px; background: #fff; border-radius: 6px; padding: 6px;">
+                                        <rect x="30" y="12" width="500" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+                                        <text x="280" y="32" fill="#14532d" font-size="12" font-weight="bold" text-anchor="middle">SSH Applications: Remote Login | SFTP (File Transfer) | Port Forwarding (Tunneling)</text>
+                                        <rect x="30" y="52" width="500" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+                                        <text x="280" y="71" fill="#92400e" font-size="11" font-weight="bold" text-anchor="middle">SSH-CONN (Connection Protocol: Logical Channels &amp; Multiplexing)</text>
+                                        <rect x="30" y="90" width="500" height="30" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+                                        <text x="280" y="109" fill="#0c4a6e" font-size="11" font-weight="bold" text-anchor="middle">SSH-AUTH (Authentication Protocol: Password / Public-Key Auth)</text>
+                                        <rect x="30" y="128" width="500" height="34" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+                                        <text x="280" y="149" fill="#4c1d95" font-size="11" font-weight="bold" text-anchor="middle">SSH-TRANS (Transport Layer: Encryption, Integrity, Compression over TCP Port 22)</text>
+                                    </svg>
+                                </div>
+                                <p><strong>Three Core Components of SSH-2:</strong></p>
+                                <ol>
+                                    <li><strong>SSH-TRANS (SSH Transport Layer Protocol):</strong> Runs over TCP to establish a secure channel providing server authentication, symmetric encryption (confidentiality), cryptographic MACs (data integrity), and optional compression.</li>
+                                    <li><strong>SSH-AUTH (SSH Authentication Protocol):</strong> Runs over SSH-TRANS to authenticate the client to the server using passwords, public-key signatures, or host-based credentials.</li>
+                                    <li><strong>SSH-CONN (SSH Connection Protocol):</strong> Multiplexes the single encrypted tunnel into multiple independent logical channels for simultaneous interactive shells, file transfers, and port-forwarded streams.</li>
+                                </ol>
+                                <p><strong>Key Applications:</strong> Remote command-line login, secure file transfer (SFTP/SCP), and <strong>Port Forwarding (SSH Tunneling)</strong> to protect legacy plaintext protocols (like FTP or POP3) inside an encrypted SSH channel.</p>
+                                <p>SSH's layered architecture ensures end-to-end confidentiality and authentication for modern system administration and DevOps workflows.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 4 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q1.</strong>
-                    Explain TCP connection establishment using the three-way handshake with a neat diagram/sketch.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Repeated 2 Times</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q4. Explain FTP and its two connections / basic model of FTP.</strong>
+                            <div class="answer">
+                                <p><strong>File Transfer Protocol (FTP)</strong> is a standard client-server application protocol for transferring files between hosts across heterogeneous operating systems, uniquely distinguished by maintaining <strong>two separate simultaneous TCP connections</strong>: a <strong>Control Connection</strong> and a <strong>Data Connection</strong>.</p>
+                                <p>When a web developer uploads HTML assets to a hosting server using FileZilla, login credentials and commands like <code>LIST</code> or <code>STOR</code> travel over the Control Connection (port 21), while the actual file bytes stream over a freshly opened Data Connection (port 20).</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/FTP_mode_actif.png" onerror="this.src='https://placehold.co/500x240/ffffff/1e293b?text=FTP+Control+and+Data+Connections'" alt="FTP Active Mode Control and Data Connections Diagram" style="max-width: 100%; max-height: 240px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ul>
+                                    <li><strong>Basic FTP Model:</strong> The client consists of three components—<em>User Interface</em>, <em>Client Control Process</em>, and <em>Client Data Transfer Process</em>. The server consists of two components—<em>Server Control Process</em> and <em>Server Data Transfer Process</em>.</li>
+                                    <li><strong>Control Connection (Well-Known Port 21):</strong> Initiated by the client and kept open for the <em>entire duration</em> of the FTP session. Carries NVT ASCII commands (<code>USER</code>, <code>PASS</code>, <code>RETR</code>, <code>STOR</code>, <code>QUIT</code>) and 3-digit status responses out-of-band.</li>
+                                    <li><strong>Data Connection (Well-Known Port 20 in Active Mode):</strong> Opened on demand for each individual file transfer or directory listing and closed immediately upon completion. Supports diverse file types (ASCII, EBCDIC, Image/Binary), data structures (file, record, page), and transmission modes (stream, block, compressed).</li>
+                                </ul>
+                                <p>Separating control commands from bulk data transfer allows users to abort transfers cleanly and handle differing host file representations seamlessly.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q5. Explain electronic mail / email architecture and mail-transfer protocols.</strong>
+                            <div class="answer">
+                                <p><strong>Electronic Mail (Email)</strong> is an asynchronous store-and-forward messaging architecture built around three core software components—<strong>User Agents (UA)</strong>, <strong>Message Transfer Agents (MTA)</strong>, and <strong>Message Access Agents (MAA)</strong>—operating via <strong>SMTP</strong> (push) and <strong>POP3/IMAP4</strong> (pull).</p>
+                                <p>When Alice sends an email from Gmail to Bob at a university domain, Alice's UA hands the message to Gmail's MTA, which pushes it via SMTP to the university's MTA mailbox, and Bob later pulls it using IMAP4 or POP3.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Email-flow-with-an-intermediate-relay.svg" onerror="this.src='https://placehold.co/580x260/ffffff/1e293b?text=Email+Architecture+UA+MTA+SMTP+Flow'" alt="Email Architecture and SMTP Transfer Model" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ul>
+                                    <li><strong>Architecture Components:</strong> (1) <strong>User Agent (UA):</strong> Client interface (e.g., Outlook, Thunderbird, Webmail) for composing, reading, replying, and forwarding mail. (2) <strong>Message Transfer Agent (MTA):</strong> Mail server daemons running <strong>SMTP</strong> (TCP port 25) to push mail from sender's server to recipient's server across queues and spools. (3) <strong>Message Access Agent (MAA):</strong> Pulls stored mail from the recipient's mailbox to the recipient's UA via <strong>POP3</strong> or <strong>IMAP4</strong>.</li>
+                                    <li><strong>Three Phases of SMTP Transfer:</strong>
+                                        <ol>
+                                            <li><em>Connection Establishment:</em> TCP port 25 handshake, server <code>220</code> greeting, client <code>HELO/EHLO</code>.</li>
+                                            <li><em>Mail Transfer:</em> Client sends <code>MAIL FROM</code>, <code>RCPT TO</code>, and <code>DATA</code> followed by headers/body terminated by a single period (<code>.</code>) on a line.</li>
+                                            <li><em>Connection Termination:</em> Client issues <code>QUIT</code>; server replies <code>221</code> and closes TCP.</li>
+                                        </ol>
+                                    </li>
+                                </ul>
+                                <p>Decoupling push-based SMTP delivery from pull-based POP3/IMAP4 retrieval ensures reliable email delivery even when recipients are offline.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 3 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q2.</strong>
-                    Explain the working of the Go-Back-N protocol with an example.
-                </li>
-            </ul>
-        </div>
+                <div class="frequency-group">
+                    <h4>Appeared Once</h4>
+                    <ul class="question-list">
+                        <li>
+                            <strong>Q6. Discuss application-layer paradigms with a neat diagram.</strong>
+                            <div class="answer">
+                                <p><strong>Application-layer paradigms</strong> define the architectural relationship between communicating end-system processes across the Internet; Forouzan highlights two fundamental models—the traditional <strong>Client-Server paradigm</strong> and the <strong>Peer-to-Peer (P2P) paradigm</strong> (plus hybrid combinations).</p>
+                                <p>Web browsing (HTTP) and email (SMTP) exemplify the Client-Server paradigm, whereas BitTorrent file sharing and decentralized VoIP networks exemplify the Peer-to-Peer paradigm.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Client-server_Vs_peer-to-peer_-_en.png" onerror="this.src='https://placehold.co/520x300/ffffff/1e293b?text=Client+Server+vs+Peer+to+Peer+Paradigms'" alt="Client-Server vs Peer-to-Peer Application Layer Paradigms" style="max-width: 100%; max-height: 310px; height: auto; border-radius: 6px; background: #fff; padding: 8px;" />
+                                </div>
+                                <ol>
+                                    <li><strong>Traditional Client-Server Paradigm:</strong> An always-on, dedicated <em>server</em> process with a fixed, well-known IP address and port waits passively to provide services, while transient <em>client</em> processes actively initiate requests. Easy to administer and secure, but concentrates traffic and infrastructure cost at central servers.</li>
+                                    <li><strong>Peer-to-Peer (P2P) Paradigm:</strong> Eliminates the need for dedicated central servers. Every participating host (<em>peer</em>) acts symmetrically as both service provider and consumer, communicating directly with intermittent peers. Highly scalable and low-cost, though harder to secure and manage due to churn.</li>
+                                    <li><strong>Hybrid / Mixed Paradigm:</strong> Uses a central client-server directory for peer discovery and authentication while transferring heavy media/file payloads directly peer-to-peer.</li>
+                                </ol>
+                                <p>Selecting the right paradigm balances administrative control and security against horizontal scalability and server cost.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q7. Explain the use of sockets in process-to-process communication.</strong>
+                            <div class="answer">
+                                <p>A <strong>socket</strong> is a software interface abstraction (endpoint data structure) provided by the operating system that acts as the doorway between an application-layer process and the underlying Transport Layer (TCP or UDP), uniquely identified by a <strong>socket address</strong> (IP address + Port number).</p>
+                                <p>When a Python chat client connects to a chat server, both processes create sockets bound to IP/port pairs and exchange messages by simply reading from and writing to their socket descriptors just like standard files.</p>
+                                <ul>
+                                    <li><strong>Sockets with UDP (Connectionless):</strong> Both server and client create a datagram socket (<code>socket()</code>), the server attaches a well-known port (<code>bind()</code>), and messages are sent/received directly with explicit remote socket addresses using <code>sendto()</code> and <code>recvfrom()</code> before calling <code>close()</code>.</li>
+                                    <li><strong>Sockets with TCP (Connection-Oriented):</strong> The server creates a <em>listen socket</em> (<code>socket()</code> &rarr; <code>bind()</code> &rarr; <code>listen()</code>) and blocks on <code>accept()</code>. The client invokes <code>connect()</code> (triggering the 3-way handshake); <code>accept()</code> spawns a dedicated <em>connected socket</em> for byte-stream exchange via <code>send()/recv()</code> (or <code>read()/write()</code>), ending with <code>close()</code>.</li>
+                                </ul>
+                                <p>The socket API decouples application logic from low-level packet mechanics, providing a universal programming interface across operating systems.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q8. Explain POP and IMAP protocols.</strong>
+                            <div class="answer">
+                                <p><strong>POP3 (Post Office Protocol version 3)</strong> and <strong>IMAP4 (Internet Mail Access Protocol version 4)</strong> are Message Access Agent (MAA) pull protocols used by email clients to retrieve messages from a remote mail server mailbox.</p>
+                                <p>A user checking email exclusively from one home desktop may use POP3 to download and store messages locally, whereas a user accessing work email simultaneously across a phone, tablet, and laptop relies on IMAP4 to keep folders synchronized on the server.</p>
+                                <ul>
+                                    <li><strong>POP3 (TCP Port 110):</strong> Simple and lightweight. Operates in two modes: <em>Delete Mode</em> (mail is deleted from the server immediately after download—standard for permanent single-device users) and <em>Keep Mode</em> (mail remains on server after retrieval). Lacks server-side folder organization, partial header preview, or server-side search.</li>
+                                    <li><strong>IMAP4 (TCP Port 143):</strong> Feature-rich and powerful. Keeps mail permanently organized on the server across multiple hierarchical mailboxes/folders, allows clients to preview headers or search email contents before downloading large attachments, supports partial downloading (e.g., text without heavy video), and synchronizes read/flagged states across multiple devices.</li>
+                                </ul>
+                                <p>While POP3 minimizes server storage and complexity, IMAP4 is the preferred modern standard for multi-device, cloud-synchronized email access.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q9. Explain MIME and its header.</strong>
+                            <div class="answer">
+                                <p><strong>Multipurpose Internet Mail Extensions (MIME)</strong> is a supplementary set of software functions that extends basic 7-bit NVT ASCII SMTP to carry rich non-ASCII multimedia content—including images, audio, video, PDFs, executables, and non-English scripts—by encoding them into 7-bit ASCII at the sender and decoding them back at the receiver.</p>
+                                <p>For example, attaching a 2 MB JPEG photo to an email causes MIME to convert the binary bytes into printable Base64 characters and tag the message with <code>Content-Type: image/jpeg</code> so the recipient's email client renders the photo automatically.</p>
+                                <p><strong>Five Standard MIME Headers:</strong></p>
+                                <ol>
+                                    <li><strong><code>MIME-Version</code>:</strong> Specifies the MIME standard version used (currently <code>1.1</code>).</li>
+                                    <li><strong><code>Content-Type</code>:</strong> Declares the media type and subtype of the body (e.g., <code>text/html</code>, <code>image/png</code>, <code>audio/mpeg</code>, <code>video/mp4</code>, <code>application/pdf</code>, or <code>multipart/mixed</code> for emails with attachments).</li>
+                                    <li><strong><code>Content-Transfer-Encoding</code>:</strong> Identifies the encoding scheme used to turn data into 7-bit ASCII—<code>7bit</code>, <code>8bit</code>, <code>binary</code>, <code>Base64</code> (converts 24 binary bits into four 6-bit printable characters), or <code>Quoted-Printable</code> (for mostly ASCII text with occasional non-ASCII bytes).</li>
+                                    <li><strong><code>Content-Id</code>:</strong> Uniquely identifies a specific embedded body part in a multi-part message.</li>
+                                    <li><strong><code>Content-Description</code>:</strong> Optional human-readable text describing the content (e.g., "Project Report PDF").</li>
+                                </ol>
+                                <p>MIME seamlessly transformed plain-text SMTP into a universal multimedia messaging infrastructure without modifying legacy mail servers.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q10. Differentiate between client-server and peer-to-peer paradigms.</strong>
+                            <div class="answer">
+                                <p>The <strong>Client-Server</strong> and <strong>Peer-to-Peer (P2P)</strong> paradigms represent two opposite organizational architectures for distributing computing roles and network traffic among application-layer hosts.</p>
+                                <p>Comparing Netflix/Web servers (Client-Server) against BitTorrent swarms (P2P) illustrates how server centralization trades off against organic horizontal scalability.</p>
+                                <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse; margin: 12px 0;">
+                                    <thead>
+                                        <tr><th>Feature</th><th>Client-Server Paradigm</th><th>Peer-to-Peer (P2P) Paradigm</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td><strong>Role of Hosts</strong></td><td>Asymmetric: dedicated Server provides service; Client requests</td><td>Symmetric: every Peer acts as both client and server</td></tr>
+                                        <tr><td><strong>Availability &amp; IP</strong></td><td>Server must be always-on with a permanent static IP</td><td>Peers join and leave intermittently with dynamic IPs</td></tr>
+                                        <tr><td><strong>Scalability</strong></td><td>Limited by server CPU/bandwidth; requires costly data centers</td><td>Self-scaling: each new peer adds both demand and upload capacity</td></tr>
+                                        <tr><td><strong>Infrastructure Cost</strong></td><td>High centralized hardware, power, and maintenance cost</td><td>Low cost; leverages existing end-user hardware</td></tr>
+                                        <tr><td><strong>Security &amp; Control</strong></td><td>Easier to enforce centralized authentication and access control</td><td>Harder to secure, audit, and prevent malicious peers</td></tr>
+                                        <tr><td><strong>Examples</strong></td><td>HTTP/Web, DNS, SMTP, FTP, SSH</td><td>BitTorrent, decentralized VoIP, blockchain networks</td></tr>
+                                    </tbody>
+                                </table>
+                                <p>Client-server excels where central authority and reliability are critical, whereas P2P excels in cost-effective, massively scalable content distribution.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q11. Explain Web Documents and HTTP.</strong>
+                            <div class="answer">
+                                <p><strong>Web documents</strong> on the World Wide Web are classified into three categories—<strong>Static, Dynamic, and Active</strong>—based on when and where their content is generated, and are delivered between servers and browsers using the stateless <strong>HTTP</strong> protocol.</p>
+                                <p>A fixed university syllabus HTML page is a <em>static</em> document, an exam result page generated on demand from a database is a <em>dynamic</em> document, and an interactive JavaScript graphing calculator running inside the browser is an <em>active</em> document.</p>
+                                <ol>
+                                    <li><strong>Static Documents:</strong> Fixed-content files created and stored in advance on the web server (HTML, CSS, images). Every client receives the exact same copy.</li>
+                                    <li><strong>Dynamic Documents:</strong> Created on the fly by a server-side program (CGI, PHP, JSP, ASP, Node.js) whenever a browser request arrives, typically querying a backend database and returning freshly generated HTML.</li>
+                                    <li><strong>Active Documents:</strong> Programs or scripts (JavaScript, WebAssembly, Java Applets) downloaded from the server and executed locally on the client browser to provide instant animation, validation, and interactivity without constant server round trips.</li>
+                                </ol>
+                                <p><strong>Role of HTTP:</strong> HTTP acts as the universal transport-independent request-response vehicle (over TCP port 80/443) carrying URLs, MIME types, cookies (to maintain user sessions atop stateless requests), and caching headers to deliver all three document types efficiently.</p>
+                                <p>Combining static, dynamic, and active documents with HTTP turned the Web from a static hypertext archive into a full interactive application platform.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Q12. Explain Iterative Communication Using TCP.</strong>
+                            <div class="answer">
+                                <p><strong>Iterative communication using TCP</strong> is a server-programming model in which a single-threaded TCP server processes <strong>one client connection completely from start to finish</strong> before accepting the next waiting client from its operating-system connection queue.</p>
+                                <p>A lightweight daytime or echo server that receives a brief timestamp request, replies in under a millisecond, and closes the connection immediately is typically implemented as an iterative TCP server.</p>
+                                <ol>
+                                    <li><strong>Server Setup:</strong> Calls <code>socket()</code> to create a passive listening socket, <code>bind()</code> to attach its well-known IP/port, and <code>listen()</code> to initialize a queue of pending client handshakes.</li>
+                                    <li><strong>Iterative Service Loop:</strong>
+                                        <ul>
+                                            <li>Server calls <code>accept()</code>, blocking until a client completes the TCP 3-way handshake, returning a new dedicated connected socket for that client.</li>
+                                            <li>Server exchanges data exclusively with this client using <code>recv()</code>/<code>send()</code> until the client finishes and closes the connection.</li>
+                                            <li>Server closes the connected socket and loops back to <code>accept()</code> the next queued client.</li>
+                                        </ul>
+                                    </li>
+                                    <li><strong>Trade-offs vs. Concurrent Servers:</strong> Iterative TCP servers are simple and consume minimal memory, making them ideal for short transactions; however, if one client holds the connection open for a long file download, all other clients wait blocked in the queue—a limitation solved by <em>concurrent servers</em> (spawning a separate child process or thread per client).</li>
+                                </ol>
+                                <p>Iterative TCP communication provides a clean, low-overhead baseline for brief request-response services while illustrating why high-traffic servers adopt concurrency.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
 
-        <div class="frequency-group">
-            <h4>Repeated 2 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q3.</strong>
-                    Explain the TCP segment format with a neat diagram and describe its fields.
-                </li>
-                <li>
-                    <strong>Q4.</strong>
-                    Explain connectionless and connection-oriented services in the Transport Layer.
-                </li>
-                <li>
-                    <strong>Q5.</strong>
-                    Explain TCP congestion-control algorithms.
-                </li>
-                <li>
-                    <strong>Q6.</strong>
-                    Explain Stop-and-Wait and Selective Repeat protocol working.
-                </li>
-            </ul>
-        </div>
-
-        <div class="frequency-group">
-            <h4>Appeared Once</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q7.</strong>
-                    Explain the concept of port numbers and mention ICANN ranges.
-                </li>
-                <li>
-                    <strong>Q8.</strong>
-                    Explain error control in TCP using acknowledgements.
-                </li>
-                <li>
-                    <strong>Q9.</strong>
-                    List the services and applications of TCP.
-                </li>
-                <li>
-                    <strong>Q10.</strong>
-                    Explain TCP FSM for Reno TCP.
-                </li>
-                <li>
-                    <strong>Q11.</strong>
-                    Explain Transport-Layer services for process-to-process communication.
-                </li>
-            </ul>
-        </div>
-    </div>
-
-
-    <!-- MODULE 5 -->
-    <div class="module-group">
-        <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px;">
-            MODULE 5
-        </h3>
-
-        <div class="frequency-group">
-            <h4>Repeated 4 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q1.</strong>
-                    Explain HTTP, including message formats, connection types, and persistent and non-persistent connections.
-                </li>
-            </ul>
-        </div>
-
-        <div class="frequency-group">
-            <h4>Repeated 3 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q2.</strong>
-                    Explain DNS and its resolution mechanisms, including Recursive and Iterative Resolution.
-                </li>
-                <li>
-                    <strong>Q3.</strong>
-                    Explain SSH and its applications/components with a neat diagram.
-                </li>
-            </ul>
-        </div>
-
-        <div class="frequency-group">
-            <h4>Repeated 2 Times</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q4.</strong>
-                    Explain FTP and its two connections / basic model of FTP.
-                </li>
-                <li>
-                    <strong>Q5.</strong>
-                    Explain electronic mail / email architecture and mail-transfer protocols.
-                </li>
-            </ul>
-        </div>
-
-        <div class="frequency-group">
-            <h4>Appeared Once</h4>
-            <ul class="question-list">
-                <li>
-                    <strong>Q6.</strong>
-                    Discuss application-layer paradigms with a neat diagram.
-                </li>
-                <li>
-                    <strong>Q7.</strong>
-                    Explain the use of sockets in process-to-process communication.
-                </li>
-                <li>
-                    <strong>Q8.</strong>
-                    Explain POP and IMAP protocols.
-                </li>
-                <li>
-                    <strong>Q9.</strong>
-                    Explain MIME and its header.
-                </li>
-                <li>
-                    <strong>Q10.</strong>
-                    Differentiate between client-server and peer-to-peer paradigms.
-                </li>
-                <li>
-                    <strong>Q11.</strong>
-                    Explain Web Documents and HTTP.
-                </li>
-                <li>
-                    <strong>Q12.</strong>
-                    Explain Iterative Communication Using TCP.
-                </li>
-            </ul>
-        </div>
-    </div>
-
-</section>
-
-
-
-
-
-
+        </section>
 
         <section class="pdf-section">
             <h2>Previous Year Question Papers</h2>
             <div class="pdf-container">
-               
-    <iframe
-    src="https://drive.google.com/file/d/1QdLq2FeJqm0HuFdLeJqaRTDafFKv7_if/preview"
-    width="100%"
-    height="800"
-    allow="autoplay">
-</iframe>
-</div>
-             
+                <iframe
+                    src="https://drive.google.com/file/d/1QdLq2FeJqm0HuFdLeJqaRTDafFKv7_if/preview"
+                    width="100%"
+                    height="800"
+                    allow="autoplay">
+                </iframe>
+            </div>
         </section>
     </main>
-
-
-
 
     <footer>
         <p>Mindset and <strong>Hardwork</strong> is important</p>
