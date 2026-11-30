@@ -38,7 +38,12 @@
                 } else {
                     group.classList.add("freq-" + count);
                 }
-            } else if (text.indexOf("once") !== -1 || text.indexOf("appeared") !== -1) {
+            } else if (
+                text.indexOf("once") !== -1 ||
+                text.indexOf("appeared") !== -1 ||
+                text.indexOf("one-time") !== -1 ||
+                text.indexOf("one time") !== -1
+            ) {
                 group.classList.add("freq-1");
             }
         });

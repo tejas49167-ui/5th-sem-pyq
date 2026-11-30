@@ -278,18 +278,61 @@ h2 span {
 }
 
 .question-list > li {
+    padding: 14px 16px;
     margin-bottom: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+.question-list > li:last-child {
+    margin-bottom: 0;
+}
+
+.question-list > li > strong {
+    color: var(--brand);
+    margin-right: 4px;
+}
+
+/* Inline MCQ answer block (e.g. BCS508) inside question-only items */
+.question-list > li:not(:has(> .answer)) > br {
+    display: none;
+}
+
+.question-list > li:not(:has(> .answer)) > span {
+    display: block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: var(--text);
+}
+
+.question-list > li:not(:has(> .answer)) > span > strong {
+    color: var(--brand);
+    margin-right: 4px;
+}
+
+/* Full-answer question cards (items containing .answer) */
+.question-list > li:has(> .answer) {
+    padding: 0;
     background: transparent;
+    border: none;
     border-radius: 0;
     line-height: 1.5;
 }
 
-.question-list > li > strong {
+.question-list > li:has(> .answer) > strong {
     display: block;
     margin-bottom: 0;
+    margin-right: 0;
     background: var(--surface);
     border-radius: 5px 5px 0 0;
     padding: 15px;
+    color: inherit;
 }
 
 .question-list > li > .answer {
