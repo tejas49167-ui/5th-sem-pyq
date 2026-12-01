@@ -64,28 +64,47 @@
                 <li>
                     <strong>Q1.</strong>
                     Design DFA for the given language with suitable transition diagram.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Design a DFA to accept binary strings / binary numbers divisible by 5: L = {w &isin; {0, 1}* : w is a binary string divisible by 5}. <em>(Dec 24/Jan 25, Dec 25/Jan 26)</em></li>
+                        <li>Draw a DFA to accept: (i) The set of all strings that contain a substring <code>aba</code>, (ii) Strings of a's and b's that contain not more than three b's, (iii) L = {w &isin; {a, b}* : No 2 consecutive characters are same in w}. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Design DFA to accept: (i) L = {w &isin; {0, 1}* : w has 001 as a substring}, (ii) L = {w &isin; {0, 1}* : |w| mod 3 = 0}. <em>(June/July 25)</em></li>
+                        <li>Design DFA to accept: (i) Strings of a's and b's where L = {|w| mod 5 = |w| mod 4}, (ii) Strings of 0's and 1's starting with 01 or starting with 10, (iii) Strings of 0's and 1's starting with at least two 0's and ending with at least two 1's. <em>(Model QP 24-25)</em></li>
+                        <li>Design DFA to accept: (i) Strings of 0's, 1's and 2's beginning with a '0' followed by odd number of 1's and ending with a '2', (ii) L = {w &isin; {0, 1}* : w does not have 001 as a substring}. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q2.</strong>
                     Convert an NFA to its equivalent DFA.
+                    <ul>
+                        <li>Convert the following NFA to DFA: &rarr;p: (0 &rarr; {p, q}, 1 &rarr; {p}); q: (0 &rarr; {r}, 1 &rarr; {r}); r: (0 &rarr; {s}, 1 &rarr; &empty;); *s: (0 &rarr; {s}, 1 &rarr; {s}). <em>(Dec 24/Jan 25)</em></li>
+                        <li>Convert the given NFA diagram (Fig. Q.2(a) over {0, 1}) to DFA. <em>(June/July 25)</em></li>
+                        <li>Convert the given 3-state NFA diagram (states q<sub>0</sub>, q<sub>1</sub>, q<sub>2</sub> over {0, 1}) to its equivalent DFA. <em>(Model QP 24-25)</em></li>
+                        <li>Convert the given NFA transition diagram (over {0, 1}) to DFA. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
-            </ul>
-        </div>
 
-
-        <div class="frequency-group">
-            <h4>Repeated 3 Times</h4>
-
-            <ul class="question-list">
                 <li>
                     <strong>Q3.</strong>
-                    Define Alphabet, String and Language with suitable examples.
+                    Define Alphabet, String, Language and related basic terms with suitable examples.
+                    <ul>
+                        <li><strong>[Repeated 4 Times]</strong> Define Alphabet, String, and Language with examples. <em>(Dec 24/Jan 25, June/July 25, Model QP 24-25, Dec 25/Jan 26)</em></li>
+                        <li><strong>[Repeated 3 Times]</strong> Define Power of an alphabet with an example. <em>(Dec 24/Jan 25, June/July 25, Dec 25/Jan 26)</em></li>
+                        <li><strong>[Repeated 2 Times]</strong> Define String concatenation / Concatenation of Languages with an example. <em>(Dec 24/Jan 25, June/July 25)</em></li>
+                        <li>Define Reversal of string with an example. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Define Problem with an example. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q4.</strong>
-                    Find the ε-closure of states and convert an ε-NFA to DFA.
+                    Find the &epsilon;-closure of states and convert an &epsilon;-NFA to DFA.
+                    <ul>
+                        <li>Obtain an &epsilon;-NFA which accepts strings consisting of 0 or more a's, followed by 0 or more b's, followed by 0 or more c's. Also convert it to DFA. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Define &epsilon;-NFA and convert the given &epsilon;-NFA diagram (Fig. Q.2(b)) to DFA. <em>(June/July 25)</em></li>
+                        <li>Find &epsilon;-Closure of all the states and convert the given &epsilon;-NFA diagram to DFA. <em>(Model QP 24-25)</em></li>
+                        <li>Obtain DFA for the &epsilon;-NFA: &rarr;p: (&epsilon;&rarr;&empty;, a&rarr;{p}, b&rarr;{q}, c&rarr;{r}); q: (&epsilon;&rarr;{p}, a&rarr;{q}, b&rarr;{r}, c&rarr;&empty;); *r: (&epsilon;&rarr;{q}, a&rarr;{r}, b&rarr;&empty;, c&rarr;{p}). <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -97,7 +116,18 @@
             <ul class="question-list">
                 <li>
                     <strong>Q5.</strong>
-                    Design DFA to accept binary numbers divisible by 5.
+                    Define Deterministic Finite Automata (DFA) and the language accepted by it.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Define DFA (and the language accepted by it). <em>(Dec 24/Jan 25, June/July 25)</em></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <strong>Q6.</strong>
+                    Define Non-deterministic Finite Automata (NFA).
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Define NFA. <em>(Dec 24/Jan 25, Model QP 24-25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -108,23 +138,11 @@
 
             <ul class="question-list">
                 <li>
-                    <strong>Q6.</strong>
-                    Define Deterministic Finite Automata (DFA) and the language accepted by it.
-                </li>
-
-                <li>
                     <strong>Q7.</strong>
-                    Define Non-deterministic Finite Automata (NFA).
-                </li>
-
-                <li>
-                    <strong>Q8.</strong>
-                    Define reverse of a string and concatenation of languages with examples.
-                </li>
-
-                <li>
-                    <strong>Q9.</strong>
                     Design an NFA to recognize a given finite set of strings.
+                    <ul>
+                        <li>Design an NFA to recognize the following set of strings: 0101, 101, and 011. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -152,16 +170,36 @@
                 <li>
                     <strong>Q1.</strong>
                     Define Regular Expression and write Regular Expressions for the given languages.
+                    <ul>
+                        <li><strong>[Repeated 3 Times]</strong> Define Regular Expression. <em>(Dec 24/Jan 25, June/July 25, Model QP 24-25)</em></li>
+                        <li><strong>[Repeated 2 Times]</strong> Obtain RE to accept words with two or more letters, beginning and ending with the same letter where &Sigma; = {a, b}. <em>(Model QP 24-25, Dec 25/Jan 26)</em></li>
+                        <li>Write RE for: (i) Strings of a's and b's starting with a and ending with b, (ii) Set of strings consisting of alternating 0's and 1's, (iii) L = {a<sup>n</sup>b<sup>m</sup> | (n + m) is even}, (iv) L = {w : |w| mod 3 = 0, where w &isin; {a, b}*}. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Write RE for: (i) Strings of a's and b's having odd length, (ii) To accept 10 as substring over &Sigma; = {0, 1}. <em>(June/July 25)</em></li>
+                        <li>Obtain RE to accept strings of a's and b's whose second symbol from the right end is a. <em>(Model QP 24-25)</em></li>
+                        <li>Write RE for L = {a<sup>n</sup>b<sup>m</sup> | n &ge; 4, m &le; 3}. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q2.</strong>
                     State and prove the Pumping Lemma for Regular Languages and use it to prove that a given language is not regular.
+                    <ul>
+                        <li><strong>[Repeated 4 Times]</strong> State and prove the Pumping Lemma theorem for Regular Languages. <em>(Dec 24/Jan 25, June/July 25, Model QP 24-25, Dec 25/Jan 26)</em></li>
+                        <li>Prove that the following languages are not regular: (i) L = {0<sup>n</sup>1<sup>m</sup> | n &le; m}, (ii) L = {0<sup>n</sup>1<sup>m</sup>2<sup>n</sup> | n, m &ge; 1}. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Show that L = {ww<sup>R</sup> | w &isin; {a, b}*} is not regular. <em>(Model QP 24-25)</em></li>
+                        <li>Show that L = {a<sup>n</sup>b<sup>n</sup> | n &ge; 0} is not regular. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q3.</strong>
-                    Obtain an ε-NFA / NFA for a given Regular Expression.
+                    Obtain an &epsilon;-NFA / NFA for a given Regular Expression.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Obtain NFA / &epsilon;-NFA for the Regular Expression (a + b)*aa(a + b)*. <em>(Model QP 24-25, Dec 25/Jan 26)</em></li>
+                        <li>Construct &epsilon;-NFA for: (i) (0 + 1)01(1 + 0), (ii) 1(0 + 1)*0, (iii) (0 + 1)*011*. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Obtain NFA for: (i) (a + b)*abb, (ii) (a* + ab)(a + b)*. <em>(June/July 25)</em></li>
+                        <li>Obtain NFA which accepts strings of a's and b's starting with the string ab. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -174,11 +212,21 @@
                 <li>
                     <strong>Q4.</strong>
                     Minimize a DFA using the Table Filling Algorithm.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Minimize the 8-state DFA using Table Filling Algorithm (inputs a, b in Dec 24/Jan 25 and 0, 1 in Model QP): &rarr;A:(B, A), B:(A, C), C:(D, B), *D:(D, A), E:(D, F), F:(G, E), G:(F, G), H:(G, D). <em>(Dec 24/Jan 25, Model QP 24-25)</em></li>
+                        <li>Find the minimized DFA of: &rarr;A:(B, F), B:(G, C), *C:(A, C), D:(C, G), E:(H, F), F:(C, G), G:(G, E), H:(G, C) on inputs a, b. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q5.</strong>
                     Prove that Regular Languages are closed under Union, Concatenation, Kleene Star, Intersection, Complementation and Difference.
+                    <ul>
+                        <li><strong>[Intersection: Repeated 3 Times | Complementation, Union, Difference: Repeated 2 Times]</strong></li>
+                        <li>Prove that regular languages are closed under Complementation and Intersection. <em>(June/July 25)</em></li>
+                        <li>Show that regular languages are closed under: (i) Union, Concatenation and Kleene's star, (ii) Intersection and Difference. <em>(Model QP 24-25)</em></li>
+                        <li>Prove that Regular Languages are closed under: (i) Union, (ii) Complementation, (iii) Intersection, (iv) Difference. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -191,6 +239,10 @@
                 <li>
                     <strong>Q6.</strong>
                     Obtain the Regular Expression corresponding to a given finite automaton using the state elimination method or Kleene's theorem.
+                    <ul>
+                        <li>Obtain the Regular Expression that denotes the language accepted by the given FA using Kleene's theorem. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Convert the given FA (states A, B over {0, 1}) to RE using state elimination method. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -203,6 +255,9 @@
                 <li>
                     <strong>Q7.</strong>
                     Explain the applications of Regular Expressions.
+                    <ul>
+                        <li>Write the applications of Regular Expressions. <em>(June/July 25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -230,16 +285,34 @@
                 <li>
                     <strong>Q1.</strong>
                     Construct a Context-Free Grammar (CFG) for the given languages.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Construct CFG for L = {ww<sup>R</sup> | w &isin; {a, b}*}. <em>(Model QP 24-25, Dec 25/Jan 26; also Palindromes over {0, 1} in Dec 24/Jan 25)</em></li>
+                        <li><strong>[Repeated 2 Times]</strong> Construct CFG for L = {w &isin; {a, b}* : n<sub>a</sub>(w) = n<sub>b</sub>(w)} (equal number of a's and b's). <em>(June/July 25, Model QP 24-25)</em></li>
+                        <li>Design CFG for: (i) L = {a<sup>n</sup>b<sup>n+1</sup> | n &ge; 0}, (ii) L = {a<sup>i</sup>b<sup>j</sup>c<sup>k</sup> | j = i + k, i &ge; 0, k &ge; 0}, (iii) L = {w | |w| mod 3 &gt; 0, w &isin; {a}*}, (iv) L = {a<sup>m</sup>b<sup>n</sup> | m &ne; n}, (v) Palindromes over 0 and 1. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Write CFG for L = {a<sup>n</sup>b<sup>n</sup>c<sup>m</sup> | n &ge; 0, m &ge; 0}. <em>(June/July 25)</em></li>
+                        <li>Construct CFG for: (i) L = {0<sup>2n</sup>1<sup>m</sup> | n &ge; 0, m &ge; 0}, (ii) L = {w &isin; {0, 1}* with at least one occurrence of "101"}, (iii) Strings of 0's and 1's having a substring 000. <em>(Model QP 24-25)</em></li>
+                        <li>Design CFG for: (i) L = {0<sup>m</sup>1<sup>m</sup>2<sup>n</sup> | m &ge; 1, n &ge; 0}, (ii) L = {a<sup>n</sup>b<sup>n+3</sup> | n &ge; 0}. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q2.</strong>
                     Obtain the Leftmost Derivation (LMD), Rightmost Derivation (RMD) and Parse Tree for a given string. Determine whether the grammar is ambiguous.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Consider the grammar S &rarr; AbB | A | B (S &rarr; AbB in Model QP), A &rarr; aA | &epsilon;, B &rarr; aB | bB | &epsilon;. Obtain LMD, RMD and parse tree for the string <code>aaabab</code>. Is the given grammar ambiguous? <em>(Dec 24/Jan 25, Model QP 24-25)</em></li>
+                        <li>Consider the grammar E &rarr; +EE | *EE | -EE | x | y. Find LMD, RMD and parse tree for the string <code>+*-xyxy</code>. <em>(June/July 25)</em></li>
+                        <li>Consider the grammar S &rarr; aSbS | bSaS | &epsilon;. Obtain LMD, RMD and parse tree for the string <code>aababb</code>. Is the grammar ambiguous? <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q3.</strong>
                     Design a Pushdown Automaton (PDA) for a given language and show the moves or instantaneous descriptions for the given string.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Design / Obtain a PDA to accept the palindrome language L = {wCw<sup>R</sup> | w &isin; (a + b)*} and show the ID / moves for the string <code>aabCbaa</code> (printed as <code>aab</code> in Model QP). <em>(Model QP 24-25, Dec 25/Jan 26)</em></li>
+                        <li>Design a PDA for L = {a<sup>i</sup>b<sup>j</sup>c<sup>k</sup> | i + k = j, i &ge; 0, k &ge; 0} and show the moves made by the PDA for the string <code>aabbbc</code>. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Define PDA. Design a PDA to accept L = {a<sup>n</sup>b<sup>n</sup> | n &ge; 0}. Draw the transition diagram and show the instantaneous description for the string <code>aaabbb</code>. <em>(June/July 25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -252,18 +325,21 @@
                 <li>
                     <strong>Q4.</strong>
                     Define Context-Free Grammar, Leftmost Derivation, Rightmost Derivation, Parse Tree and Ambiguous Grammar with examples.
+                    <ul>
+                        <li><strong>[Repeated 3 Times]</strong> Define Context-Free Grammar and Ambiguous Grammar with examples. <em>(Dec 24/Jan 25, June/July 25, Model QP 24-25)</em></li>
+                        <li><strong>[Repeated 2 Times]</strong> Define Leftmost Derivation and Parse Tree with examples. <em>(Dec 24/Jan 25, Model QP 24-25)</em></li>
+                        <li>Define Derivation and Rightmost Derivation with examples. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
-            </ul>
-        </div>
 
-
-        <div class="frequency-group">
-            <h4>Repeated 2 Times</h4>
-
-            <ul class="question-list">
                 <li>
                     <strong>Q5.</strong>
                     Convert a given CFG to PDA.
+                    <ul>
+                        <li>Convert to PDA: S &rarr; aA; A &rarr; aABC | bB | a; B &rarr; b; C &rarr; c. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Convert to PDA: (i) E &rarr; E + E | E * E | id; (ii) E &rarr; I | E * E | (E), I &rarr; id. <em>(June/July 25)</em></li>
+                        <li>Convert to PDA: S &rarr; aABC; A &rarr; aB | a; B &rarr; bA | b; C &rarr; a. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -276,11 +352,17 @@
                 <li>
                     <strong>Q6.</strong>
                     Discuss the language accepted by PDA.
+                    <ul>
+                        <li>Discuss the language accepted by PDA. <em>(June/July 25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q7.</strong>
                     Obtain an unambiguous grammar for a given grammar and derive the specified expression.
+                    <ul>
+                        <li>Obtain the unambiguous grammar for E &rarr; E+E | E-E | E*E | E/E | (E) | I; I &rarr; a | b | c and get the derivation for the expression (a + b) * (a - b). <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -308,11 +390,41 @@
                 <li>
                     <strong>Q1.</strong>
                     Define Chomsky Normal Form (CNF) and convert the given CFG to CNF.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> Define CNF. Convert to CNF: E &rarr; E + T | T; T &rarr; T * F | F; F &rarr; (E) | I; I &rarr; Ia | Ib | a | b. <em>(Dec 24/Jan 25, Dec 25/Jan 26)</em></li>
+                        <li>Define CNF and convert to CNF: S &rarr; ASB | &epsilon;; A &rarr; aAS | a; B &rarr; SbS | A | bb. <em>(June/July 25)</em></li>
+                        <li>Convert to CNF: S &rarr; a | aA | B; A &rarr; aBB | &epsilon;; B &rarr; Aa | b. <em>(Model QP 24-25)</em></li>
+                        <li>Define CNF and convert to CNF: S &rarr; AB; A &rarr; aA | bB | b; B &rarr; b. <em>(Dec 25/Jan 26 — same grammar asked for GNF in Dec 24/Jan 25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q2.</strong>
                     Prove the closure properties of Context-Free Languages under the specified operations.
+                    <ul>
+                        <li><strong>[Union &amp; Concatenation: Repeated 4 Times | Star Closure: Repeated 2 Times]</strong></li>
+                        <li>Prove that the family of context-free languages is closed under Union and Concatenation. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Prove that the family of context-free languages is closed under Union, Concatenation and Star closure. <em>(June/July 25)</em></li>
+                        <li>Show closure / non-closure of CFL under Union, Concatenation, Star and Complementation. <em>(Model QP 24-25)</em></li>
+                        <li>Prove that context-free languages are closed under: (i) Union, (ii) Concatenation, (iii) Homomorphism. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+
+        <div class="frequency-group">
+            <h4>Repeated 3 Times</h4>
+
+            <ul class="question-list">
+                <li>
+                    <strong>Q3.</strong>
+                    State and prove the Pumping Lemma for Context-Free Languages and show that a given language is not context-free.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> State and prove the Pumping Lemma for Context-Free Languages / Grammars. <em>(June/July 25, Dec 25/Jan 26)</em></li>
+                        <li><strong>[Repeated 2 Times]</strong> Show that L = {0<sup>n</sup>1<sup>n</sup>2<sup>n</sup> | n &ge; 1} is not context-free. <em>(Dec 24/Jan 25, Dec 25/Jan 26)</em></li>
+                        <li>Prove that the following languages are not context-free: (i) L = {a<sup>i</sup> | i is prime}, (ii) L = {a<sup>n<sup>2</sup></sup> | n &ge; 1}. <em>(Dec 24/Jan 25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -323,18 +435,21 @@
 
             <ul class="question-list">
                 <li>
-                    <strong>Q3.</strong>
-                    State and prove the Pumping Lemma for Context-Free Languages and show that a given language is not context-free.
-                </li>
-
-                <li>
                     <strong>Q4.</strong>
                     Define Greibach Normal Form (GNF) and convert the given CFG to GNF.
+                    <ul>
+                        <li>Define Greibach Normal Form. Convert to GNF: S &rarr; AB; A &rarr; aA | bB | b; B &rarr; b. <em>(Dec 24/Jan 25)</em></li>
+                        <li>Convert to GNF: A &rarr; BC; B &rarr; CA | a; C &rarr; AB | b. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q5.</strong>
-                    Eliminate ε-productions, unit productions and useless symbols from the given grammar.
+                    Eliminate &epsilon;-productions, unit productions and useless symbols from the given grammar.
+                    <ul>
+                        <li>What are useless symbols? Eliminate &epsilon;-productions, unit productions and useless symbols from: S &rarr; ABC | BaB; A &rarr; aA | BaC | aaa; B &rarr; bBb | a | D; C &rarr; CA | AC; D &rarr; &epsilon;. <em>(Dec 24/Jan 25)</em></li>
+                        <li>What are useless and &epsilon;-productions? Eliminate &epsilon;, unit and useless productions from: S &rarr; ABC | AbA; A &rarr; bA | Bba | aa; B &rarr; aBa | b | D; C &rarr; CA | AC | B; D &rarr; &epsilon;. <em>(June/July 25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -347,6 +462,9 @@
                 <li>
                     <strong>Q6.</strong>
                     Eliminate left recursion from the given grammar.
+                    <ul>
+                        <li>Eliminate left recursion from: S &rarr; Sa | Sb | aA | B; A &rarr; Ab | aBB | a | b; B &rarr; Ba | bb. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -374,23 +492,27 @@
                 <li>
                     <strong>Q1.</strong>
                     Define a Turing Machine and explain the working of a basic Turing Machine with a neat diagram.
+                    <ul>
+                        <li><strong>[Repeated 3 Times]</strong> Define a Turing Machine and explain the working of a basic Turing Machine with a neat diagram. <em>(Dec 24/Jan 25, June/July 25, Dec 25/Jan 26 — Model QP 24-25 also asks "Define Turing Machine")</em></li>
+                    </ul>
                 </li>
-            </ul>
-        </div>
 
-
-        <div class="frequency-group">
-            <h4>Repeated 3 Times</h4>
-
-            <ul class="question-list">
                 <li>
                     <strong>Q2.</strong>
-                    Design a Turing Machine to accept the language L = {aⁿbⁿcⁿ | n ≥ 1} and show the moves for the given string.
+                    Design a Turing Machine to accept the language L = {a<sup>n</sup>b<sup>n</sup>c<sup>n</sup> | n &ge; 1} (or 1<sup>n</sup>2<sup>n</sup>3<sup>n</sup>) and show the moves for the given string.
+                    <ul>
+                        <li><strong>[Repeated 3 Times]</strong> Design a Turing Machine to accept L = {a<sup>n</sup>b<sup>n</sup>c<sup>n</sup> | n &ge; 1} (printed as n &ge; 0 in June/July 25). Draw the transition diagram and show the moves for the string <code>aabbcc</code>. <em>(Dec 24/Jan 25, June/July 25, Dec 25/Jan 26)</em></li>
+                        <li>Design a TM for language L = {1<sup>n</sup>2<sup>n</sup>3<sup>n</sup> | n &ge; 1}. Show that the string <code>111222333</code> is accepted. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q3.</strong>
                     Explain the variants of Turing Machines, including Multi-Tape Turing Machines.
+                    <ul>
+                        <li><strong>[Repeated 3 Times]</strong> Write short notes on / Explain Multi-Tape Turing Machine (with neat diagram). <em>(Dec 24/Jan 25, Model QP 24-25, Dec 25/Jan 26)</em></li>
+                        <li>Explain the variants of Turing Machines. <em>(June/July 25)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -403,6 +525,9 @@
                 <li>
                     <strong>Q4.</strong>
                     Explain the programming techniques for Turing Machines.
+                    <ul>
+                        <li><strong>[Repeated 2 Times]</strong> What are the programming techniques for Turing Machines? Explain. <em>(June/July 25, Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -415,46 +540,65 @@
                 <li>
                     <strong>Q5.</strong>
                     Explain the Church-Turing Machine with a neat diagram.
+                    <ul>
+                        <li>Explain the Church-Turing machine with a neat diagram. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q6.</strong>
-                    Design a Turing Machine to accept the language L = {0ⁿ1ⁿ | n ≥ 0} and show that the string 0011 is accepted.
+                    Design a Turing Machine to accept the language L = {0<sup>n</sup>1<sup>n</sup> | n &ge; 0} and show that the string 0011 is accepted.
+                    <ul>
+                        <li>Define Turing Machine (TM). Design a TM for language L = {0<sup>n</sup>1<sup>n</sup> | n &ge; 0}. Show that the string 0011 is accepted. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q7.</strong>
-                    Design a Turing Machine to accept the language L = {1ⁿ2ⁿ3ⁿ | n ≥ 1} and show that the string 111222333 is accepted.
+                    Design a Turing Machine to accept a palindrome over {a, b} and draw the transition diagram.
+                    <ul>
+                        <li>Design a Turing machine to accept palindrome over {a, b} and draw the transition diagram. <em>(Dec 24/Jan 25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q8.</strong>
-                    Design a Turing Machine to accept a palindrome over {a, b} and draw the transition diagram.
+                    Explain language acceptability and the design of Turing Machines.
+                    <ul>
+                        <li>Explain language acceptability and design of Turing Machines (Steps). <em>(June/July 25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q9.</strong>
-                    Explain language acceptability and the design of Turing Machines.
+                    Explain the model of Linear Bounded Automata (LBA) with a neat diagram.
+                    <ul>
+                        <li>Demonstrate the model of Linear Bounded Automata (LBA) with neat diagram. <em>(Model QP 24-25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q10.</strong>
-                    Explain the model of Linear Bounded Automata (LBA) with a neat diagram.
+                    Explain Recursively Enumerable Languages.
+                    <ul>
+                        <li>Write short notes on Recursively Enumerable Language. <em>(Dec 24/Jan 25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q11.</strong>
-                    Explain Recursively Enumerable Languages.
+                    Explain the Undecidability Problem.
+                    <ul>
+                        <li>Explain the Undecidability problem. <em>(June/July 25)</em></li>
+                    </ul>
                 </li>
 
                 <li>
                     <strong>Q12.</strong>
-                    Explain the Undecidability Problem.
-                </li>
-
-                <li>
-                    <strong>Q13.</strong>
                     Explain Non-Deterministic Turing Machine.
+                    <ul>
+                        <li>Write short notes on Non-Deterministic Turing Machine. <em>(Dec 25/Jan 26)</em></li>
+                    </ul>
                 </li>
             </ul>
         </div>
