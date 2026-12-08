@@ -3,113 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BRMK557 - Research Methodology and IPR</title>
+    <title>BRMK557</title>
     <link rel="icon" type="image/png" href="favicon.png">
-    <script src="script.js" defer></script>
+    <script src="script.js"></script>
     <link rel="stylesheet" href="style.css">
-    <style>
-        /* Scoped study helpers — safe alongside style.css in both light and dark themes */
-        .quick-nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px;
-            margin: 18px auto 26px;
-            max-width: 820px;
-        }
-        .quick-nav a {
-            padding: 6px 13px;
-            border-radius: 999px;
-            border: 1px solid rgba(100, 116, 139, 0.35);
-            text-decoration: none;
-            font-size: 0.88rem;
-            font-weight: 600;
-            transition: opacity 0.15s ease, transform 0.15s ease;
-        }
-        .quick-nav a:hover {
-            opacity: 0.85;
-            transform: translateY(-1px);
-        }
-        .cheat-sheet {
-            border: 1px solid rgba(37, 99, 235, 0.35);
-            background: rgba(37, 99, 235, 0.06);
-            border-radius: 12px;
-            padding: 18px 20px;
-            margin: 0 auto 30px;
-        }
-        .cheat-sheet h2 {
-            margin-top: 0;
-            margin-bottom: 10px;
-            font-size: 1.25rem;
-        }
-        .mnemonic-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 12px;
-            margin: 14px 0 18px;
-        }
-        .mnemonic-card {
-            border: 1px solid rgba(100, 116, 139, 0.28);
-            border-radius: 8px;
-            padding: 11px 13px;
-            background: rgba(148, 163, 184, 0.08);
-            font-size: 0.92rem;
-        }
-        .mnemonic-card strong {
-            display: block;
-            margin-bottom: 4px;
-        }
-        .pattern-badge {
-            display: inline-block;
-            font-size: 0.78rem;
-            font-weight: 700;
-            padding: 2px 8px;
-            border-radius: 6px;
-            margin-bottom: 8px;
-            border: 1px solid rgba(37, 99, 235, 0.4);
-            background: rgba(37, 99, 235, 0.12);
-        }
-        .module-heading {
-            text-align: center;
-            font-weight: 800;
-            font-size: 1.5rem;
-            margin-top: 38px;
-            margin-bottom: 20px;
-        }
-        .table-wrap {
-            overflow-x: auto;
-            margin: 12px 0;
-        }
-        .study-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.92rem;
-        }
-        .study-table th,
-        .study-table td {
-            border: 1px solid rgba(100, 116, 139, 0.35);
-            padding: 7px 9px;
-            text-align: left;
-            vertical-align: top;
-        }
-        .study-table th {
-            background: rgba(37, 99, 235, 0.12);
-            font-weight: 700;
-        }
-        .diagram {
-            text-align: center;
-            margin: 14px 0;
-        }
-        .diagram svg {
-            max-width: 620px;
-            width: 100%;
-            height: auto;
-            background: #ffffff;
-            border-radius: 8px;
-            padding: 8px;
-            border: 1px solid #cbd5e1;
-        }
-    </style>
 </head>
 
 <body>
@@ -133,106 +30,16 @@
             <p>Research Methodology and IPR</p>
         </section>
 
-        <!-- Quick Jump Navigation -->
-        <nav class="quick-nav" aria-label="Module navigation">
-            <a href="#cheat-sheet">Exam Memory Shortcuts</a>
-            <a href="#module-1">Module 1</a>
-            <a href="#module-2">Module 2</a>
-            <a href="#module-3">Module 3</a>
-            <a href="#module-4">Module 4</a>
-            <a href="#module-5">Module 5</a>
-            <a href="#pyq-pdf">PYQ Papers</a>
-        </nav>
-
-        <!-- ================= EXAM MEMORY CHEAT SHEET ================= -->
-        <section id="cheat-sheet" class="cheat-sheet">
-            <h2>Quick Exam Memory Templates (Learn Once, Write 20+ Answers)</h2>
-            <p>Many BRMK557 questions repeat the exact same structure across Patents, Trademarks, Copyright, Industrial Designs, and GIs. Memorize these <strong>5 shortcuts</strong> first:</p>
-
-            <div class="mnemonic-grid">
-                <div class="mnemonic-card">
-                    <strong>1. All 5 IP Registrations (Same 5 Steps)</strong>
-                    1. Search &amp; Preparation &rarr; 2. Filing the Application &rarr; 3. Examination &amp; Objections &rarr; 4. Publication &amp; Opposition &rarr; 5. Registration / Grant &amp; Validity.
-                </div>
-                <div class="mnemonic-card">
-                    <strong>2. Eligibility &amp; Exclusions (N-F-E-P)</strong>
-                    <strong>N</strong>ew/Original/Distinctive &bull; <strong>F</strong>ixed/Disclosed Form &bull; <strong>E</strong>xcluded Core Matter &bull; <strong>P</strong>ublic Policy/Morality Exclusion.
-                </div>
-                <div class="mnemonic-card">
-                    <strong>3. Justification / Role of IP (R-P-B-S)</strong>
-                    <strong>R</strong>ewards Creators &bull; <strong>P</strong>revents Copying &bull; <strong>B</strong>oosts Economy &amp; Brand &bull; <strong>S</strong>ociety &amp; Culture Benefit.
-                </div>
-                <div class="mnemonic-card">
-                    <strong>4. Owner Rights (U-S-M-T)</strong>
-                    <strong>U</strong>se Exclusively &bull; <strong>S</strong>ue for Infringement &bull; <strong>M</strong>onetize (License/Assign*) &bull; <strong>T</strong>ime-Bound Protection.<br>
-                    <em>(*GI cannot be sold/licensed.)</em>
-                </div>
-                <div class="mnemonic-card">
-                    <strong>5. Biopiracy Cases (W-C-P-O)</strong>
-                    <strong>W</strong>ho Filed &rarr; <strong>C</strong>laim Made &rarr; India's Prior-Art <strong>P</strong>roof &rarr; <strong>O</strong>utcome (Revoked / Struck Down).
-                </div>
-            </div>
-
-            <div class="table-wrap">
-                <table class="study-table">
-                    <thead>
-                        <tr>
-                            <th>IP Type</th>
-                            <th>Filing Form / Key Input</th>
-                            <th>Unique Step</th>
-                            <th>Publication &amp; Opposition</th>
-                            <th>Validity &amp; Renewal</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Patent</strong></td>
-                            <td>Provisional / Complete Spec + Claims</td>
-                            <td><strong>RFE</strong> required (within 31 months)</td>
-                            <td>Published at <strong>18 months</strong> <em>before</em> exam; Pre-grant &amp; Post-grant (1 yr)</td>
-                            <td><strong>20 yrs</strong> (not renewable; annual fee)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Trademark</strong></td>
-                            <td><strong>Form TM-A</strong> + Nice Class (1–45)</td>
-                            <td><strong>Vienna Code</strong> for logos</td>
-                            <td>Exam first &rarr; TM Journal (<strong>4 months</strong> opposition)</td>
-                            <td><strong>10 yrs</strong> (renewable forever)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Copyright</strong></td>
-                            <td><strong>Form XIV</strong> + copy of work</td>
-                            <td><strong>Diary No.</strong> issued; no journal pub.</td>
-                            <td><strong>30-day wait</strong> for objections <em>before</em> exam</td>
-                            <td><strong>Life + 60 yrs</strong> (60 yrs films/audio)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Industrial Design</strong></td>
-                            <td><strong>Form-1</strong> + views + Locarno Class (1–32)</td>
-                            <td>Visual / non-functional check only</td>
-                            <td>No pre-grant opposition; published <strong>after</strong> registration</td>
-                            <td><strong>10 + 5 yrs</strong> (max 15 yrs)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>GI</strong></td>
-                            <td>Producer <strong>Association</strong> + region map (Chennai)</td>
-                            <td><strong>Consultative Expert Group</strong> review</td>
-                            <td>Exam first &rarr; GI Journal (<strong>3 + 1 months</strong> opposition)</td>
-                            <td><strong>10 yrs</strong> (renewable forever)</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
         <section class="important-section">
 
             <!-- ================= MODULE 1 ================= -->
-            <div id="module-1" class="module-group">
-                <h2 class="module-heading">MODULE 1</h2>
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px; margin-bottom: 20px;">
+                    MODULE 1
+                </h3>
 
                 <div class="frequency-group">
-                    <h3>Repeated 4 Times</h3>
+                    <h4>Repeated 4 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q1. Define Engineering Research / Research and explain its aims, objectives and significance.</strong>
@@ -258,30 +65,30 @@
                         <li>
                             <strong>Q2. Explain the different types of Engineering Research.</strong>
                             <div class="answer">
-                                <p>Engineering research can be grouped into <strong>four contrasting pairs</strong> (easy mnemonic: <strong>D-A-Q-C</strong>):</p>
+                                <p>Engineering research can be grouped into <strong>four contrasting pairs</strong> (easy memory cue: <strong>D-A-Q-C</strong>):</p>
                                 <ol>
                                     <li><strong>Descriptive vs. Analytical Research:</strong>
                                         <ul>
-                                            <li><em>Descriptive:</em> Describes the current state using surveys or observations without changing variables (e.g., surveying how students use AI tools).</li>
-                                            <li><em>Analytical:</em> Uses already available facts and data to critically explain <em>why</em> something happens (e.g., analyzing crash logs to find the root cause of a software failure).</li>
+                                            <li><em>Descriptive Research:</em> Describes the current state using surveys or observations without changing any variables (e.g., surveying how students use AI tools).</li>
+                                            <li><em>Analytical Research:</em> Uses already available facts and data to critically explain <em>why</em> something happens (e.g., analyzing crash logs to find the root cause of a software failure).</li>
                                         </ul>
                                     </li>
                                     <li><strong>Applied vs. Fundamental (Basic) Research:</strong>
                                         <ul>
-                                            <li><em>Applied:</em> Solves an immediate, practical problem for industry or society (e.g., building a spam filter or water purifier).</li>
-                                            <li><em>Fundamental:</em> Builds general theories and expands pure scientific knowledge without an immediate commercial product (e.g., studying quantum mechanics).</li>
+                                            <li><em>Applied Research:</em> Solves an immediate, practical problem for industry or society (e.g., building a spam filter or water purifier).</li>
+                                            <li><em>Fundamental Research:</em> Builds general theories and expands pure scientific knowledge without an immediate commercial product in mind (e.g., studying quantum mechanics).</li>
                                         </ul>
                                     </li>
                                     <li><strong>Quantitative vs. Qualitative Research:</strong>
                                         <ul>
-                                            <li><em>Quantitative:</em> Based on numbers, measurements, and statistics (e.g., measuring network speed in Mbps or algorithm runtime in ms).</li>
-                                            <li><em>Qualitative:</em> Based on non-numeric opinions, qualities, and user experiences (e.g., interviewing users on app usability).</li>
+                                            <li><em>Quantitative Research:</em> Based on numbers, measurements, and statistical analysis (e.g., measuring network speed in Mbps or algorithm runtime in milliseconds).</li>
+                                            <li><em>Qualitative Research:</em> Based on non-numeric qualities, opinions, and user experiences (e.g., interviewing users on how easy an app feels to use).</li>
                                         </ul>
                                     </li>
                                     <li><strong>Conceptual vs. Empirical Research:</strong>
                                         <ul>
-                                            <li><em>Conceptual:</em> Deals with abstract ideas, theories, or mathematical models without running lab experiments.</li>
-                                            <li><em>Empirical:</em> Relies on hands-on observation, real-world experiments, and verifiable data to prove or disprove a hypothesis.</li>
+                                            <li><em>Conceptual Research:</em> Deals with abstract ideas, theories, or mathematical models without running lab experiments.</li>
+                                            <li><em>Empirical Research:</em> Relies on hands-on observation, real-world experiments, and verifiable data to prove or disprove a hypothesis.</li>
                                         </ul>
                                     </li>
                                 </ol>
@@ -290,20 +97,20 @@
                         <li>
                             <strong>Q3. Explain the different types of Research Misconduct, including Fabrication, Falsification and Plagiarism.</strong>
                             <div class="answer">
-                                <p><strong>Research Misconduct</strong> means dishonest or unethical behavior while planning, performing, reviewing, or reporting research. The three core types are called <strong>FFP</strong>:</p>
+                                <p><strong>Research Misconduct</strong> means dishonest or unethical behavior while planning, performing, reviewing, or reporting research. The three most serious types are collectively called <strong>FFP</strong>:</p>
                                 <ol>
-                                    <li><strong>Fabrication:</strong> Making up fake data, lab measurements, or survey results that were never collected, and reporting them as real.
-                                        <br><em>Example:</em> Writing fake accuracy numbers in a research table without running the experiment.</li>
-                                    <li><strong>Falsification:</strong> Deliberately changing, manipulating, or hiding real research data, equipment settings, or graphs so results look better than they really are.
-                                        <br><em>Example:</em> Deleting bad test readings or editing a graph to make an algorithm look faster.</li>
+                                    <li><strong>Fabrication:</strong> Making up fake data, lab measurements, or survey results that were never actually collected, and reporting them as real.
+                                        <br><em>Example:</em> Writing fake accuracy numbers in a research table without ever running the experiment.</li>
+                                    <li><strong>Falsification:</strong> Deliberately changing, manipulating, or hiding real research data, equipment settings, or graphs so that the results look better than they really are.
+                                        <br><em>Example:</em> Deleting bad test readings or editing a graph to make an algorithm look faster than competitors.</li>
                                     <li><strong>Plagiarism:</strong> Copying someone else's words, ideas, code, diagrams, or results and presenting them as your own without proper credit or citation.
-                                        <br><em>Note:</em> Reusing your own previously published work without citing it is <strong>Self-Plagiarism</strong>.</li>
+                                        <br><em>Note:</em> Copying your own previously published work without citing it is called <strong>Self-Plagiarism</strong>.</li>
                                 </ol>
                                 <p><strong>Other Common Unethical Practices:</strong></p>
                                 <ul>
-                                    <li><strong>Duplicate / Simultaneous Submission:</strong> Sending the exact same paper to two journals at the same time.</li>
-                                    <li><strong>Salami Slicing:</strong> Splitting one small study into multiple tiny papers just to inflate publication count.</li>
-                                    <li><strong>Honest Error vs. Misconduct:</strong> Accidental mistakes or honest differences of opinion are <em>not</em> misconduct if corrected openly.</li>
+                                    <li><strong>Duplicate / Simultaneous Submission:</strong> Sending the exact same paper to two different journals at the same time.</li>
+                                    <li><strong>Salami Slicing:</strong> Breaking one small study into multiple tiny papers just to increase publication count.</li>
+                                    <li><strong>Honest Error vs. Misconduct:</strong> Genuine accidental mistakes or honest differences of opinion are <em>not</em> considered research misconduct if corrected openly.</li>
                                 </ul>
                             </div>
                         </li>
@@ -311,18 +118,18 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 3 Times</h3>
+                    <h4>Repeated 3 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q4. Explain the motivation for Engineering Research.</strong>
                             <div class="answer">
-                                <p>Researchers do engineering research for both <strong>intrinsic (personal)</strong> and <strong>extrinsic (external)</strong> reasons:</p>
+                                <p>Researchers choose to do engineering research for both <strong>intrinsic (personal)</strong> and <strong>extrinsic (external)</strong> reasons. Common motivations include:</p>
                                 <ol>
                                     <li><strong>Curiosity and Joy of Discovery:</strong> Personal excitement in exploring unknown problems and creating something new.</li>
-                                    <li><strong>Desire to Solve Challenging Problems:</strong> Passion for tackling unsolved technical challenges (climate change, cybersecurity, medical diagnostics).</li>
-                                    <li><strong>Service to Society:</strong> Building safer, cleaner, and more affordable technologies that help people.</li>
-                                    <li><strong>Academic Degree and Career Growth:</strong> Earning an M.Tech/Ph.D., promotions, or R&amp;D roles.</li>
-                                    <li><strong>Recognition and Respect:</strong> Gaining reputation through publications, awards, and patents.</li>
+                                    <li><strong>Desire to Solve Challenging Problems:</strong> Passion for tackling unsolved technical challenges that affect daily life (climate change, cybersecurity, medical diagnostics).</li>
+                                    <li><strong>Service to Society:</strong> Wanting to build safer, cleaner, and more affordable technologies that help people.</li>
+                                    <li><strong>Academic Degree and Career Growth:</strong> Earning a higher degree (M.Tech, Ph.D.), getting promotions, or qualifying for R&amp;D jobs.</li>
+                                    <li><strong>Recognition and Respect:</strong> Gaining respect in the scientific community through publications, awards, and patents.</li>
                                     <li><strong>Funding and Directives:</strong> Working on sponsored industry projects, government grants, or university mandates.</li>
                                 </ol>
                             </div>
@@ -330,30 +137,30 @@
                         <li>
                             <strong>Q5. Explain the ethical issues and responsibilities related to authorship in engineering research.</strong>
                             <div class="answer">
-                                <p><strong>Authorship</strong> gives credit to people who made a meaningful intellectual contribution to a paper—and makes them accountable for its honesty and accuracy.</p>
-                                <p><strong>Who Qualifies as an Author?</strong> Someone who substantially contributed to designing the study, collecting/analyzing data, drafting/revising the paper, and approving the final version.</p>
+                                <p><strong>Authorship</strong> gives credit to people who made a meaningful intellectual contribution to a research paper—and also makes them responsible for the accuracy and honesty of the work.</p>
+                                <p><strong>Who Qualifies as an Author?</strong> A person should be listed as an author only if they made a substantial contribution to designing the study, collecting/analyzing data, drafting/revising the paper, and approving the final version.</p>
                                 <p><strong>Key Ethical Issues in Authorship:</strong></p>
                                 <ul>
-                                    <li><strong>Gift / Guest / Honorary Authorship:</strong> Unethically adding a senior professor, boss, or friend who did no real work.</li>
-                                    <li><strong>Ghost Authorship:</strong> Leaving out someone (like a junior student or hired writer) who actually did significant work.</li>
-                                    <li><strong>Disputes Over Author Order:</strong> Disagreements about first author (main contributor) vs. last author (senior supervisor).</li>
-                                    <li><strong>Submitting Without Consent:</strong> Submitting a manuscript before all co-authors review and approve it.</li>
+                                    <li><strong>Gift / Guest / Honorary Authorship:</strong> Unethically adding a senior professor, boss, or friend's name as an author even though they did no real work on the paper.</li>
+                                    <li><strong>Ghost Authorship:</strong> Leaving out the name of someone (such as a junior student or hired writer) who actually did significant research or writing.</li>
+                                    <li><strong>Disputes Over Author Order:</strong> Disagreements about who gets listed first (usually the main contributor) or last (usually the senior supervisor).</li>
+                                    <li><strong>Submitting Without Consent:</strong> Submitting a paper without letting every co-author read and approve the final manuscript.</li>
                                 </ul>
-                                <p><strong>Responsibilities of Authors:</strong> Ensure honest and reproducible data, cite sources properly, disclose conflicts of interest, avoid duplicate submissions, and notify journals immediately if an error is found after publication.</p>
+                                <p><strong>Responsibilities of Authors:</strong> Ensure all data are honest and reproducible, cite all sources properly, disclose conflicts of interest, avoid duplicate submissions, and promptly notify journals if an error is discovered after publication.</p>
                             </div>
                         </li>
                     </ul>
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 2 Times</h3>
+                    <h4>Repeated 2 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q6. Explain the Research Cycle with a suitable Research Flow diagram.</strong>
                             <div class="answer">
-                                <p>The <strong>Research Cycle</strong> is a continuous, step-by-step loop that turns an initial problem into verified knowledge—and that new knowledge sparks the next research question.</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg">
+                                <p>The <strong>Research Cycle</strong> is a continuous, step-by-step process through which a researcher turns an initial idea into verified knowledge—and that new knowledge often sparks the next research question.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="230" viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg" style="max-width: 600px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="300" y="18" fill="#1e3a8a" font-size="12.5" font-weight="bold" text-anchor="middle">Engineering Research Cycle (Research Flow Diagram)</text>
                                         <!-- Top Row -->
                                         <rect x="20" y="38" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
@@ -378,10 +185,10 @@
                                         <text x="527" y="57" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">4. Experiment</text>
                                         <text x="527" y="71" fill="#334155" font-size="10" text-anchor="middle">&amp; Collect Data</text>
 
-                                        <!-- Down arrow -->
+                                        <!-- Down arrow on right -->
                                         <line x1="527" y1="82" x2="527" y2="145" stroke="#334155" stroke-width="2"/><polygon points="527,145 522,137 532,137" fill="#334155"/>
 
-                                        <!-- Bottom Row -->
+                                        <!-- Bottom Row (Right to Left) -->
                                         <rect x="445" y="145" width="140" height="44" rx="6" fill="#fce7f3" stroke="#db2777" stroke-width="1.8"/>
                                         <text x="515" y="164" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">5. Analyze Data</text>
                                         <text x="515" y="178" fill="#334155" font-size="10" text-anchor="middle">&amp; Validate Results</text>
@@ -398,28 +205,28 @@
                                         <text x="92" y="164" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">7. New Questions</text>
                                         <text x="92" y="178" fill="#334155" font-size="10" text-anchor="middle">&amp; Future Scope</text>
 
-                                        <!-- Loop back arrow -->
+                                        <!-- Loop back arrow on left -->
                                         <line x1="80" y1="145" x2="80" y2="85" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3"/><polygon points="80,83 75,91 85,91" fill="#2563eb"/>
                                         <text x="300" y="214" fill="#475569" font-size="10" font-weight="bold" text-anchor="middle">Iterative Loop: Feedback from testing or publication leads to improved ideas and new research.</text>
                                     </svg>
                                 </div>
                                 <ol>
                                     <li><strong>Problem Identification:</strong> Spot a gap, weakness, or real-world problem that needs a solution.</li>
-                                    <li><strong>Literature Review:</strong> Study existing papers and patents to see what has already been done.</li>
-                                    <li><strong>Hypothesis &amp; Research Design:</strong> Plan the method, mathematical model, or prototype to test your idea.</li>
-                                    <li><strong>Data Collection &amp; Experimentation:</strong> Build the system, run tests/simulations, and record honest data.</li>
-                                    <li><strong>Analysis &amp; Validation:</strong> Compare results against baselines; if results fail, loop back and refine.</li>
-                                    <li><strong>Reporting &amp; Publication:</strong> Share findings in a journal, conference, or patent application.</li>
-                                    <li><strong>New Research Problems:</strong> Published results open fresh questions, restarting the cycle.</li>
+                                    <li><strong>Literature Review:</strong> Study existing papers and patents to understand what has already been done.</li>
+                                    <li><strong>Hypothesis &amp; Research Design:</strong> Plan the method, mathematical model, or prototype to test your proposed solution.</li>
+                                    <li><strong>Data Collection &amp; Experimentation:</strong> Build the system, run tests/simulations, and record honest measurements.</li>
+                                    <li><strong>Analysis &amp; Validation:</strong> Compare your results against existing methods; if results fail, loop back and refine the design.</li>
+                                    <li><strong>Reporting &amp; Publication:</strong> Share the final findings in a journal, conference, or patent application.</li>
+                                    <li><strong>New Research Problems:</strong> Published results open up fresh questions, starting the cycle again.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q7. Explain the three broad categories of developing and accessing knowledge in research with a diagram.</strong>
                             <div class="answer">
-                                <p>In engineering research, knowledge is developed through <strong>three interconnected categories (O-M-P)</strong>: <strong>Observation</strong>, <strong>Models</strong>, and <strong>Processes</strong>.</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg" style="max-width: 460px;">
+                                <p>In engineering research, new knowledge is developed and verified through <strong>three interconnected categories (O-M-P)</strong>: <strong>Observation</strong>, <strong>Models</strong>, and <strong>Processes (Methods/Algorithms)</strong>.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="190" viewBox="0 0 460 190" xmlns="http://www.w3.org/2000/svg" style="max-width: 460px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="230" y="18" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">Three Categories of Developing &amp; Accessing Knowledge</text>
                                         <rect x="155" y="32" width="150" height="40" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
                                         <text x="230" y="56" fill="#0f172a" font-size="11.5" font-weight="bold" text-anchor="middle">1. Observation</text>
@@ -435,40 +242,40 @@
                                     </svg>
                                 </div>
                                 <ol>
-                                    <li><strong>Observation:</strong> Gathering facts directly by watching, measuring, or experimenting on physical or software systems (e.g., sensor readings).</li>
-                                    <li><strong>Models:</strong> Simplified representations—equations, simulations, or block diagrams—built from observations to predict system behavior.</li>
-                                    <li><strong>Processes (Methods / Algorithms):</strong> Step-by-step procedures or algorithms developed to design, build, or optimize systems.</li>
+                                    <li><strong>Observation:</strong> Gathering facts directly by watching, measuring, or running experiments on physical or software systems (e.g., recording sensor readings or user behavior).</li>
+                                    <li><strong>Models:</strong> Simplified representations of a real system—such as mathematical equations, computer simulations, or block diagrams—built from observations to predict how the system will behave under new conditions.</li>
+                                    <li><strong>Processes (Methods / Algorithms):</strong> Step-by-step procedures, techniques, or algorithms developed to design, build, or optimize systems (e.g., a new sorting algorithm or manufacturing technique).</li>
                                 </ol>
-                                <p>They reinforce each other: observations build models, models guide better processes, and running processes yields new observations.</p>
+                                <p>These three categories support each other: observations help build accurate models, models guide the design of better processes, and running those processes produces new observations.</p>
                             </div>
                         </li>
                     </ul>
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Appeared Once</h3>
+                    <h4>Appeared Once</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q8. Explain the importance of practising ethics in engineering research.</strong>
                             <div class="answer">
-                                <p><strong>Research ethics</strong> are the moral rules and professional standards guiding honest, safe, and fair research. Practising ethics is vital because it:</p>
+                                <p><strong>Research ethics</strong> are the moral rules and professional standards that guide researchers to conduct honest, safe, and fair work. Practising ethics is vital because:</p>
                                 <ul>
-                                    <li><strong>Builds Public Trust:</strong> Society depends on engineering for bridges, medicines, aircraft, and AI; honest results keep people safe.</li>
-                                    <li><strong>Promotes Truth and Accuracy:</strong> Prevents fake data so future researchers build on reliable knowledge.</li>
-                                    <li><strong>Protects Human, Animal, and Environmental Safety:</strong> Ensures experiments do not cause harm.</li>
-                                    <li><strong>Ensures Fairness and Credit:</strong> Protects IP, gives proper author credit, and prevents idea theft.</li>
-                                    <li><strong>Prevents Waste of Money and Time:</strong> Stops researchers and taxpayers from wasting funds repeating fake experiments.</li>
+                                    <li><strong>Builds Public Trust:</strong> Society relies on engineering research for bridges, medicines, aircraft, and AI. Honest results keep people safe and confident in technology.</li>
+                                    <li><strong>Promotes Truth and Accuracy:</strong> Prevents fake data and false claims, ensuring future researchers build on reliable knowledge.</li>
+                                    <li><strong>Protects Human, Animal, and Environmental Safety:</strong> Ensures experiments do not harm participants, workers, or nature.</li>
+                                    <li><strong>Ensures Fairness and Credit:</strong> Protects intellectual property, gives proper credit to authors, and avoids stealing ideas.</li>
+                                    <li><strong>Prevents Waste of Money and Time:</strong> Stops universities and taxpayers from wasting funds trying to repeat fake experiments.</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q9. Explain the three ways to credit Research Contributions.</strong>
                             <div class="answer">
-                                <p>Contributions are credited in <strong>three standard ways</strong> depending on the level of involvement:</p>
+                                <p>Giving proper credit to everyone who helped in a study is a core rule of research ethics. Contributions are credited in <strong>three standard ways</strong> depending on the level of involvement:</p>
                                 <ol>
-                                    <li><strong>Authorship (Co-authorship):</strong> For major intellectual contributions—conceiving the idea, designing experiments, analyzing results, and writing the paper.</li>
-                                    <li><strong>Citation (Referencing):</strong> For crediting earlier published papers, books, datasets, or patents whose ideas or formulas were used.</li>
-                                    <li><strong>Written Acknowledgment:</strong> A short section at the end of a paper thanking supportive helpers—lab technicians, funding agencies, proofreaders, or advisers—who do not qualify for authorship.</li>
+                                    <li><strong>Authorship (Co-authorship):</strong> Given to people who made major intellectual contributions—conceiving the idea, designing experiments, analyzing results, and writing the paper.</li>
+                                    <li><strong>Citation (Referencing):</strong> Used to credit earlier published papers, books, datasets, or patents whose ideas, formulas, or figures were used or built upon in the current work.</li>
+                                    <li><strong>Written Acknowledgment:</strong> A dedicated section at the end of a paper used to thank supportive helpers—lab technicians, funding agencies, proofreaders, or colleagues who gave helpful suggestions—without qualifying for full authorship.</li>
                                 </ol>
                             </div>
                         </li>
@@ -477,40 +284,42 @@
             </div>
 
             <!-- ================= MODULE 2 ================= -->
-            <div id="module-2" class="module-group">
-                <h2 class="module-heading">MODULE 2</h2>
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px; margin-bottom: 20px;">
+                    MODULE 2
+                </h3>
 
                 <div class="frequency-group">
-                    <h3>Repeated 4 Times</h3>
+                    <h4>Repeated 4 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q1. Explain the steps / goals of conducting a Literature Review and Technical Reading in academic research.</strong>
                             <div class="answer">
-                                <p>A <strong>Literature Review</strong> is a systematic study of previously published papers, books, and patents on your topic. <strong>Technical Reading</strong> is the skill of reading scientific papers quickly and critically.</p>
+                                <p>A <strong>Literature Review</strong> is a careful study and summary of previously published papers, books, and patents on your research topic. <strong>Technical Reading</strong> is the skill of reading scientific papers quickly and critically to extract useful ideas.</p>
                                 <p><strong>Main Goals of a Literature Review:</strong></p>
                                 <ul>
                                     <li>Understand the current state of knowledge in your field.</li>
-                                    <li>Identify <strong>research gaps</strong> (unsolved problems or weaknesses in existing methods).</li>
-                                    <li>Avoid repeating work that has already been done.</li>
-                                    <li>Learn proven methods, datasets, and evaluation metrics.</li>
+                                    <li>Find <strong>research gaps</strong> (unsolved problems or weaknesses in existing methods).</li>
+                                    <li>Avoid wasting time repeating work that has already been done.</li>
+                                    <li>Learn proven methods, datasets, and evaluation metrics used by experts.</li>
                                 </ul>
-                                <p><strong>5 Steps of a Literature Review:</strong> (1) Define topic &amp; keywords &rarr; (2) Search trusted databases (IEEE, Scopus, Google Scholar) &rarr; (3) Filter relevant high-quality papers &rarr; (4) Read critically &amp; take notes &rarr; (5) Write a structured summary highlighting gaps.</p>
-                                <p><strong>Technical Reading (Three-Pass Method):</strong></p>
+                                <p><strong>Steps in Conducting a Literature Review:</strong> (1) Define your topic and keywords, (2) Search trusted databases (IEEE, Scopus, Google Scholar), (3) Filter and select relevant high-quality papers, (4) Read critically and take structured notes, and (5) Organize and write a clear summary highlighting gaps.</p>
+                                <p><strong>Steps for Effective Technical Reading (Three-Pass Method):</strong></p>
                                 <ol>
-                                    <li><strong>First Pass (Quick Scan – 5–10 mins):</strong> Read Title, Abstract, Headings, Figures, and Conclusion to judge relevance.</li>
-                                    <li><strong>Second Pass (Main Ideas):</strong> Read carefully, study diagrams/results, and note key references (skipping heavy proofs).</li>
-                                    <li><strong>Third Pass (Deep Critical Reading):</strong> Verify every assumption, formula, and experiment to spot limitations and improvement ideas.</li>
+                                    <li><strong>First Pass (Quick Scan – 5 to 10 mins):</strong> Read the Title, Abstract, Section Headings, Figures, and Conclusion to decide if the paper is relevant.</li>
+                                    <li><strong>Second Pass (Understand Main Ideas):</strong> Read carefully, look closely at diagrams and results, and note key references—skipping heavy proofs for now.</li>
+                                    <li><strong>Third Pass (Deep Critical Reading):</strong> Check every assumption, formula, and experiment in detail to spot strengths, limitations, and ideas for improvement.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q2. Explain Bibliographic Databases, Web of Science and search engines used for finding relevant literature.</strong>
                             <div class="answer">
-                                <p>Researchers rely on three specialized digital tools to find authentic, peer-reviewed literature:</p>
+                                <p>Researchers use specialized digital tools to find authentic, peer-reviewed research papers rather than relying on ordinary web searches:</p>
                                 <ol>
-                                    <li><strong>Bibliographic Databases:</strong> Organized online indexes of academic records (titles, authors, abstracts, citations, full-text links) such as <strong>IEEE Xplore</strong>, <strong>Scopus</strong>, <strong>ACM Digital Library</strong>, <strong>ScienceDirect</strong>, and <strong>PubMed</strong>. Support Boolean search (<code>AND</code>, <code>OR</code>, <code>NOT</code>) and year/subject filters.</li>
-                                    <li><strong>Web of Science (WoS):</strong> A prestigious subscription citation index by Clarivate covering strictly vetted, high-impact journals. Supports forward/backward citation tracking and powers <strong>Journal Citation Reports (JCR)</strong> and the <strong>Impact Factor</strong>.</li>
-                                    <li><strong>Academic Search Engines:</strong> Free web-wide crawlers like <strong>Google Scholar</strong>, <strong>Semantic Scholar</strong>, and <strong>CiteSeerX</strong>. Easy to use and cover theses/preprints, though users must verify whether a result is peer-reviewed.</li>
+                                    <li><strong>Bibliographic Databases:</strong> Organized online collections of published academic records (titles, authors, abstracts, citations, and links to full text). Popular engineering databases include <strong>IEEE Xplore</strong>, <strong>Scopus</strong>, <strong>ACM Digital Library</strong>, <strong>ScienceDirect</strong>, and <strong>PubMed</strong>. They allow advanced filtering by year, author, subject, and Boolean operators (<code>AND</code>, <code>OR</code>, <code>NOT</code>).</li>
+                                    <li><strong>Web of Science (WoS):</strong> A prestigious, subscription-based citation indexing platform maintained by Clarivate. It covers strictly vetted, high-impact journals across sciences, engineering, and social sciences. It lets researchers trace forward and backward citations and powers <strong>Journal Citation Reports (JCR)</strong> and the journal <strong>Impact Factor</strong>.</li>
+                                    <li><strong>Academic Search Engines:</strong> Free, web-wide tools that crawl publisher websites, university repositories, and preprints—most notably <strong>Google Scholar</strong>, <strong>Semantic Scholar</strong>, and <strong>CiteSeerX</strong>. They are easy to use and cover grey literature (theses, reports), though they include both peer-reviewed and non-reviewed sources, so researchers must verify quality carefully.</li>
                                 </ol>
                             </div>
                         </li>
@@ -518,23 +327,23 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 3 Times</h3>
+                    <h4>Repeated 3 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q3. Explain the impact of Title and Keywords on Citations.</strong>
                             <div class="answer">
-                                <p>A paper gets cited only when researchers can <strong>find it</strong> and immediately <strong>see its relevance</strong>.</p>
+                                <p>A research paper can only be cited if other researchers can <strong>find it</strong> and immediately <strong>understand its value</strong>. The <strong>Title</strong> and <strong>Keywords</strong> are the first things indexed by search engines and read by researchers.</p>
                                 <p><strong>Impact of the Title:</strong></p>
                                 <ul>
-                                    <li><strong>First Impression:</strong> Readers decide in seconds whether to open a paper from its title.</li>
-                                    <li><strong>Short &amp; Specific Wins:</strong> Clear titles stating the problem and method earn more citations than vague or overly long titles.</li>
-                                    <li><strong>Standard Terms:</strong> Avoiding unknown abbreviations ensures accurate search-engine matching.</li>
+                                    <li><strong>First Impression:</strong> Readers decide within seconds whether to open a paper based on its title.</li>
+                                    <li><strong>Clear &amp; Concise Titles Get More Citations:</strong> Short, specific titles that clearly state the problem and method attract more readers than overly long, vague, or overly clever titles.</li>
+                                    <li><strong>Avoid Unknown Abbreviations &amp; Jargon:</strong> Using standard domain terms ensures search engines match the paper accurately.</li>
                                 </ul>
                                 <p><strong>Impact of Keywords:</strong></p>
                                 <ul>
-                                    <li><strong>Search Discoverability:</strong> Databases (IEEE, Scopus, Google Scholar) match user queries directly against keywords.</li>
-                                    <li><strong>Wider Visibility:</strong> Picking 4–6 accurate keywords (including synonyms not already in the title) attracts cross-domain readers.</li>
-                                    <li><strong>Poor Keywords Hide Work:</strong> Overly broad words (e.g., "engineering") or obscure terms bury the paper in search results.</li>
+                                    <li><strong>Search Engine Discoverability:</strong> Databases like IEEE Xplore, Scopus, and Google Scholar match user queries against the paper's keywords.</li>
+                                    <li><strong>Wider Visibility:</strong> Choosing 4–6 accurate, widely used keywords (including synonyms not already in the title) helps researchers from related fields discover and cite the paper.</li>
+                                    <li><strong>Poor Keywords Hide Good Work:</strong> Using words that are too broad (e.g., "engineering") or too rare makes the paper invisible in searches, reducing its citation count.</li>
                                 </ul>
                             </div>
                         </li>
@@ -542,74 +351,69 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 2 Times</h3>
+                    <h4>Repeated 2 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q4. Explain how knowledge flows through a Citation Network with a suitable flow diagram.</strong>
                             <div class="answer">
-                                <p>A <strong>Citation Network</strong> is a directed graph connecting research papers through references. Each <strong>node</strong> is a paper, and each <strong>arrow</strong> shows how ideas flow from older work to newer work.</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 580 185" xmlns="http://www.w3.org/2000/svg" style="max-width: 580px;">
+                                <p>A <strong>Citation Network</strong> is a directed graph showing how research papers connect to one another through references. Each <strong>node</strong> represents a published paper, and each <strong>arrow</strong> represents a citation showing how ideas flow from older work to newer work.</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="185" viewBox="0 0 580 185" xmlns="http://www.w3.org/2000/svg" style="max-width: 580px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="290" y="16" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">Knowledge Flow in a Citation Network</text>
                                         <text x="80" y="36" fill="#64748b" font-size="10" font-weight="bold" text-anchor="middle">Past (Foundational)</text>
                                         <text x="290" y="36" fill="#64748b" font-size="10" font-weight="bold" text-anchor="middle">Present (Target Paper)</text>
                                         <text x="500" y="36" fill="#64748b" font-size="10" font-weight="bold" text-anchor="middle">Future (Follow-up)</text>
-
                                         <rect x="20" y="50" width="120" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
                                         <text x="80" y="70" fill="#0f172a" font-size="10" font-weight="bold" text-anchor="middle">Paper A (2018)</text>
                                         <rect x="20" y="110" width="120" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
                                         <text x="80" y="130" fill="#0f172a" font-size="10" font-weight="bold" text-anchor="middle">Paper B (2020)</text>
-
                                         <rect x="220" y="78" width="140" height="38" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
                                         <text x="290" y="95" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">Paper C (2023)</text>
                                         <text x="290" y="109" fill="#92400e" font-size="9" text-anchor="middle">(Current Research)</text>
-
                                         <rect x="440" y="50" width="120" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
                                         <text x="500" y="70" fill="#14532d" font-size="10" font-weight="bold" text-anchor="middle">Paper D (2025)</text>
                                         <rect x="440" y="110" width="120" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
                                         <text x="500" y="130" fill="#14532d" font-size="10" font-weight="bold" text-anchor="middle">Paper E (2026)</text>
-
                                         <line x1="140" y1="66" x2="218" y2="90" stroke="#2563eb" stroke-width="2"/><polygon points="218,90 209,83 207,93" fill="#2563eb"/>
                                         <line x1="140" y1="126" x2="218" y2="104" stroke="#2563eb" stroke-width="2"/><polygon points="218,104 207,101 209,111" fill="#2563eb"/>
                                         <line x1="360" y1="90" x2="438" y2="66" stroke="#16a34a" stroke-width="2"/><polygon points="438,66 427,63 429,73" fill="#16a34a"/>
                                         <line x1="360" y1="104" x2="438" y2="126" stroke="#16a34a" stroke-width="2"/><polygon points="438,126 429,119 427,129" fill="#16a34a"/>
-
                                         <text x="178" y="156" fill="#2563eb" font-size="9.5" font-weight="bold" text-anchor="middle">&larr; Backward Search (References)</text>
                                         <text x="405" y="156" fill="#16a34a" font-size="9.5" font-weight="bold" text-anchor="middle">Forward Search (Cited By) &rarr;</text>
                                         <text x="290" y="176" fill="#475569" font-size="9.5" text-anchor="middle">Arrows show Knowledge Flow from earlier foundational papers to newer research.</text>
                                     </svg>
                                 </div>
                                 <ul>
-                                    <li><strong>Backward Citation Tracking:</strong> Checking Paper C's reference list leads back to foundational papers (A, B).</li>
-                                    <li><strong>Forward Citation Tracking:</strong> Checking who later cited Paper C leads to newer improvements (D, E).</li>
-                                    <li><strong>Identifying Key Hubs:</strong> Heavily cited papers act as major knowledge hubs showing how a field evolved.</li>
+                                    <li><strong>Backward Citation Tracking:</strong> Looking at the reference list of Paper C leads you back to foundational papers (A and B) to understand the origin of an idea.</li>
+                                    <li><strong>Forward Citation Tracking:</strong> Checking who later cited Paper C leads you to newer improvements and follow-up studies (D and E).</li>
+                                    <li><strong>Identifying Key Papers:</strong> Papers with many incoming citations act as major "hubs" of knowledge, helping new researchers trace how a technology evolved over time.</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q5. Explain how existing knowledge acts as a foundation for new knowledge.</strong>
                             <div class="answer">
-                                <p>Every breakthrough builds on earlier work ("standing on the shoulders of giants"). Existing knowledge supports new research in five ways:</p>
+                                <p>No research starts completely from zero—every breakthrough is built on the work of earlier scientists and engineers ("standing on the shoulders of giants"). Existing knowledge supports new discoveries in five key ways:</p>
                                 <ol>
-                                    <li><strong>Reveals Research Gaps:</strong> Exposes unanswered questions, flaws, or bottlenecks to solve.</li>
-                                    <li><strong>Prevents Reinventing the Wheel:</strong> Avoids wasting time rediscovering known techniques.</li>
-                                    <li><strong>Provides Proven Baselines:</strong> Supplies standard datasets, formulas, and benchmarks for fair comparison.</li>
-                                    <li><strong>Inspires Cross-Domain Innovation:</strong> Applying an existing idea from one field (e.g., neural networks) to another (e.g., medical imaging).</li>
-                                    <li><strong>Supports Verification &amp; Refinement:</strong> Allows new studies to confirm, challenge, or update older theories.</li>
+                                    <li><strong>Reveals Research Gaps:</strong> Reading past studies exposes unanswered questions, flaws, or bottlenecks that new research can solve.</li>
+                                    <li><strong>Prevents Reinventing the Wheel:</strong> Keeps researchers from wasting years rediscovering techniques that already exist.</li>
+                                    <li><strong>Provides Proven Tools and Baselines:</strong> Gives standard datasets, mathematical formulas, and benchmarks to compare new solutions fairly.</li>
+                                    <li><strong>Inspires Cross-Domain Innovation:</strong> Combining an existing idea from one field (e.g., neural networks) with a problem in another (e.g., medical imaging) creates brand-new breakthroughs.</li>
+                                    <li><strong>Supports Verification and Refinement:</strong> Allows new studies to confirm, challenge, or update older theories as better technology becomes available.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q6. Explain the types of Citations that fail to achieve their goals and do not benefit the reader.</strong>
                             <div class="answer">
-                                <p>Poor citation practices mislead readers or waste their time:</p>
+                                <p>Good citations help readers verify claims and find useful background material. However, several poor citation habits fail this purpose and waste the reader's time:</p>
                                 <ol>
-                                    <li><strong>Spurious / Padding Citations:</strong> Adding irrelevant references just to make the bibliography look long.</li>
-                                    <li><strong>Biased Citations:</strong> Citing only papers that agree with you while hiding contradictory studies.</li>
-                                    <li><strong>Excessive Self-Citations:</strong> Repeatedly citing your own past papers merely to boost personal metrics.</li>
-                                    <li><strong>Secondary (Unverified) Citations:</strong> Copying a citation from another paper without reading the original source, spreading errors.</li>
-                                    <li><strong>Coercive / Flattery Citations:</strong> Adding references just to please an editor, reviewer, or senior colleague.</li>
-                                    <li><strong>Vague / Inaccessible Citations:</strong> Citing broken links, private notes, or huge books without page numbers.</li>
+                                    <li><strong>Spurious / Padding Citations:</strong> Adding irrelevant references just to make the reference list look long and impressive.</li>
+                                    <li><strong>Biased Citations:</strong> Citing only papers that agree with your conclusion while deliberately ignoring studies that contradict or outperform your method.</li>
+                                    <li><strong>Excessive Self-Citations:</strong> Repeatedly citing your own past papers when they are not truly needed, simply to boost your personal citation score.</li>
+                                    <li><strong>Secondary (Unverified) Citations:</strong> Copying a citation from someone else's paper without actually reading the original source—which often spreads misquotes and errors.</li>
+                                    <li><strong>Coercive / Flattery Citations:</strong> Adding references merely to please a journal editor, reviewer, or senior colleague.</li>
+                                    <li><strong>Vague or Inaccessible Citations:</strong> Citing broken links, private unpublished notes, or huge books without page numbers so the reader cannot verify the exact fact.</li>
                                 </ol>
                             </div>
                         </li>
@@ -617,21 +421,21 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Appeared Once</h3>
+                    <h4>Appeared Once</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q7. Differentiate between Citations and Attributions.</strong>
                             <div class="answer">
-                                <p>Both give credit to original creators, but serve slightly different roles:</p>
-                                <div class="table-wrap">
-                                    <table class="study-table">
+                                <p>Both <strong>citations</strong> and <strong>attributions</strong> give honest credit to original creators, but they are used in slightly different contexts:</p>
+                                <div style="overflow-x: auto; margin: 12px 0;">
+                                    <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse;">
                                         <thead>
                                             <tr><th>Feature</th><th>Citation</th><th>Attribution</th></tr>
                                         </thead>
                                         <tbody>
-                                            <tr><td><strong>Purpose</strong></td><td>Points to the published source of an idea, fact, or quote to prove accuracy and prevent plagiarism.</td><td>Credits the creator/owner of reused content (images, datasets, open-source code) and states license terms.</td></tr>
-                                            <tr><td><strong>Where Used</strong></td><td>Inside academic papers, theses, and reports (in-text + reference list).</td><td>Under figures, charts, photos, websites, or open-licensed works (e.g., CC-BY).</td></tr>
-                                            <tr><td><strong>Format</strong></td><td>Strict academic rules (IEEE, APA, MLA).</td><td>Flexible format: Title, Author, Source, License (TASL).</td></tr>
+                                            <tr><td><strong>Main Purpose</strong></td><td>Points the reader to the exact published source of an idea, fact, or quote to prove accuracy and prevent plagiarism.</td><td>Formally credits the original creator/owner of reused content (like images, datasets, diagrams, or open-source code) and states license terms.</td></tr>
+                                            <tr><td><strong>Where Used</strong></td><td>Inside academic papers, theses, and reports (in-text reference + reference list at the end).</td><td>Under figures, charts, photos, websites, or open-licensed works (e.g., Creative Commons CC-BY).</td></tr>
+                                            <tr><td><strong>Format</strong></td><td>Follows strict academic styles (IEEE, APA, MLA).</td><td>Flexible format mentioning Title, Author, Source, and License (TASL).</td></tr>
                                             <tr><td><strong>Example</strong></td><td>"Deep learning improves accuracy [1]."</td><td>"Image by J. Doe, licensed under CC BY 4.0."</td></tr>
                                         </tbody>
                                     </table>
@@ -641,15 +445,15 @@
                         <li>
                             <strong>Q8. Explain the common citation styles used by engineers during research with an example.</strong>
                             <div class="answer">
-                                <p>A <strong>citation style</strong> sets standard rules for formatting in-text references and bibliographies:</p>
+                                <p>A <strong>citation style</strong> is a standard set of rules for formatting in-text references and the final bibliography. Engineers most commonly use the following styles:</p>
                                 <ol>
-                                    <li><strong>IEEE Style (CS &amp; Electrical Engg.):</strong> Numbered square brackets <code>[1]</code> in order of appearance.
+                                    <li><strong>IEEE Style (Most Popular in Computer Science &amp; Electrical Engineering):</strong> Uses square-bracket numbers <code>[1]</code> in the text in the order sources appear, matched to a numbered reference list at the end.
                                         <br><em>Example:</em> <code>[1] A. Kumar and R. Sharma, "Smart Traffic Control Using IoT," IEEE Trans. Intell. Transp. Syst., vol. 24, no. 3, pp. 112–120, Mar. 2023.</code></li>
-                                    <li><strong>APA Style (Author-Year):</strong> Uses <code>(Author, Year)</code> in text and an alphabetical reference list.
+                                    <li><strong>APA Style (American Psychological Association – Author-Year):</strong> Uses <code>(Author, Year)</code> in the text and an alphabetical reference list. Common in interdisciplinary and software/HCI engineering.
                                         <br><em>Example:</em> <code>Kumar, A., &amp; Sharma, R. (2023). Smart traffic control using IoT. Journal of Smart Systems, 24(3), 112–120.</code></li>
-                                    <li><strong>ASME Style (Mechanical Engg.):</strong> Numbered brackets <code>[1]</code> with author surname first and year placed early/end per ASME rules.
+                                    <li><strong>ASME Style (American Society of Mechanical Engineers):</strong> Uses numbered brackets <code>[1]</code> similar to IEEE, with author surname first and year placed at the beginning or end per ASME journal rules.
                                         <br><em>Example:</em> <code>[1] Kumar, A., and Sharma, R., 2023, "Thermal Analysis of EV Batteries," ASME J. Heat Transfer, 145(2), pp. 45–52.</code></li>
-                                    <li><strong>ACM Style (Computing):</strong> Numbered brackets <code>[1]</code> with full author names and DOIs.</li>
+                                    <li><strong>ACM Style (Association for Computing Machinery):</strong> Uses numbered brackets <code>[1]</code> in text, full author names, and alphabetical or appearance-ordered reference lists with DOIs.</li>
                                 </ol>
                             </div>
                         </li>
@@ -658,19 +462,20 @@
             </div>
 
             <!-- ================= MODULE 3 ================= -->
-            <div id="module-3" class="module-group">
-                <h2 class="module-heading">MODULE 3</h2>
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px; margin-bottom: 20px;">
+                    MODULE 3
+                </h3>
 
                 <div class="frequency-group">
-                    <h3>Repeated 3 Times</h3>
+                    <h4>Repeated 3 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q1. Explain the process of obtaining / registering a Patent from the initial idea to the grant of patent.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">Unified 5-Step Registration Template</span>
-                                <p>Obtaining a <strong>Patent</strong> in India follows the standard 5-step IP registration flow (note that in Patents, <strong>publication happens before examination</strong>):</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg">
+                                <p>Obtaining a <strong>Patent</strong> in India follows the <strong>common 5-step IP registration process</strong> <em>(Note: in Patents, publication happens at 18 months before examination)</em>:</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="150" viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 620px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="310" y="18" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">Patent Registration Process (5-Step Flow)</text>
                                         <rect x="8" y="38" width="106" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
                                         <text x="61" y="59" fill="#0f172a" font-size="9.5" font-weight="bold" text-anchor="middle">1. Search &amp; Prep</text>
@@ -701,15 +506,15 @@
                                         <text x="560" y="74" fill="#166534" font-size="8.8" text-anchor="middle">20 Years Valid</text>
                                         <text x="560" y="87" fill="#166534" font-size="8.8" text-anchor="middle">(Annual Renewal)</text>
 
-                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Exam Tip: Patent is published at 18 months BEFORE examination; post-grant opposition allowed up to 1 year after grant.</text>
+                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Note: Patent is published at 18 months BEFORE exam; post-grant opposition allowed within 1 year of grant.</text>
                                     </svg>
                                 </div>
                                 <ol>
-                                    <li><strong>Search &amp; Preparation:</strong> Document the invention clearly and conduct a global <strong>Prior Art Search</strong> (Google Patents, Espacenet, InPASS) to confirm it is genuinely new.</li>
-                                    <li><strong>Filing the Application:</strong> Draft the specification and claims, and file either a <em>Provisional Application</em> (locks priority date; file Complete Spec within 12 months) or a <em>Complete Application</em> at the Indian Patent Office.</li>
-                                    <li><strong>Examination &amp; Objections:</strong> Examination is not automatic—file a <strong>Request for Examination (RFE)</strong> within 31 months (earlier 48 months). The Examiner checks novelty, inventive step, and utility, issuing a <strong>First Examination Report (FER)</strong>; reply to all objections within 6 months (plus hearing if needed).</li>
-                                    <li><strong>Publication &amp; Opposition:</strong> <em>(Published before examination)</em> The application is published in the Patent Journal after <strong>18 months</strong>. Anyone can file <strong>pre-grant opposition</strong> after publication, or <strong>post-grant opposition</strong> within 1 year of grant.</li>
-                                    <li><strong>Registration / Grant &amp; Validity:</strong> Once objections are cleared, the patent is granted for <strong>20 years</strong> from the filing date (non-renewable; kept active via annual renewal fees).</li>
+                                    <li><strong>Search &amp; Preparation:</strong> Document the invention clearly and run a global <strong>Prior Art Search</strong> (Google Patents, Espacenet, InPASS) to confirm it is genuinely new.</li>
+                                    <li><strong>Filing the Application:</strong> Draft the specification and claims, and file either a <em>Provisional Application</em> (locks priority date; file Complete Specification within 12 months) or a <em>Complete Application</em> at the Indian Patent Office.</li>
+                                    <li><strong>Examination &amp; Objections:</strong> Examination is not automatic—file a <strong>Request for Examination (RFE)</strong> within 31 months (earlier 48 months). The Examiner checks novelty, inventive step, and industrial utility and sends a <strong>First Examination Report (FER)</strong>; reply to all objections within 6 months (plus hearing if needed).</li>
+                                    <li><strong>Publication &amp; Opposition:</strong> <em>(Happens before examination)</em> Published in the Patent Journal after <strong>18 months</strong>. Anyone can file <strong>pre-grant opposition</strong> after publication, or <strong>post-grant opposition</strong> within 1 year of grant.</li>
+                                    <li><strong>Registration / Grant &amp; Validity:</strong> Once objections are resolved, the Patent Office grants the patent for <strong>20 years</strong> from the filing date (non-renewable; kept active by paying annual renewal fees).</li>
                                 </ol>
                             </div>
                         </li>
@@ -717,173 +522,183 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 2 Times</h3>
+                    <h4>Repeated 2 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q2. Define Intellectual Property (IP) and explain its types.</strong>
                             <div class="answer">
-                                <p><strong>Intellectual Property (IP)</strong> refers to creations of the human mind—inventions, books, software, logos, designs, and trade secrets. <strong>IPR</strong> are legal rights given to creators to protect and commercially benefit from their creations.</p>
+                                <p><strong>Intellectual Property (IP)</strong> refers to creations of the human mind—such as inventions, books, software, logos, product designs, and secret formulas. <strong>Intellectual Property Rights (IPR)</strong> are legal rights given to creators to protect and commercially benefit from their creations for a set period.</p>
                                 <p><strong>Major Types of Intellectual Property:</strong></p>
                                 <ol>
-                                    <li><strong>Patents:</strong> New, useful technical inventions (products/processes) — 20 years.</li>
-                                    <li><strong>Copyrights:</strong> Original creative works (books, music, films, software code) — Life + 60 years.</li>
-                                    <li><strong>Trademarks:</strong> Brand names, logos, slogans distinguishing goods/services — 10 years (renewable forever).</li>
-                                    <li><strong>Industrial Designs:</strong> Unique visual shape, pattern, or aesthetics of a product — 10 + 5 years.</li>
-                                    <li><strong>Geographical Indications (GI):</strong> Products tied to a specific region's quality/reputation (Darjeeling Tea, Mysore Silk) — 10 years (renewable forever).</li>
-                                    <li><strong>Trade Secrets:</strong> Confidential business info giving competitive edge (Coca-Cola formula, search algorithms).</li>
-                                    <li><strong>Semiconductor IC Layout-Designs &amp; Plant Varieties:</strong> Microchip circuit layouts and newly bred plant varieties.</li>
+                                    <li><strong>Patents:</strong> Protect new, useful technical inventions (products or processes) for 20 years (e.g., a new solar cell design).</li>
+                                    <li><strong>Copyrights:</strong> Protect original creative expressions like books, music, movies, paintings, and computer software code (life of author + 60 years in India).</li>
+                                    <li><strong>Trademarks:</strong> Protect brand identifiers such as names, logos, slogans, and symbols that distinguish one company's goods from another's (10 years, renewable forever).</li>
+                                    <li><strong>Industrial Designs:</strong> Protect the unique visual look, shape, pattern, or aesthetics of a manufactured product (10 + 5 years).</li>
+                                    <li><strong>Geographical Indications (GI):</strong> Identify products from a specific region with special qualities tied to that place (e.g., Darjeeling Tea, Mysore Silk; 10 years, renewable forever).</li>
+                                    <li><strong>Trade Secrets:</strong> Confidential business information giving a competitive edge (e.g., Coca-Cola recipe, Google's search ranking algorithm).</li>
+                                    <li><strong>Semiconductor IC Layout-Designs &amp; Plant Varieties:</strong> Protect microchip circuit layouts and newly bred plant varieties.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q3. Explain the role of Intellectual Property in the economic and cultural development of society.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">R-P-B-S Justification Template</span>
-                                <p>A strong IP system drives both <strong>economic growth</strong> and <strong>cultural progress</strong>:</p>
+                                <p>A strong IP system drives both <strong>economic growth</strong> and <strong>cultural progress</strong> (remember <strong>R-P-B-S</strong>):</p>
                                 <ol>
-                                    <li><strong>Rewards Creators &amp; Innovation:</strong> Legal protection motivates companies to invest in R&amp;D and ensures artists, writers, and developers earn fair royalties.</li>
-                                    <li><strong>Prevents Copying &amp; Promotes Fair Competition:</strong> Stops cheap counterfeits and piracy while enabling legal technology licensing and transfer.</li>
-                                    <li><strong>Boosts Economy, Investment &amp; Exports:</strong> Attracts foreign investors and startup funding, creates high-value jobs, and grows global exports (pharma, IT, GI goods).</li>
-                                    <li><strong>Society &amp; Cultural Heritage:</strong> GIs protect traditional crafts and rural artisans (Banarasi Sarees, Channapatna Toys), while patent disclosures publish technical knowledge for society to learn from.</li>
+                                    <li><strong>Rewards Creators &amp; Innovation:</strong> Legal protection motivates companies to invest heavily in R&amp;D and ensures artists, authors, and developers earn fair royalties from their work.</li>
+                                    <li><strong>Prevents Copying &amp; Promotes Fair Competition:</strong> Stops cheap counterfeits and piracy while enabling companies to license and transfer technology legally.</li>
+                                    <li><strong>Boosts Economy, Investment &amp; Exports:</strong> Attracts foreign investment and startup funding, creates high-value jobs, and grows global exports across pharma, IT, and GI-tagged goods.</li>
+                                    <li><strong>Society &amp; Cultural Heritage:</strong> GIs preserve traditional crafts and rural artisans (Banarasi Sarees, Channapatna Toys), while patent disclosures publish technical blueprints to help society learn and innovate further.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q4. Explain the history / major amendments in Intellectual Property laws and acts in India.</strong>
                             <div class="answer">
-                                <p>India's IP laws evolved from colonial statutes into a modern WTO TRIPS-compliant system:</p>
+                                <p>India's IP legal framework evolved from colonial-era statutes into a modern, globally compliant system aligned with the WTO TRIPS Agreement:</p>
                                 <ol>
-                                    <li><strong>Early Patent Era (1856 – 1911):</strong> First Indian patent law in <strong>1856</strong> (14-year exclusive privileges), replaced by the <strong>Indian Patents and Designs Act, 1911</strong>.</li>
-                                    <li><strong>The Patents Act, 1970:</strong> Based on the Ayyangar Committee Report; allowed only <em>process patents</em> for food and medicines, helping India become a global hub for affordable generic drugs.</li>
-                                    <li><strong>Three TRIPS-Compliant Patent Amendments:</strong>
+                                    <li><strong>Early Patent Era (1856 – 1911):</strong> The first Indian patent law was enacted in <strong>1856</strong> (14-year exclusive privileges), later replaced by the <strong>Indian Patents and Designs Act, 1911</strong>.</li>
+                                    <li><strong>The Patents Act, 1970:</strong> Based on the Ayyangar Committee Report, this landmark Act allowed only <em>process patents</em> (not product patents) for food and pharmaceuticals, helping India grow into a world leader in affordable generic medicines.</li>
+                                    <li><strong>Major TRIPS-Compliant Patent Amendments:</strong>
                                         <ul>
-                                            <li><strong>1999:</strong> Introduced "Mailbox" facility for pharma/agrochemicals and Exclusive Marketing Rights (EMRs).</li>
-                                            <li><strong>2002:</strong> Uniform <strong>20-year</strong> patent term, 18-month publication, software with technical effect.</li>
-                                            <li><strong>2005:</strong> Re-introduced <strong>product patents</strong> for medicines/food/chemicals, plus <strong>Section 3(d)</strong> to stop drug "evergreening".</li>
+                                            <li><strong>1999 Amendment:</strong> Introduced the "Mailbox" facility for pharma/agrochemicals and Exclusive Marketing Rights (EMRs).</li>
+                                            <li><strong>2002 Amendment:</strong> Extended uniform patent term to <strong>20 years</strong>, introduced 18-month publication, and recognized software with technical effect.</li>
+                                            <li><strong>2005 Amendment:</strong> Re-introduced <strong>product patents</strong> for medicines, food, and chemicals, while adding Section 3(d) to prevent "evergreening" of old drugs.</li>
                                         </ul>
                                     </li>
-                                    <li><strong>Other Major Indian IP Acts:</strong> Copyright Act (1957, updated 2012), Trade Marks Act (1999), GI Act (1999), Designs Act (2000), Semiconductor IC Layout-Design Act (2000), and <strong>National IPR Policy, 2016</strong> ("Creative India; Innovative India").</li>
+                                    <li><strong>Other Major Indian IP Acts:</strong> <strong>Copyright Act, 1957</strong> (updated 2012), <strong>Trade Marks Act, 1999</strong>, <strong>Geographical Indications Act, 1999</strong>, <strong>Designs Act, 2000</strong>, <strong>Semiconductor IC Layout-Design Act, 2000</strong>, and the <strong>National IPR Policy, 2016</strong> ("Creative India; Innovative India").</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q5. Explain the requirements for obtaining patent protection, including patentable and non-patentable inventions.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">N-F-E-P Eligibility Template</span>
-                                <p>To qualify for a patent, an invention must satisfy <strong>four requirements</strong>:</p>
+                                <p>To qualify for a patent, an invention must satisfy <strong>four requirements</strong> (remember <strong>N-F-E-P</strong>):</p>
                                 <ol>
-                                    <li><strong>Newness (Novelty) &amp; Inventive Step:</strong> Must be completely new worldwide (not in prior art) and non-obvious to a skilled expert.</li>
-                                    <li><strong>Fixed / Sufficient Disclosure &amp; Industrial Utility:</strong> Must be practical for industry and described clearly enough for a skilled person to build it.</li>
-                                    <li><strong>Core Excluded Matter (Section 3 — Non-Patentable):</strong> Natural laws/scientific theories, mathematical/business methods, <strong>computer programs per se</strong>, agriculture/medical treatment methods, mere new forms of known substances without better efficacy (Sec 3(d)), and traditional knowledge.</li>
+                                    <li><strong>Newness (Novelty) &amp; Inventive Step:</strong> Must be completely new worldwide (not in prior art) and involve a genuine technical advance non-obvious to a skilled expert.</li>
+                                    <li><strong>Fixed / Sufficient Disclosure &amp; Industrial Applicability:</strong> Must be practical for industry and explained clearly enough for a skilled person to build it.</li>
+                                    <li><strong>Excluded Core Matter (Section 3 — Non-Patentable):</strong> Natural laws/scientific theories, mathematical/business methods, <strong>computer programs per se</strong> (pure software without technical effect), agriculture/medical treatment methods, mere new forms of known substances without better efficacy (Section 3(d)), and traditional knowledge.</li>
                                     <li><strong>Public Policy Exclusions (Sections 3 &amp; 4):</strong> Inventions harmful to morality, health, or environment, and inventions relating to <strong>atomic energy</strong> (Section 4).</li>
                                 </ol>
-                                <p><strong>Patentable Inventions:</strong> New machines, devices, chemical compounds, manufacturing processes, and hardware/technical solutions solving real industrial problems.</p>
+                                <p><strong>Patentable Inventions:</strong> New machines, devices, chemical compounds, manufacturing processes, improved hardware, and technical solutions solving real industrial problems.</p>
                             </div>
                         </li>
                     </ul>
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Appeared Once</h3>
+                    <h4>Appeared Once</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q6. Explain the key aspects of Patent Law.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">U-S-M-T Rights Template</span>
-                                <p><strong>Patent Law</strong> balances inventor rewards with public welfare:</p>
+                                <p><strong>Patent Law</strong> balances inventor rewards with public welfare through four core principles (remember <strong>U-S-M-T</strong>):</p>
                                 <ol>
-                                    <li><strong>Exclusive Negative Right (Use &amp; Stop Others):</strong> Lets the owner stop others from making, using, selling, or importing the invention without permission (strictly <strong>territorial</strong>—Indian patent covers India only).</li>
-                                    <li><strong>First-to-File &amp; Enforcement (Sue):</strong> The first person to file gets the right and can sue infringers for injunctions and damages.</li>
-                                    <li><strong>Monetization &amp; Compulsory Licensing:</strong> Owner can license/assign the patent; however, in public emergencies or if life-saving drugs are unaffordable, the government can grant a <strong>Compulsory License</strong> to third parties on fair royalty terms.</li>
-                                    <li><strong>Time-Bound Quid Pro Quo:</strong> A temporary <strong>20-year</strong> monopoly in exchange for publicly disclosing full technical details.</li>
+                                    <li><strong>Use Exclusively (Negative &amp; Territorial Right):</strong> Lets the owner <em>stop others</em> from making, using, selling, or importing the invention without permission—valid only inside the country where granted.</li>
+                                    <li><strong>Sue &amp; First-to-File Rule:</strong> The first person to file gets the right and can take legal action (injunctions and damages) against infringers.</li>
+                                    <li><strong>Monetize &amp; Compulsory Licensing:</strong> Owner can license or sell the patent; however, in public emergencies or if a life-saving drug is unaffordable/unavailable, the government can grant a <strong>Compulsory License</strong> to third parties on fair royalty terms.</li>
+                                    <li><strong>Time-Bound Quid Pro Quo:</strong> A temporary <strong>20-year</strong> monopoly in exchange for publicly disclosing full technical details of the invention.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q7. Explain the assessment of Novelty in patenting.</strong>
                             <div class="answer">
-                                <p><strong>Novelty</strong> means an invention was never disclosed publicly anywhere in the world before the filing/priority date. Examiners compare claims against all <strong>Prior Art</strong>.</p>
+                                <p><strong>Novelty</strong> means an invention has never been disclosed to the public anywhere in the world before the patent's filing (or priority) date. Patent examiners assess novelty by comparing the invention's claims against all existing <strong>Prior Art</strong>.</p>
                                 <ul>
-                                    <li><strong>Prior Art Sources:</strong> Earlier patents, papers, books, websites, lectures, videos, or publicly sold products anywhere worldwide.</li>
-                                    <li><strong>Anticipation Test:</strong> If a <em>single</em> prior-art source already discloses every feature, the invention is "anticipated" and lacks novelty.</li>
-                                    <li><strong>Keep Secret Before Filing:</strong> Even the inventor's own published paper or blog post before filing destroys novelty.</li>
-                                    <li><strong>12-Month Grace Period (India):</strong> Allowed only in narrow exceptions—government-notified exhibitions, learned society papers, or unauthorized confidential leaks.</li>
+                                    <li><strong>What Counts as Prior Art?</strong> Earlier patents, research papers, books, websites, public lectures, YouTube videos, or products already sold or used openly anywhere in the world.</li>
+                                    <li><strong>Anticipation Test:</strong> If a <em>single</em> prior-art document already describes every feature of the invention, the invention is "anticipated" and <strong>lacks novelty</strong> (cannot be patented).</li>
+                                    <li><strong>Importance of Secrecy Before Filing:</strong> Even the inventor's <em>own</em> blog post, paper, or product launch before filing can destroy novelty.</li>
+                                    <li><strong>Limited Grace Period Exceptions:</strong> Under Indian law, a narrow 12-month grace period applies only in special cases—display at a government-notified exhibition, reading a paper before a learned society, or unauthorized leakage breaching confidentiality.</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q8. Explain the different types of Patent Applications.</strong>
                             <div class="answer">
+                                <p>Depending on the stage of invention and target countries, an inventor can choose from the following types of patent applications:</p>
                                 <ol>
-                                    <li><strong>Provisional Application:</strong> Early, low-cost filing to lock a priority date; gives <strong>12 months</strong> to file Complete Spec.</li>
-                                    <li><strong>Ordinary (Complete) Application:</strong> Direct full filing in India with complete details and claims.</li>
-                                    <li><strong>Convention Application:</strong> Filed in India within <strong>12 months</strong> of a first filing in a Paris Convention country.</li>
-                                    <li><strong>PCT International Application:</strong> Single international filing preserving rights across 150+ countries.</li>
-                                    <li><strong>PCT National Phase Application:</strong> Entering India within <strong>31 months</strong> of the PCT priority date.</li>
-                                    <li><strong>Patent of Addition:</strong> For improvements to an existing patent (no extra renewal fee; expires with main patent).</li>
-                                    <li><strong>Divisional Application:</strong> Splits one application containing multiple distinct inventions into separate applications.</li>
+                                    <li><strong>Provisional Application:</strong> A quick, low-cost preliminary filing used when the invention is still being perfected. Locks an early <strong>priority date</strong> and gives <strong>12 months</strong> to file the Complete Specification.</li>
+                                    <li><strong>Ordinary (Non-Provisional / Complete) Application:</strong> Filed directly with full technical details and claims when ready, without claiming priority from an earlier foreign filing.</li>
+                                    <li><strong>Convention Application:</strong> Filed in India within <strong>12 months</strong> of filing a first application in another Paris Convention member country to retain the original filing date.</li>
+                                    <li><strong>PCT International Application:</strong> A single international filing under the Patent Cooperation Treaty preserving the right to seek patents in 150+ member countries simultaneously.</li>
+                                    <li><strong>PCT National Phase Application:</strong> Entering India (within <strong>31 months</strong> of the priority date) after filing a PCT international application.</li>
+                                    <li><strong>Patent of Addition:</strong> Filed for an improvement or modification to an already patented/pending invention (no separate renewal fee; expires with the main patent).</li>
+                                    <li><strong>Divisional Application:</strong> Filed when a single application accidentally covers two or more distinct inventions and needs to be split into separate applications.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q9. Explain the different parts of a Patent Application, with emphasis on the importance of Claims.</strong>
                             <div class="answer">
-                                <p><strong>Parts of a Complete Patent Specification:</strong> (1) Title, (2) Field &amp; Background, (3) Summary/Objects, (4) Drawings/Diagrams, (5) Detailed Description, (6) Abstract (&lt;150 words), and (7) <strong>Claims</strong>.</p>
-                                <p><strong>Why Claims Are Most Important:</strong></p>
+                                <p>A complete patent specification is a structured technical-legal document containing the following parts:</p>
+                                <ol>
+                                    <li><strong>Title:</strong> A short, clear name describing the invention.</li>
+                                    <li><strong>Field &amp; Background of Invention:</strong> Explains the technical area, existing solutions (prior art), and the problem being solved.</li>
+                                    <li><strong>Summary / Objects of Invention:</strong> Briefly highlights the main advantages and objectives of the invention.</li>
+                                    <li><strong>Drawings / Diagrams:</strong> Clear labeled sketches illustrating how the device or process works.</li>
+                                    <li><strong>Detailed Description:</strong> Full step-by-step technical explanation so a skilled person can replicate the invention.</li>
+                                    <li><strong>Abstract:</strong> A short summary (usually under 150 words) used for database searching.</li>
+                                    <li><strong>Claims (Most Critical Part):</strong> Numbered legal statements placed at the end defining the exact boundaries of what is protected.</li>
+                                </ol>
+                                <p><strong>Why Claims Are So Important:</strong></p>
                                 <ul>
-                                    <li>Claims act like a <strong>"legal fence around land"</strong>—everything inside is protected; anything outside can be copied freely.</li>
-                                    <li>Courts inspect Claims strictly to judge <strong>patent infringement</strong>.</li>
-                                    <li>Includes <strong>Independent Claims</strong> (broad core invention) and <strong>Dependent Claims</strong> (narrower fallback details).</li>
+                                    <li>Claims act like the <strong>"fence around a piece of land"</strong>—anything inside the claims is legally protected; anything left outside can be copied freely by competitors.</li>
+                                    <li>Courts look strictly at the Claims to decide whether someone has committed <strong>patent infringement</strong>.</li>
+                                    <li>Claims include <strong>Independent Claims</strong> (broad core invention) and <strong>Dependent Claims</strong> (narrower fallback details that add extra protection).</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q10. Explain the major steps involved in Patent Registration, including Prior Art Search, choice of application and pre-grant opposition.</strong>
                             <div class="answer">
+                                <p>While patent registration follows the 5-step process from search to grant, three decision and verification stages are especially important:</p>
                                 <ol>
-                                    <li><strong>Prior Art Search:</strong> Searching patent databases (Google Patents, Espacenet, InPASS) and journals before filing to verify novelty and refine claims.</li>
-                                    <li><strong>Choice of Application:</strong> Picking the right route—<em>Provisional</em> (prototype still evolving), <em>Ordinary Complete</em> (ready for India), <em>Convention</em> (within 12 months abroad), or <em>PCT</em> (global multi-country filing within 31 months).</li>
-                                    <li><strong>Pre-Grant Opposition (Section 25(1)):</strong> After 18-month publication and <em>before</em> grant, <strong>any person</strong> can oppose the patent on grounds like lack of novelty, obviousness, non-patentability, or wrongful acquisition; the applicant gets a chance to reply before the Controller decides.</li>
+                                    <li><strong>Prior Art Search:</strong> Before spending money on drafting and filing, the inventor searches patent databases (Google Patents, Espacenet, InPASS, USPTO) and journals to verify novelty, refine claims, and avoid rejection.</li>
+                                    <li><strong>Choice of Application:</strong> Picking the right route based on readiness and goals—<em>Provisional</em> (prototype testing ongoing), <em>Ordinary Complete</em> (ready for India), <em>Convention</em> (entering foreign countries within 12 months), or <em>PCT</em> (global multi-country protection within 31 months).</li>
+                                    <li><strong>Pre-Grant Opposition (Section 25(1)):</strong> After publication (at 18 months) and <em>before</em> grant, <strong>any person</strong> can file a written opposition arguing lack of novelty, obviousness, non-patentable subject matter, or wrongful acquisition. The applicant gets a fair chance to respond before the Controller decides.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q11. Explain the circumstances in which an Indian resident may not be required to file a patent application first in India before seeking protection in another country.</strong>
                             <div class="answer">
-                                <p>Under <strong>Section 39 of the Indian Patents Act</strong>, Indian residents must normally file in India first (for national security). Two legal exceptions allow filing abroad:</p>
+                                <p>Under <strong>Section 39 of the Indian Patents Act</strong>, an Indian resident normally cannot file directly abroad without first filing in India (to protect national security). However, an Indian resident is <strong>exempt</strong> under two legal circumstances:</p>
                                 <ol>
-                                    <li><strong>Foreign Filing License (FFL) via Form 25:</strong> Requesting prior written permission from the Controller of Patents, normally granted within <strong>21 days</strong> if unrelated to defense or atomic energy.</li>
-                                    <li><strong>Six-Week Waiting Rule:</strong> If already filed in India and <strong>6 weeks</strong> pass with no government secrecy direction, the inventor may freely file abroad.</li>
+                                    <li><strong>Obtaining a Foreign Filing License (FFL) / Prior Written Permission:</strong> Applying to the Controller of Patents via <strong>Form 25</strong> for permission to file abroad directly—normally granted within <strong>21 days</strong> if unrelated to defense or atomic energy.</li>
+                                    <li><strong>Six-Week Waiting Rule (When Filed in India First):</strong> If already filed in India and <strong>6 weeks</strong> pass with <em>no secrecy direction</em> from the government, the inventor is free to file abroad without separate permission.</li>
                                 </ol>
+                                <p>Violating Section 39 without permission can lead to abandoning the Indian application, fines, or imprisonment.</p>
                             </div>
                         </li>
                         <li>
                             <strong>Q12. Explain the strategies involved in the commercialization of a patent.</strong>
                             <div class="answer">
+                                <p>A patent only earns money when turned into real products or business deals. Five main <strong>commercialization strategies</strong> are used:</p>
                                 <ol>
-                                    <li><strong>In-House Manufacturing &amp; Direct Sale:</strong> Build and sell directly (100% profit, high capital needed).</li>
-                                    <li><strong>Licensing:</strong> Permit others to use the patent for upfront fees + <strong>royalties</strong> (<em>Exclusive</em>, <em>Non-Exclusive</em>, or <em>Cross-Licensing</em>).</li>
-                                    <li><strong>Assignment (Outright Sale):</strong> Permanently transfer full ownership for a lump-sum payment.</li>
-                                    <li><strong>Joint Venture / Partnership:</strong> Partner with an established firm for manufacturing and distribution.</li>
-                                    <li><strong>Spin-Off Startup &amp; VC Funding:</strong> Use the patent as core IP to raise angel/VC investment.</li>
+                                    <li><strong>In-House Manufacturing &amp; Direct Sale:</strong> Building and selling the product directly to keep 100% of profits (high reward, high capital needed).</li>
+                                    <li><strong>Licensing:</strong> Permitting another company to make/sell the invention for upfront fees and ongoing <strong>royalties</strong> (<em>Exclusive</em>, <em>Non-Exclusive</em>, or <em>Cross-Licensing</em>).</li>
+                                    <li><strong>Assignment (Outright Sale):</strong> Permanently transferring full ownership for a one-time lump-sum payment.</li>
+                                    <li><strong>Joint Venture / Strategic Partnership:</strong> Teaming up with an established company for manufacturing and distribution while contributing the patented technology.</li>
+                                    <li><strong>Spin-Off Startup &amp; Venture Capital:</strong> Using the patent as a core asset to raise angel/VC funding and scale a new company.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q13. Explain Utility Models and how they differ from Patents.</strong>
                             <div class="answer">
-                                <p>A <strong>Utility Model ("Petty Patent")</strong> protects small, incremental practical improvements to physical products (available in Germany, China, Japan, South Korea—not currently in India).</p>
-                                <div class="table-wrap">
-                                    <table class="study-table">
+                                <p>A <strong>Utility Model</strong> (often called a <strong>"Petty Patent"</strong> or "Short-Term Patent") is an IP right offered in many countries (Germany, China, Japan, South Korea—not currently in India) to protect small, incremental technical improvements to physical products or tools.</p>
+                                <div style="overflow-x: auto; margin: 12px 0;">
+                                    <table border="1" cellpadding="6" cellspacing="0" style="width: 100%; border-collapse: collapse;">
                                         <thead>
-                                            <tr><th>Feature</th><th>Patent</th><th>Utility Model</th></tr>
+                                            <tr><th>Feature</th><th>Patent</th><th>Utility Model (Petty Patent)</th></tr>
                                         </thead>
                                         <tbody>
-                                            <tr><td><strong>Inventive Step</strong></td><td>High (strict non-obviousness)</td><td>Lower (minor practical improvements)</td></tr>
-                                            <tr><td><strong>Subject Matter</strong></td><td>Products and processes</td><td>Physical products/devices only</td></tr>
-                                            <tr><td><strong>Duration</strong></td><td>20 years</td><td>6 to 10 years</td></tr>
-                                            <tr><td><strong>Examination</strong></td><td>Strict substantive exam (2–5 yrs)</td><td>Formal check only (months)</td></tr>
-                                            <tr><td><strong>Cost</strong></td><td>Higher fees</td><td>Much cheaper (ideal for SMEs)</td></tr>
+                                            <tr><td><strong>Inventive Step Needed</strong></td><td>High (strict non-obviousness test)</td><td>Lower (protects minor practical improvements)</td></tr>
+                                            <tr><td><strong>Subject Matter</strong></td><td>Both products and processes</td><td>Usually physical products/devices only (not processes)</td></tr>
+                                            <tr><td><strong>Duration of Protection</strong></td><td>20 years from filing date</td><td>Shorter: typically 6 to 10 years</td></tr>
+                                            <tr><td><strong>Examination &amp; Speed</strong></td><td>Strict substantive examination (takes 2–5 years)</td><td>Minimal/formal check only (granted in months)</td></tr>
+                                            <tr><td><strong>Cost</strong></td><td>Higher filing, attorney, and renewal fees</td><td>Much cheaper; ideal for SMEs and startups</td></tr>
                                         </tbody>
                                     </table>
                                 </div>
@@ -894,19 +709,20 @@
             </div>
 
             <!-- ================= MODULE 4 ================= -->
-            <div id="module-4" class="module-group">
-                <h2 class="module-heading">MODULE 4</h2>
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px; margin-bottom: 20px;">
+                    MODULE 4
+                </h3>
 
                 <div class="frequency-group">
-                    <h3>Repeated 5 Times</h3>
+                    <h4>Repeated 5 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q1. Explain the process / steps involved in Trademark Registration using a flowchart.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">Unified 5-Step Registration Template</span>
-                                <p><strong>Trademark Registration</strong> under the Trade Marks Act, 1999 follows the same 5-step flow:</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg">
+                                <p><strong>Trademark Registration</strong> under the Trade Marks Act, 1999 follows the <strong>common 5-step IP registration process</strong>:</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="150" viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 620px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="310" y="18" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">Trademark Registration Process (5-Step Flow)</text>
                                         <rect x="8" y="38" width="106" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
                                         <text x="61" y="59" fill="#0f172a" font-size="9.5" font-weight="bold" text-anchor="middle">1. Search &amp; Prep</text>
@@ -937,14 +753,14 @@
                                         <text x="560" y="74" fill="#166534" font-size="8.8" text-anchor="middle">Certificate (&reg;)</text>
                                         <text x="560" y="87" fill="#166534" font-size="8.8" text-anchor="middle">10 Yrs (Forever)</text>
 
-                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Once registered, use the &reg; symbol and renew indefinitely every 10 years.</text>
+                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Once registered, the owner can use the &reg; symbol and renew indefinitely every 10 years.</text>
                                     </svg>
                                 </div>
                                 <ol>
-                                    <li><strong>Search &amp; Preparation:</strong> Run a <strong>Trademark Search</strong> on the IP India database across the <strong>45 Nice Classes</strong> to confirm no identical or confusingly similar mark exists.</li>
-                                    <li><strong>Filing the Application:</strong> Submit <strong>Form TM-A</strong> online/offline with the mark, class of goods/services, and fee (you can start using the <code>&trade;</code> symbol).</li>
-                                    <li><strong>Examination &amp; Objections:</strong> Logos receive a <strong>Vienna Code</strong>. The Examiner checks distinctiveness and similarity and sends an Examination Report; reply within 30 days and attend a hearing if required.</li>
-                                    <li><strong>Publication &amp; Opposition:</strong> Accepted marks are published in the <strong>Trademarks Journal</strong> for <strong>4 months</strong>; any third party may file a Notice of Opposition during this window.</li>
+                                    <li><strong>Search &amp; Preparation:</strong> Run a <strong>Trademark Search</strong> on the online IP India database across the <strong>45 Nice Classes</strong> to confirm no identical or confusingly similar brand exists.</li>
+                                    <li><strong>Filing the Application:</strong> Submit <strong>Form TM-A</strong> with the mark, applicant details, class of goods/services, and prescribed fee (you can now start using the <code>&trade;</code> symbol).</li>
+                                    <li><strong>Examination &amp; Objections:</strong> Logos/figurative marks receive a <strong>Vienna Code</strong>. The Examiner reviews distinctiveness and similarity and issues an Examination Report; submit a written reply within 30 days and attend a hearing if needed.</li>
+                                    <li><strong>Publication &amp; Opposition:</strong> Once accepted, the mark is advertised in the <strong>Trademarks Journal</strong> for <strong>4 months</strong>, during which any third party can file a Notice of Opposition.</li>
                                     <li><strong>Registration / Grant &amp; Validity:</strong> If unopposed (or opposition is won), the Registration Certificate is issued and you can use <code>&reg;</code>. Valid for <strong>10 years</strong>, renewable <strong>indefinitely</strong> every 10 years.</li>
                                 </ol>
                             </div>
@@ -953,15 +769,14 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 3 Times</h3>
+                    <h4>Repeated 3 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q2. Explain the process / steps involved in Copyright Registration.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">Unified 5-Step Registration Template</span>
-                                <p>Copyright exists automatically upon creation, but official registration gives strong legal proof in court using the same 5-step flow (note: <strong>no journal publication; 30-day wait happens before exam</strong>):</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg">
+                                <p>Although copyright exists automatically upon creation, official registration provides strong legal proof of ownership in court and follows the <strong>common 5-step IP registration process</strong> <em>(Note: no journal publication; the 30-day objection wait happens before examination)</em>:</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="150" viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 620px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="310" y="18" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">Copyright Registration Process (5-Step Flow)</text>
                                         <rect x="8" y="38" width="106" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
                                         <text x="61" y="59" fill="#0f172a" font-size="9.5" font-weight="bold" text-anchor="middle">1. Search &amp; Prep</text>
@@ -992,15 +807,15 @@
                                         <text x="560" y="74" fill="#166534" font-size="8.8" text-anchor="middle">ROC Certificate</text>
                                         <text x="560" y="87" fill="#166534" font-size="8.8" text-anchor="middle">Life + 60 Yrs</text>
 
-                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">ROC = Register of Copyrights (Prima facie legal proof of ownership; 60 yrs for films/sound recordings).</text>
+                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">ROC = Register of Copyrights (Prima facie legal evidence of ownership; 60 yrs for films/sound recordings).</text>
                                     </svg>
                                 </div>
                                 <ol>
-                                    <li><strong>Search &amp; Preparation:</strong> Prepare copies of the original work, Statement of Particulars, and NOC (if author and applicant differ). <em>(No prior novelty search is needed.)</em></li>
-                                    <li><strong>Filing the Application:</strong> File <strong>Form XIV</strong> with the work and fee at the Copyright Office; a unique <strong>Diary Number</strong> is generated.</li>
-                                    <li><strong>Examination &amp; Objections:</strong> An Examiner inspects the form for errors/missing documents; if a Discrepancy Letter is sent, reply within 30 days (hearing if needed).</li>
+                                    <li><strong>Search &amp; Preparation:</strong> Prepare copies of the original work, Statement of Particulars, and NOC (if author and applicant differ). <em>(No prior novelty search is required.)</em></li>
+                                    <li><strong>Filing the Application:</strong> Submit <strong>Form XIV</strong> with the work and fee to the Copyright Office; a unique <strong>Diary Number</strong> is issued acknowledging receipt.</li>
+                                    <li><strong>Examination &amp; Objections:</strong> An Examiner inspects the application for errors or missing documents; if a Discrepancy Letter is sent, the applicant must reply within 30 days (hearing if needed).</li>
                                     <li><strong>Publication &amp; Opposition:</strong> <em>(No journal publication; happens before examination)</em> A mandatory <strong>30-day waiting period</strong> follows the Diary Number so anyone claiming ownership can file an objection.</li>
-                                    <li><strong>Registration / Grant &amp; Validity:</strong> Entered in the <strong>Register of Copyrights (ROC)</strong> and Certificate is issued. Valid for <strong>author's lifetime + 60 years</strong> (60 years from publication for films and sound recordings).</li>
+                                    <li><strong>Registration / Grant &amp; Validity:</strong> Once cleared, the work is entered in the <strong>Register of Copyrights (ROC)</strong> and a Certificate is issued. Valid for <strong>author's lifetime + 60 years</strong> (60 years from publication for films and sound recordings).</li>
                                 </ol>
                             </div>
                         </li>
@@ -1008,41 +823,41 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 2 Times</h3>
+                    <h4>Repeated 2 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q3. Explain the criteria that an original work must meet to qualify for Copyright Protection.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">N-F-E-P Eligibility Template</span>
+                                <p>To qualify for copyright protection, a creative work must satisfy <strong>four criteria</strong> (remember <strong>N-F-E-P</strong>):</p>
                                 <ol>
-                                    <li><strong>Newness / Originality:</strong> Must be independently created by the author (not copied) with at least minimal creativity or skill.</li>
-                                    <li><strong>Fixed in a Tangible Form:</strong> Must be recorded permanently—written on paper, saved as a digital file, painted, or recorded as audio/video (unrecorded spoken ideas aren't protected).</li>
-                                    <li><strong>Excluded Core Matter (Idea–Expression Rule):</strong> Protects only the specific <em>expression</em> (words, code, melody), never bare abstract ideas, facts, or formulas.</li>
-                                    <li><strong>Public Policy / Recognized Class:</strong> Must belong to a protected class (literary, dramatic, musical, artistic, film, sound recording) and not be illegal or plagiarized.</li>
+                                    <li><strong>Newness / Originality:</strong> Independently created by the author (not copied from someone else) with at least a minimal degree of creativity or skill.</li>
+                                    <li><strong>Fixed in a Tangible Medium:</strong> Recorded in a permanent or stable form—written on paper, saved as a computer file, painted, or recorded as audio/video (unrecorded spoken ideas are not protected).</li>
+                                    <li><strong>Excluded Core Matter (Idea–Expression Rule):</strong> Protects only the specific <em>expression</em> (words, melody, code), never the underlying abstract idea, fact, or formula.</li>
+                                    <li><strong>Public Policy / Recognized Class:</strong> Must belong to a legally protected class (literary, dramatic, musical, artistic, film, or sound recording) and not be illegal or copied.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q4. Explain the types of Copyright Infringement with examples.</strong>
                             <div class="answer">
-                                <p><strong>Copyright Infringement</strong> is unauthorized use of a copyrighted work outside Fair Dealing. There are <strong>two main types</strong>:</p>
+                                <p><strong>Copyright Infringement</strong> occurs whenever someone uses a copyrighted work without the owner's permission (outside lawful Fair Dealing). It is classified into <strong>two main types</strong>:</p>
                                 <ol>
-                                    <li><strong>Primary (Direct) Infringement:</strong> Directly doing an exclusive act reserved for the owner—copying, publishing, translating, or publicly performing without permission.
-                                        <br><em>Examples:</em> Photocopying a textbook to sell; uploading a new movie to torrents; copying paid software code.</li>
-                                    <li><strong>Secondary (Indirect) Infringement:</strong> Helping, distributing, or profiting from infringing copies without making the original copy yourself.
-                                        <br><em>Examples:</em> Selling pirated books/DVDs; importing pirated copies for trade; running a hall or website specifically to stream pirated movies for profit.</li>
+                                    <li><strong>Primary (Direct) Infringement:</strong> Directly performing an exclusive act that only the copyright owner is allowed to do—copying, reproducing, publishing, translating, adapting, or publicly performing without permission.
+                                        <br><em>Examples:</em> Photocopying an entire textbook to sell; uploading a newly released movie to a torrent site; copying commercial software code into your own paid app.</li>
+                                    <li><strong>Secondary (Indirect) Infringement:</strong> Helping, facilitating, or profiting from someone else's infringing copies—even without making the original copy yourself.
+                                        <br><em>Examples:</em> Selling or renting pirated DVDs/books in a shop; importing pirated copies into India for business; knowingly running a hall or website specifically to stream pirated movies for profit.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q5. Explain the eligibility criteria for Trademark Protection.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">N-F-E-P Eligibility Template</span>
+                                <p>For a brand name, logo, or symbol to be legally registered as a trademark, it must meet <strong>four eligibility rules</strong> (remember <strong>N-F-E-P</strong>):</p>
                                 <ol>
-                                    <li><strong>Newness / Distinctiveness:</strong> Must clearly distinguish your goods/services from rivals (coined names like <em>Kodak</em> or arbitrary names like <em>Apple</em> are strongest) and not clash with existing marks.</li>
+                                    <li><strong>Newness / Distinctiveness:</strong> Must clearly distinguish your goods or services from competitors (coined names like <em>Kodak</em> or arbitrary names like <em>Apple</em> get strongest protection) and not clash with existing registered marks.</li>
                                     <li><strong>Fixed / Graphical Representation:</strong> Must be representable on paper or digitally (words, logos, shapes, color combinations, or sound notation).</li>
-                                    <li><strong>Excluded Core Matter:</strong> Cannot be generic (<em>"Milk"</em> for dairy), purely descriptive (<em>"Sweet Mangoes"</em>), or deceptive about origin/quality.</li>
-                                    <li><strong>Public Policy Exclusions:</strong> Must not hurt religious sentiments, contain obscene matter, or misuse national flags/emblems (e.g., Red Cross).</li>
+                                    <li><strong>Excluded Core Matter:</strong> Cannot be generic (<em>"Milk"</em> for dairy), merely descriptive (<em>"Sweet Mangoes"</em>), or deceptive about the product's origin or quality.</li>
+                                    <li><strong>Public Policy Exclusions:</strong> Must not hurt religious sentiments, contain obscene content, or misuse national flags, emblems, or protected symbols (like the Red Cross).</li>
                                 </ol>
                             </div>
                         </li>
@@ -1050,69 +865,70 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Appeared Once</h3>
+                    <h4>Appeared Once</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q6. Mention and explain the justification for Copyright Law.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">R-P-B-S Justification Template</span>
+                                <p>Copyright law balances rewarding creators with enriching public culture (remember <strong>R-P-B-S</strong>):</p>
                                 <ol>
-                                    <li><strong>Rewards Creators (Economic Incentive &amp; Natural Right):</strong> Writing, composing, and coding take time and money; exclusive royalties reward mental labor and motivate new creation.</li>
-                                    <li><strong>Prevents Copying &amp; Distortion (Moral Right):</strong> Stops piracy and protects the author's personal reputation and right to be named.</li>
-                                    <li><strong>Boosts Creative Economy:</strong> Supports publishing, film, music, and software industries.</li>
-                                    <li><strong>Society &amp; Culture Benefit:</strong> Fair Dealing (education, research, reviews) and fixed duration ensure works eventually enrich the public domain.</li>
+                                    <li><strong>Rewards Creators (Economic Incentive &amp; Natural Right):</strong> Writing books, making films, or coding software takes time and money; exclusive royalties reward mental labor and motivate new creation.</li>
+                                    <li><strong>Prevents Copying &amp; Distortion (Moral Right):</strong> Stops piracy and protects the author's personal reputation, right to be named, and integrity of their work.</li>
+                                    <li><strong>Boosts Creative Economy:</strong> Supports publishing, music, cinema, and software industries.</li>
+                                    <li><strong>Society &amp; Cultural Growth:</strong> Fixed duration and Fair Dealing (education, research, reviews) spread knowledge and eventually move works into the public domain.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q7. Explain the basic concepts underlying Copyright Law.</strong>
                             <div class="answer">
+                                <p>Copyright law rests on five simple foundational concepts:</p>
                                 <ul>
-                                    <li><strong>Idea–Expression Dichotomy:</strong> Ideas are free; only their concrete expression is protected.</li>
-                                    <li><strong>Automatic Protection:</strong> Starts the moment a work is created and fixed.</li>
-                                    <li><strong>Bundle of Rights:</strong> Separate rights (reproduce, distribute, translate, perform, adapt) that can be licensed individually.</li>
-                                    <li><strong>Limited Duration:</strong> Life + 60 years (literary/artistic/musical) or 60 years from publication (films/audio), then Public Domain.</li>
-                                    <li><strong>Fair Dealing:</strong> Limited free use for private study, research, criticism, review, and news reporting.</li>
+                                    <li><strong>Idea–Expression Dichotomy:</strong> Ideas are free for everyone; only the concrete <em>expression</em> of an idea is protected.</li>
+                                    <li><strong>Automatic Protection:</strong> Copyright starts the moment a work is created and fixed—registration is optional (though helpful in court).</li>
+                                    <li><strong>Bundle of Rights:</strong> Copyright is a bundle of separate rights (reproduce, distribute, translate, perform, adapt) that can be licensed individually.</li>
+                                    <li><strong>Limited Duration:</strong> Author's lifetime + 60 years for literary/musical/artistic works; 60 years from publication for films and sound recordings, after which it enters the <strong>Public Domain</strong>.</li>
+                                    <li><strong>Fair Dealing (Exceptions):</strong> Limited use without permission is legally allowed for private study, research, criticism, review, and news reporting.</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q8. Explain the various representations of Sound Recordings.</strong>
                             <div class="answer">
-                                <p>A <strong>Sound Recording</strong> is any fixation of sounds on a medium from which they can be replayed:</p>
+                                <p>A <strong>Sound Recording</strong> is any fixation of a series of sounds (music, vocals, podcasts, sound effects) on a medium from which the sounds can be replayed—regardless of the physical or digital carrier used:</p>
                                 <ul>
-                                    <li><strong>Analog / Physical:</strong> Vinyl records, magnetic cassette tapes, reel-to-reel tapes.</li>
-                                    <li><strong>Optical Digital Media:</strong> CDs, DVDs, Blu-ray audio.</li>
-                                    <li><strong>Digital File Formats:</strong> MP3, AAC, WAV, FLAC stored on devices or cloud streaming servers.</li>
-                                    <li><strong>Separate Copyrights:</strong> A song carries separate copyrights for lyrics (literary), tune (musical), and master recording (producer's sound recording).</li>
+                                    <li><strong>Physical / Analog Representations:</strong> Vinyl phonograph records, magnetic audio cassette tapes, and reel-to-reel tapes.</li>
+                                    <li><strong>Optical Digital Media:</strong> Compact Discs (CDs), DVDs, and Blu-ray audio tracks.</li>
+                                    <li><strong>Electronic / Digital File Formats:</strong> Compressed and lossless digital audio files such as MP3, AAC, WAV, FLAC, stored on hard drives, smartphones, or cloud streaming servers.</li>
+                                    <li><strong>Separate Copyright Distinction:</strong> A recorded song involves <em>separate</em> copyrights—one for lyrics (literary), one for tune (musical), and a distinct copyright for the producer's <strong>Sound Recording</strong> (master track).</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q9. Explain the TRIPS Agreement in detail.</strong>
                             <div class="answer">
-                                <p><strong>TRIPS (Trade-Related Aspects of Intellectual Property Rights)</strong> is a global WTO treaty effective <strong>1 January 1995</strong> setting minimum IP standards across all WTO members (including India).</p>
+                                <p>The <strong>TRIPS Agreement (Trade-Related Aspects of Intellectual Property Rights)</strong> is a comprehensive international treaty administered by the <strong>World Trade Organization (WTO)</strong> effective <strong>1 January 1995</strong>, setting minimum global IP standards across all WTO members (including India).</p>
+                                <p><strong>Key Features of TRIPS:</strong></p>
                                 <ol>
-                                    <li><strong>7 IP Areas Covered:</strong> Copyright, Trademarks, GIs, Industrial Designs, Patents, IC Layout-Designs, and Trade Secrets.</li>
-                                    <li><strong>Core Principles:</strong> <em>National Treatment</em> (treat foreigners equally to citizens) and <em>Most-Favored-Nation (MFN)</em> (give equal IP benefits to all WTO members).</li>
-                                    <li><strong>Minimum Standards:</strong> 20-year patents across all technologies (including pharma products) and copyright for software as literary works.</li>
-                                    <li><strong>Enforcement &amp; Dispute Settlement:</strong> Requires civil/criminal remedies against piracy, backed by the WTO Dispute Settlement Body.</li>
-                                    <li><strong>Flexibilities:</strong> Allows <strong>Compulsory Licensing</strong> and parallel imports for public health (Doha Declaration, 2001).</li>
+                                    <li><strong>Covers Seven Major IP Areas:</strong> Copyright &amp; Related Rights, Trademarks, Geographical Indications, Industrial Designs, Patents, Layout-Designs of Integrated Circuits, and Trade Secrets.</li>
+                                    <li><strong>Core Principles:</strong> <em>National Treatment</em> (treat foreign IP owners equally to citizens) and <em>Most-Favored-Nation (MFN)</em> (any IP advantage given to one WTO country must be given equally to all WTO members).</li>
+                                    <li><strong>Minimum Standards:</strong> Mandates 20-year patent terms across all technologies (including pharma product patents) and copyright protection for software as literary works.</li>
+                                    <li><strong>Enforcement &amp; Dispute Settlement:</strong> Requires civil/criminal remedies against piracy and counterfeiting, backed by the WTO Dispute Settlement Body.</li>
+                                    <li><strong>Flexibilities for Developing Nations:</strong> Allows <strong>Compulsory Licensing</strong> and parallel imports for public health and affordable medicines (2001 Doha Declaration).</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q10. Define Copyright and explain its classes and the two exclusive rights of the Copyright owner.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">U-S-M-T Rights Template</span>
-                                <p><strong>Copyright</strong> gives creators exclusive control over copying, sharing, or adapting original works across <strong>6 classes</strong>: (1) Literary (books, software), (2) Dramatic, (3) Musical, (4) Artistic (paintings, photos, logos), (5) Cinematograph Films, and (6) Sound Recordings.</p>
-                                <p><strong>Two Exclusive Rights of the Owner:</strong></p>
+                                <p><strong>Copyright</strong> is a legal right granted to creators of original works, giving them exclusive control over how their work is copied, shared, or adapted across <strong>6 classes</strong>: (1) <strong>Literary Works</strong> (books, databases, software), (2) <strong>Dramatic Works</strong>, (3) <strong>Musical Works</strong>, (4) <strong>Artistic Works</strong> (paintings, logos, photos), (5) <strong>Cinematograph Films</strong>, and (6) <strong>Sound Recordings</strong>.</p>
+                                <p><strong>Two Exclusive Rights of the Copyright Owner (remember U-S-M-T):</strong></p>
                                 <ol>
-                                    <li><strong>Economic Rights (Use, Sue &amp; Monetize):</strong> Exclusive right to reproduce, sell/rent, perform, broadcast, translate/adapt, license/assign for royalties, and sue infringers.</li>
-                                    <li><strong>Moral Rights (Section 57 — Survive Even After Sale):</strong>
+                                    <li><strong>Economic Rights (Use, Sue &amp; Monetize):</strong> Allow the owner to earn money—reproducing, selling/renting, performing publicly, broadcasting/streaming, translating/adapting, licensing/assigning rights, and suing infringers for injunctions and damages (valid for Life + 60 years).</li>
+                                    <li><strong>Moral Rights (Section 57 — Survive Even After Sale):</strong> Protect the author's personal bond and reputation:
                                         <ul>
-                                            <li><em>Right of Paternity (Attribution):</em> Right to claim authorship and be credited.</li>
-                                            <li><em>Right of Integrity:</em> Right to stop distortion or mutilation harming the author's reputation.</li>
+                                            <li><em>Right of Paternity (Attribution):</em> Right to claim authorship and have their name credited.</li>
+                                            <li><em>Right of Integrity:</em> Right to stop anyone from distorting or mutilating the work in a way that harms the author's reputation.</li>
                                         </ul>
                                     </li>
                                 </ol>
@@ -1122,18 +938,19 @@
                             <strong>Q11. Explain the roles and functions of the Copyright Board and Copyright Society.</strong>
                             <div class="answer">
                                 <ol>
-                                    <li><strong>Copyright Board (now merged into Commercial Courts / Appellate Board):</strong> Quasi-judicial body that settles ownership/royalty disputes, grants <strong>compulsory/statutory licenses</strong> (translations, broadcasting, disability access), and rectifies the Register of Copyrights.</li>
-                                    <li><strong>Copyright Society (e.g., IPRS, PPL):</strong> Registered collective body of creators that issues collective licenses to radio/hotels/apps, collects royalties transparently, distributes them to members, and fights piracy.</li>
+                                    <li><strong>Copyright Board (functions later merged into Appellate Board / Commercial Courts):</strong> A quasi-judicial authority that settles ownership, assignment, and royalty disputes; grants <strong>compulsory and statutory licenses</strong> (translations, broadcasting, works for persons with disabilities); and orders rectification of the Register of Copyrights.</li>
+                                    <li><strong>Copyright Society (e.g., IPRS for music writers, PPL for sound recordings):</strong> A registered collective body formed by creators to issue collective licenses to broadcasters, hotels, and apps; collect license fees and royalties transparently; distribute royalties to members; and take legal action against piracy.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q12. Explain the designation of Trademark Symbols.</strong>
                             <div class="answer">
+                                <p>Three standard symbols indicate the legal registration status of a brand name or logo:</p>
                                 <ol>
-                                    <li><strong><code>&trade;</code> (Trademark):</strong> Used for <strong>unregistered or pending</strong> marks covering physical <em>goods/products</em>.</li>
-                                    <li><strong><code>&#8480;</code> (Service Mark):</strong> Used for <strong>unregistered</strong> marks covering <em>services</em> (banking, hospitality, delivery).</li>
-                                    <li><strong><code>&reg;</code> (Registered):</strong> Used <strong>strictly after</strong> official Registration Certificate is granted; using <code>&reg;</code> on an unregistered mark is illegal.</li>
+                                    <li><strong><code>&trade;</code> (Trademark Symbol):</strong> Used for <strong>unregistered or pending</strong> trademarks representing physical <em>goods/products</em>.</li>
+                                    <li><strong><code>&#8480;</code> (Service Mark Symbol):</strong> Used for <strong>unregistered</strong> marks representing <em>services</em> (banking, consulting, hospitality, delivery).</li>
+                                    <li><strong><code>&reg;</code> (Registered Trademark Symbol):</strong> Used <strong>strictly after</strong> official registration and certificate grant; using <code>&reg;</code> on an unregistered or pending mark is illegal.</li>
                                 </ol>
                             </div>
                         </li>
@@ -1142,23 +959,24 @@
             </div>
 
             <!-- ================= MODULE 5 ================= -->
-            <div id="module-5" class="module-group">
-                <h2 class="module-heading">MODULE 5</h2>
+            <div class="module-group">
+                <h3 style="text-align: center; font-weight: 800; font-size: 1.5rem; margin-top: 35px; margin-bottom: 20px;">
+                    MODULE 5
+                </h3>
 
                 <div class="frequency-group">
-                    <h3>Repeated 4 Times</h3>
+                    <h4>Repeated 4 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q1. Define Geographical Indications (GI) and explain the rights / protection available to GI holders.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">U-S-M-T Rights Template</span>
-                                <p>A <strong>Geographical Indication (GI)</strong> is a sign on agricultural, natural, or manufactured products from a specific place whose unique quality or reputation comes from that origin (e.g., Darjeeling Tea, Mysore Silk, Coorg Orange, Channapatna Toys).</p>
-                                <p><strong>Rights &amp; Protection of GI Holders:</strong></p>
+                                <p>A <strong>Geographical Indication (GI)</strong> is a special sign or tag used on agricultural, natural, or manufactured products that come from a specific geographical place and owe their unique quality, taste, or reputation to that exact origin (e.g., Darjeeling Tea, Mysore Silk, Kanchipuram Sarees, Coorg Orange, Channapatna Toys).</p>
+                                <p><strong>Rights and Protection Available to GI Holders (remember U-S-M-T):</strong></p>
                                 <ol>
-                                    <li><strong>Use Exclusively:</strong> Only registered Authorized Users from that region can legally use the GI name and logo.</li>
-                                    <li><strong>Sue for Infringement:</strong> Can take legal action (injunctions + damages) against fake products from outside the region—even if labeled "style" or "imitation".</li>
-                                    <li><strong>Monetization Rule (Community Right — Non-Transferable):</strong> Unlike patents/trademarks, a GI belongs to the entire local community and <strong>cannot be assigned, sold, or licensed</strong> to outsiders, while guaranteeing premium market/export prices.</li>
-                                    <li><strong>Time-Bound &amp; Renewable:</strong> Valid for <strong>10 years</strong> and renewable <strong>indefinitely</strong> every 10 years.</li>
+                                    <li><strong>Use Exclusively:</strong> Only registered Authorized Users from that specific region can legally use the GI name and logo on their goods.</li>
+                                    <li><strong>Sue for Infringement:</strong> GI holders can sue unauthorized sellers using the GI name on fake products from outside the region (even with words like "style", "type", or "imitation") for injunctions and damages.</li>
+                                    <li><strong>Monetization Rule (Community Right — Non-Transferable):</strong> Unlike patents or trademarks, a GI belongs to the entire local community and <strong>cannot be assigned, sold, or licensed</strong> to an outsider—while guaranteeing authenticity and premium domestic/export prices.</li>
+                                    <li><strong>Time-Bound &amp; Renewable:</strong> Registration lasts <strong>10 years</strong> and can be renewed <strong>indefinitely</strong> every 10 years.</li>
                                 </ol>
                             </div>
                         </li>
@@ -1166,15 +984,14 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 3 Times</h3>
+                    <h4>Repeated 3 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q2. Explain the process / procedure for Industrial Design Registration.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">Unified 5-Step Registration Template</span>
-                                <p>Under the <strong>Designs Act, 2000</strong>, Industrial Design registration follows the same 5-step flow (note: <strong>published after registration; no pre-grant opposition</strong>):</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg">
+                                <p>Under the <strong>Designs Act, 2000</strong>, Industrial Design registration follows the <strong>common 5-step IP registration process</strong> <em>(Note: no pre-grant opposition; published in the Journal after registration)</em>:</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="150" viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 620px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="310" y="18" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">Industrial Design Registration Process (5-Step Flow)</text>
                                         <rect x="8" y="38" width="106" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
                                         <text x="61" y="59" fill="#0f172a" font-size="9.5" font-weight="bold" text-anchor="middle">1. Search &amp; Prep</text>
@@ -1205,81 +1022,78 @@
                                         <text x="560" y="74" fill="#166534" font-size="8.8" text-anchor="middle">Certificate</text>
                                         <text x="560" y="87" fill="#166534" font-size="8.8" text-anchor="middle">10 + 5 Yrs (15)</text>
 
-                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Initial Term = 10 years, extendable once by 5 years (Total = 15 years).</text>
+                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Initial Term = 10 years, extendable once by 5 more years (Total = 15 years).</text>
                                     </svg>
                                 </div>
                                 <ol>
-                                    <li><strong>Search &amp; Preparation:</strong> Run a <strong>Prior Design Search</strong> to ensure the product's visual look/pattern is genuinely novel and not previously disclosed.</li>
-                                    <li><strong>Filing the Application:</strong> File <strong>Form-1</strong> at the Design Wing of the Patent Office with multi-angle drawings/photos (front, back, top, side, perspective), statement of novelty, and <strong>Locarno Class</strong> (01–32).</li>
-                                    <li><strong>Examination &amp; Objections:</strong> The Examiner checks formal rules, novelty, and non-functionality; reply to Examination Report objections within 6 months (extendable by 3 months) or attend a hearing.</li>
-                                    <li><strong>Publication &amp; Opposition:</strong> <em>(No pre-grant opposition)</em> The design is published in the <strong>Patent Office Journal after registration</strong>; third parties may later file for cancellation if invalid.</li>
-                                    <li><strong>Registration / Grant &amp; Validity:</strong> Entered in the Register of Designs and Certificate is issued for <strong>10 years</strong>, extendable once by <strong>5 years</strong> (maximum 15 years).</li>
+                                    <li><strong>Search &amp; Preparation:</strong> Run a <strong>Prior Design Search</strong> to ensure the product's visual shape/pattern is genuinely novel and not previously disclosed.</li>
+                                    <li><strong>Filing the Application:</strong> File <strong>Form-1</strong> at the Design Wing of the Patent Office with multi-angle drawings/photos (front, back, top, side, perspective), statement of novelty, and the <strong>Locarno Class</strong> (01–32).</li>
+                                    <li><strong>Examination &amp; Objections:</strong> The Examiner checks formal rules, novelty, and non-functionality; reply to Examination Report objections within 6 months (extendable by 3 months) and attend a hearing if required.</li>
+                                    <li><strong>Publication &amp; Opposition:</strong> <em>(No pre-grant opposition)</em> The design is published in the <strong>Patent Office Journal after registration</strong>; third parties may later apply for cancellation if invalid.</li>
+                                    <li><strong>Registration / Grant &amp; Validity:</strong> Entered in the Register of Designs and Certificate is issued. Protection lasts <strong>10 years</strong>, extendable once by <strong>5 more years</strong> (maximum 15 years).</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q3. Explain the case studies of Neem and Curcuma (Turmeric) Patents.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">W-C-P-O Biopiracy Template</span>
-                                <p>Both cases are landmark victories against <strong>biopiracy</strong> (foreign attempts to patent traditional Indian knowledge):</p>
+                                <p>Both cases are famous victories against <strong>biopiracy</strong> (remember the 4-line story <strong>W-C-P-O</strong>: Who Filed &rarr; Claim &rarr; India's Proof &rarr; Outcome):</p>
                                 <ol>
-                                    <li><strong>Turmeric (<em>Curcuma longa</em>) Case (1995–1997):</strong>
+                                    <li><strong>Turmeric (<em>Curcuma longa</em>) Patent Case (1995–1997):</strong>
                                         <ul>
-                                            <li><strong>Who Filed:</strong> Two US researchers at the University of Mississippi (US Patent <code>5,401,504</code>).</li>
+                                            <li><strong>Who Filed:</strong> Two US-based researchers at the University of Mississippi (US Patent No. <code>5,401,504</code>).</li>
                                             <li><strong>Claim:</strong> Using turmeric powder to heal wounds.</li>
-                                            <li><strong>India's Proof:</strong> <strong>CSIR</strong> submitted 32 prior-art documents to the USPTO, including ancient Sanskrit Ayurvedic texts and a 1953 <em>Journal of the Indian Medical Association</em> paper.</li>
-                                            <li><strong>Outcome:</strong> In 1997, the USPTO <strong>revoked all claims</strong> for lacking novelty.</li>
+                                            <li><strong>India's Proof:</strong> <strong>CSIR</strong> submitted 32 documented prior-art proofs to the USPTO—including ancient Sanskrit Ayurvedic texts and a 1953 paper in the <em>Journal of the Indian Medical Association</em>.</li>
+                                            <li><strong>Outcome:</strong> In 1997, the USPTO accepted turmeric's wound-healing use as prior art and <strong>revoked all claims</strong> for lacking novelty.</li>
                                         </ul>
                                     </li>
-                                    <li><strong>Neem (<em>Azadirachta indica</em>) Case (1994–2005):</strong>
+                                    <li><strong>Neem (<em>Azadirachta indica</em>) Patent Case (1994–2005):</strong>
                                         <ul>
-                                            <li><strong>Who Filed:</strong> US company W.R. Grace and USDA at the European Patent Office (<code>EP 0436257</code>).</li>
+                                            <li><strong>Who Filed:</strong> US company W.R. Grace and the USDA at the European Patent Office (<code>EP 0436257</code>).</li>
                                             <li><strong>Claim:</strong> Method of extracting fungicidal oil from neem seeds to protect crops.</li>
-                                            <li><strong>India's Proof:</strong> Indian activists (Dr. Vandana Shiva), NGOs, and European groups proved Indian farmers had used neem seed extracts as pesticides for centuries, backed by prior Indian scientific records.</li>
-                                            <li><strong>Outcome:</strong> EPO <strong>revoked the patent</strong> in 2000 for lack of novelty/inventive step and rejected the appeal in 2005.</li>
+                                            <li><strong>India's Proof:</strong> Indian activists (Dr. Vandana Shiva), Indian NGOs, and European groups showed Indian farmers had used neem seed extracts as natural pesticides for centuries, backed by prior Indian scientific records.</li>
+                                            <li><strong>Outcome:</strong> In 2000, the EPO <strong>revoked the patent</strong> for lack of novelty and inventive step, and rejected W.R. Grace's appeal in 2005.</li>
                                         </ul>
                                     </li>
                                 </ol>
-                                <p><strong>Impact:</strong> Led India to build the <strong>TKDL (Traditional Knowledge Digital Library)</strong> so foreign patent offices immediately reject biopiracy claims.</p>
+                                <p><strong>Long-Term Impact:</strong> Motivated India to create the <strong>TKDL (Traditional Knowledge Digital Library)</strong> so foreign patent offices immediately reject biopiracy claims.</p>
                             </div>
                         </li>
                     </ul>
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Repeated 2 Times</h3>
+                    <h4>Repeated 2 Times</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q4. Explain the classification of Industrial Designs.</strong>
                             <div class="answer">
-                                <p>India follows the international <strong>Locarno Classification</strong> administered by <strong>WIPO</strong> (Locarno Agreement, 1968):</p>
+                                <p>To make searching and registering product designs uniform across the world, India and most countries follow the international <strong>Locarno Classification</strong> system, administered by <strong>WIPO</strong> (Locarno Agreement, 1968):</p>
                                 <ul>
-                                    <li><strong>Structure:</strong> Divides articles into <strong>32 Classes</strong> (01–32) and Subclasses based on the product's <em>purpose/function</em>.</li>
-                                    <li><strong>Key Examples:</strong> Class 02 (Clothing/Footwear), Class 06 (Furniture), Class 09 (Packages/Bottles), Class 12 (Vehicles), Class 14 (Smartphones/IT), Class 32 (Logos/Surface patterns).</li>
-                                    <li><strong>Importance:</strong> Speeds up novelty searches and standardizes international filings (one application covers one class).</li>
+                                    <li><strong>Structure:</strong> Organizes manufactured articles into <strong>32 main Classes</strong> (numbered 01 to 32) and Subclasses based on the <em>purpose or function</em> of the article.</li>
+                                    <li><strong>Examples of Locarno Classes:</strong> Class 02 (Clothing &amp; footwear), Class 06 (Furniture), Class 09 (Packages &amp; bottles), Class 12 (Transport/vehicles), Class 14 (Smartphones &amp; IT equipment), Class 32 (Graphic symbols, logos &amp; surface patterns).</li>
+                                    <li><strong>Importance:</strong> Helps applicants file in the right category, speeds up novelty searches, and standardizes international filings (one application covers one class).</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q5. Explain the non-protectable / excluded subject matter in Industrial Design Protection.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">N-F-E-P Eligibility Template</span>
-                                <p>Under <strong>Section 4 of the Designs Act, 2000</strong>, a design is <strong>excluded</strong> if it fails any of these rules:</p>
+                                <p>Under <strong>Section 4 of the Indian Designs Act, 2000</strong>, an industrial design is <strong>not eligible</strong> if it fails any of these rules (remember <strong>N-F-E-P</strong>):</p>
                                 <ol>
-                                    <li><strong>Not New or Original:</strong> Already published, sold, or displayed anywhere before filing, or not significantly distinguishable from known designs.</li>
+                                    <li><strong>Not New or Original:</strong> Already published, sold, or displayed publicly before filing, or not significantly distinguishable from known designs.</li>
                                     <li><strong>Not a Visual Manufactured Article:</strong> Purely abstract ideas or non-industrial works.</li>
-                                    <li><strong>Excluded Core Matter:</strong> Purely <strong>functional/mechanical shapes</strong> (belong to Patents), and trademarks, books, paintings, calendars, or stamps (belong to Trademark/Copyright).</li>
-                                    <li><strong>Public Policy Exclusions:</strong> Scandalous/obscene designs or misuse of national flags and protected emblems.</li>
+                                    <li><strong>Excluded Core Matter:</strong> Purely <strong>functional / mechanical features</strong> (belong to Patents), and trademarks, books, paintings, calendars, greeting cards, or stamps (belong to Trademark/Copyright).</li>
+                                    <li><strong>Public Policy Exclusions:</strong> Scandalous or obscene designs, or misuse of national flags, coats of arms, and protected emblems.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q6. Explain the process of GI Registration using a flowchart.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">Unified 5-Step Registration Template</span>
-                                <p>GIs are registered at the <strong>GI Registry in Chennai</strong> under the GI Act, 1999 by a <strong>producer association</strong> (not an individual), using the same 5-step flow:</p>
-                                <div class="diagram">
-                                    <svg viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg">
+                                <p>Geographical Indications are registered at the <strong>GI Registry in Chennai</strong> under the GI Act, 1999 by a <strong>producer association</strong> (not a single individual), following the <strong>common 5-step IP registration process</strong>:</p>
+                                <div class="diagram" style="text-align: center; margin: 14px 0;">
+                                    <svg width="100%" height="150" viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 620px; background: #fff; border-radius: 6px; padding: 8px; border: 1px solid #e2e8f0;">
                                         <text x="310" y="18" fill="#1e3a8a" font-size="12" font-weight="bold" text-anchor="middle">Geographical Indication (GI) Registration Process (5-Step Flow)</text>
                                         <rect x="8" y="38" width="106" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
                                         <text x="61" y="59" fill="#0f172a" font-size="9.5" font-weight="bold" text-anchor="middle">1. Search &amp; Prep</text>
@@ -1310,14 +1124,14 @@
                                         <text x="560" y="74" fill="#166534" font-size="8.8" text-anchor="middle">GI Certificate</text>
                                         <text x="560" y="87" fill="#166534" font-size="8.8" text-anchor="middle">10 Yrs (Forever)</text>
 
-                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Local producers then register as "Authorized Users" to legally use the GI tag.</text>
+                                        <text x="310" y="130" fill="#475569" font-size="9.2" font-weight="bold" text-anchor="middle">Local producers can then register as "Authorized Users" to legally use the GI tag.</text>
                                     </svg>
                                 </div>
                                 <ol>
                                     <li><strong>Search &amp; Preparation:</strong> A <strong>producer association</strong> compiles proof of historical origin, unique regional qualities, geographical map, and quality-inspection standards.</li>
                                     <li><strong>Filing the Application:</strong> Submit the application (in triplicate) with the map and fee to the <strong>GI Registry in Chennai</strong>.</li>
-                                    <li><strong>Examination &amp; Objections:</strong> Screened by an Examiner and a <strong>Consultative Group of Experts</strong>; if a Show Cause Notice is issued, reply within 2 months or attend a hearing.</li>
-                                    <li><strong>Publication &amp; Opposition:</strong> Accepted applications are published in the <strong>GI Journal</strong>; anyone can file an opposition within <strong>3 months</strong> (extendable by 1 month).</li>
+                                    <li><strong>Examination &amp; Objections:</strong> Screened by an Examiner and a <strong>Consultative Group of Experts</strong>; if a Show Cause Notice is sent, reply within 2 months or attend a hearing.</li>
+                                    <li><strong>Publication &amp; Opposition:</strong> Accepted applications are published in the <strong>GI Journal</strong>; any person can oppose within <strong>3 months</strong> (extendable by 1 month).</li>
                                     <li><strong>Registration / Grant &amp; Validity:</strong> GI Registration Certificate is issued for <strong>10 years</strong>, renewable <strong>indefinitely</strong> every 10 years, and local producers can register as <strong>Authorized Users</strong>.</li>
                                 </ol>
                             </div>
@@ -1326,29 +1140,28 @@
                 </div>
 
                 <div class="frequency-group">
-                    <h3>Appeared Once</h3>
+                    <h4>Appeared Once</h4>
                     <ul class="question-list">
                         <li>
                             <strong>Q7. Explain the justification for protection of Industrial Designs.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">R-P-B-S Justification Template</span>
+                                <p>Customers often choose products for their <strong>visual appearance and ergonomics</strong>. Protecting Industrial Designs is justified because (remember <strong>R-P-B-S</strong>):</p>
                                 <ol>
-                                    <li><strong>Rewards Creativity &amp; Investment:</strong> Lets companies recover heavy spending on industrial designers and ergonomics.</li>
-                                    <li><strong>Prevents Cheap Look-Alikes:</strong> Stops rivals from cloning an attractive product's visual look without doing the design work.</li>
-                                    <li><strong>Boosts Brand Identity &amp; Sales:</strong> Distinctive aesthetics make products instantly recognizable and raise commercial value.</li>
-                                    <li><strong>Society &amp; Fair Competition:</strong> Encourages fresh, better-looking designs and wider consumer choice.</li>
+                                    <li><strong>Rewards Creativity &amp; Investment:</strong> Lets companies recover heavy spending on industrial designers and earn fair returns.</li>
+                                    <li><strong>Prevents Cheap Look-Alikes:</strong> Stops competitors from cloning an attractive product's look without doing the creative work.</li>
+                                    <li><strong>Boosts Brand Identity &amp; Sales:</strong> A distinctive design makes a product instantly recognizable and raises its commercial value.</li>
+                                    <li><strong>Society &amp; Fair Competition:</strong> Encourages rivals to create fresh, better-looking designs and gives consumers wider choice.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q8. Explain the rights of the owner of Industrial Designs.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">U-S-M-T Rights Template</span>
-                                <p>Registration grants <strong>"Copyright in the Design"</strong>:</p>
+                                <p>Once registered, the owner receives <strong>"Copyright in the Design"</strong> (remember <strong>U-S-M-T</strong>):</p>
                                 <ol>
-                                    <li><strong>Use Exclusively:</strong> Sole right to apply the design and manufacture, import, or sell articles in that class.</li>
-                                    <li><strong>Sue for Piracy (Infringement):</strong> Can file a civil suit for court injunctions and financial damages.</li>
-                                    <li><strong>Monetize:</strong> Can license the design for royalties or permanently transfer ownership via assignment.</li>
+                                    <li><strong>Use Exclusively:</strong> Sole right to apply the registered design and manufacture, import, or sell products in that registered class.</li>
+                                    <li><strong>Sue for Piracy (Infringement):</strong> Can file a civil lawsuit against anyone copying the design for an <em>injunction</em> and financial <em>damages</em>.</li>
+                                    <li><strong>Monetize (License or Assign):</strong> Can earn royalties by licensing the design or sell full ownership via assignment.</li>
                                     <li><strong>Time-Bound Protection:</strong> Valid for <strong>10 years</strong>, extendable once by <strong>5 years</strong> (total 15 years).</li>
                                 </ol>
                             </div>
@@ -1356,49 +1169,49 @@
                         <li>
                             <strong>Q9. Explain the Assignment of Design Rights.</strong>
                             <div class="answer">
-                                <p><strong>Assignment</strong> is the legal transfer of ownership of a registered Industrial Design from the <strong>Assignor</strong> (owner) to the <strong>Assignee</strong> (buyer)—either <em>Complete</em> (all rights) or <em>Partial</em> (limited territory/time).</p>
-                                <p><strong>Legal Requirements (Section 30, Designs Act 2000):</strong></p>
+                                <p><strong>Assignment of Design Rights</strong> is the formal legal transfer of ownership of a registered Industrial Design from the current owner (<strong>Assignor</strong>) to another person or company (<strong>Assignee</strong>)—either <em>Complete</em> (all rights permanently) or <em>Partial</em> (limited territory or time).</p>
+                                <p><strong>Legal Requirements (Section 30 of Designs Act, 2000):</strong></p>
                                 <ol>
-                                    <li>Must be in <strong>writing</strong> and signed by both parties.</li>
-                                    <li>Must clearly state rights transferred and payment (consideration).</li>
-                                    <li>Must be registered with the <strong>Controller of Designs</strong> within <strong>6 months</strong> (extendable by 6 months) to be valid legal evidence in court.</li>
+                                    <li>The assignment agreement must be in <strong>writing</strong> and signed by both parties.</li>
+                                    <li>It must clearly state all terms, rights transferred, and payment (consideration).</li>
+                                    <li>The assignee must record the assignment with the <strong>Controller of Designs</strong> within <strong>6 months</strong> (extendable by 6 months) so it is entered in the Register of Designs and recognized as legal evidence in court.</li>
                                 </ol>
                             </div>
                         </li>
                         <li>
                             <strong>Q10. Discuss the case study of the Basmati Patent.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">W-C-P-O Biopiracy Template</span>
+                                <p>The <strong>Basmati Patent Case</strong> is a landmark biopiracy dispute protecting India's aromatic rice heritage (remember <strong>W-C-P-O</strong>):</p>
                                 <ul>
-                                    <li><strong>Who Filed (1997):</strong> US company <strong>RiceTec Inc.</strong> (Texas) obtained US Patent <code>5,663,484</code>.</li>
-                                    <li><strong>Claim:</strong> <strong>20 broad claims</strong> covering traditional Basmati rice traits, cooking properties, and crosses with American rice—threatening Indian/Pakistani rice exports.</li>
-                                    <li><strong>India's Proof (2000):</strong> Indian government (APEDA &amp; CSIR) submitted scientific and historical prior-art evidence proving Basmati had been grown in the Indo-Gangetic plains for centuries.</li>
-                                    <li><strong>Outcome (2001):</strong> USPTO struck down <strong>15 of the 20 claims</strong>; RiceTec was restricted to only 3 narrow hybrid lines and could <em>not</em> monopolize the name "Basmati".</li>
+                                    <li><strong>Who Filed (1997):</strong> US company <strong>RiceTec Inc.</strong> (Texas) was granted US Patent No. <code>5,663,484</code> titled <em>"Basmati Rice Lines and Grains"</em>.</li>
+                                    <li><strong>Claim:</strong> <strong>20 broad claims</strong> covering traditional Basmati grain qualities, cooking methods, and crosses with American long-grain rice—threatening millions of Indian and Pakistani farmers exporting Basmati worldwide.</li>
+                                    <li><strong>India's Proof (2000):</strong> The Indian government (APEDA and CSIR) submitted strong scientific and historical prior-art evidence proving Basmati traits were grown for centuries in the Indo-Gangetic plains.</li>
+                                    <li><strong>Outcome (2001):</strong> RiceTec withdrew several claims and the USPTO struck down <strong>15 of the 20 broad claims</strong>, restricting RiceTec to 3 narrow hybrid lines and blocking any monopoly over the name "Basmati".</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q11. Explain the Apple Inc. vs Samsung Electronics Co. case related to Industrial Design Rights.</strong>
                             <div class="answer">
-                                <p><strong>Apple vs. Samsung (2011–2018)</strong> is a landmark industrial design lawsuit proving how valuable product appearance is:</p>
+                                <p><strong>Apple Inc. vs. Samsung Electronics Co.</strong> (2011–2018) is one of the most famous industrial design lawsuits in technology history:</p>
                                 <ul>
-                                    <li><strong>Apple's Claim (2011):</strong> Accused Samsung Galaxy phones/tablets of copying Apple's registered <strong>design patents</strong>—rounded rectangular front, flat black glass bezel, and grid of rounded app icons (D618,677; D593,087; D604,305).</li>
-                                    <li><strong>Samsung's Defense:</strong> Argued rounded rectangles were obvious/functional trends and counter-sued over wireless utility patents.</li>
-                                    <li><strong>Verdict &amp; Appeals:</strong> Jury initially awarded Apple over <strong>$1 billion</strong> (2012). After appeals—including a 2016 US Supreme Court ruling on component damages—a 2018 retrial awarded <strong>$539 million</strong>, followed by a settlement.</li>
-                                    <li><strong>Takeaway:</strong> Industrial design rights are high-value commercial assets protecting iconic product looks.</li>
+                                    <li><strong>Apple's Claim (2011):</strong> Apple sued Samsung in US federal court for copying Apple's registered <strong>design patents</strong>—the iPhone's rectangular front with rounded corners, flat black glass bezel, and colorful grid of rounded app icons (D618,677; D593,087; D604,305).</li>
+                                    <li><strong>Samsung's Defense:</strong> Samsung argued rounded rectangles and large screens were obvious, functional trends and counter-sued Apple over wireless utility patents.</li>
+                                    <li><strong>Verdict and Appeals:</strong> A 2012 jury initially awarded Apple over <strong>$1 billion</strong>. After appeals—including a 2016 US Supreme Court ruling on component damages—a 2018 retrial awarded Apple <strong>$539 million</strong>, followed by a settlement.</li>
+                                    <li><strong>Key Takeaway:</strong> Industrial design rights are powerful commercial assets that protect a product's iconic look.</li>
                                 </ul>
                             </div>
                         </li>
                         <li>
                             <strong>Q12. Explain the overall ecosystem and significance of Geographical Indications in India.</strong>
                             <div class="answer">
-                                <span class="pattern-badge">R-P-B-S Justification Template</span>
-                                <p>India's GI ecosystem runs under the <strong>GI Act, 1999</strong> (in force 2003), administered by the <strong>GI Registry in Chennai</strong> across 5 categories (Handicrafts, Agriculture, Manufactured, Foodstuffs, Natural Goods) with 500+ registered GIs since <em>Darjeeling Tea</em> (2004), supported by ODOP and <em>Vocal for Local</em>.</p>
+                                <p>India's GI ecosystem is governed by the <strong>GI Act, 1999</strong> (in force 2003) and administered by the <strong>GI Registry in Chennai</strong> across 5 product categories (Handicrafts, Agriculture, Manufactured Goods, Foodstuffs, Natural Goods), with 500+ registered GIs since <em>Darjeeling Tea</em> (2004), supported by ODOP and <em>Vocal for Local</em>.</p>
+                                <p><strong>Significance of GIs in India (remember R-P-B-S):</strong></p>
                                 <ol>
-                                    <li><strong>Rewards Rural Producers:</strong> Higher income and local jobs for artisans, weavers, and farmers.</li>
+                                    <li><strong>Rewards Rural Producers:</strong> Increases rural income and creates local jobs for artisans, weavers, and farmers.</li>
                                     <li><strong>Prevents Cheap Imitations:</strong> Protects authentic regional goods from factory-made fakes.</li>
-                                    <li><strong>Boosts Exports &amp; Tourism:</strong> Strengthens global demand and regional cultural tourism.</li>
-                                    <li><strong>Preserves Heritage:</strong> Keeps centuries-old traditional crafts alive and slows rural migration.</li>
+                                    <li><strong>Boosts Exports &amp; Tourism:</strong> Raises global export value and promotes regional cultural tourism.</li>
+                                    <li><strong>Preserves Heritage:</strong> Keeps centuries-old traditional crafts alive and slows migration away from traditional skills.</li>
                                 </ol>
                             </div>
                         </li>
@@ -1408,12 +1221,11 @@
 
         </section>
 
-        <section id="pyq-pdf" class="pdf-section">
+        <section class="pdf-section">
             <h2>Previous Year Question Papers</h2>
             <div class="pdf-container">
                 <iframe
                     src="https://drive.google.com/file/d/1QA7wJh9wzkyO7ry8dhOTTUj3jlrkBBlJ/preview"
-                    title="BRMK557 Previous Year Question Papers"
                     width="100%"
                     height="800"
                     allow="autoplay">
